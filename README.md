@@ -2,6 +2,10 @@
 
 **Independent reusable character, animation and visual-style library.**
 
+Public repository: https://github.com/gdboy8777-source/assets-library-and-reference-style
+
+Baseline: [`v1.0.0-baseline`](https://github.com/gdboy8777-source/assets-library-and-reference-style/tree/v1.0.0-baseline) · initial asset commit `55c97f8`.
+
 বাংলা: পরের ভিডিওগুলোতে একই character design, expressions, rubber-bend movement এবং flat SVG style দ্রুত ব্যবহার করার baseline। এটি কোনো film-production repository নয়। নতুন চরিত্র, background ও prop পরে এখানে যোগ হবে।
 
 ![Baseline cast and turnarounds](reference/character-sheets/Baseline_Cast_Turnarounds.png)

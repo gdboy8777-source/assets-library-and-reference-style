@@ -2,7 +2,7 @@
 
 Target repository name: `assets-library-and-reference-style`.
 
-This document does not claim that an online repository already exists. The release archive and local Git history are ready. Publishing requires the owner's authenticated GitHub session. Never paste a token into chat or commit credentials.
+The library is published at https://github.com/gdboy8777-source/assets-library-and-reference-style . These instructions are retained for restoring the archive or publishing an owner-authorized fork; do not create a duplicate of the existing repository. Publishing requires the owner's authenticated GitHub session. Never paste a token into chat or commit credentials.
 
 ## From the release ZIP
 

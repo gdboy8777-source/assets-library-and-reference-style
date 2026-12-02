@@ -9,4 +9,4 @@
 - Add 80 current-wardrobe physical acting SVGs and a ten-page PDF.
 - Add palette/style/reuse documentation, catalog, immutable baseline checksums, future asset slots, clean-environment dependency lock and CI validation.
 - Exclude film script, storyboard, narration, film shot timeline, rejected designs and credentials.
-- Public publishing is separate from this local release preparation. No GitHub publication is implied by this tag.
+- Published as the public GitHub repository `gdboy8777-source/assets-library-and-reference-style`; the baseline tag preserves the initial library payload.
