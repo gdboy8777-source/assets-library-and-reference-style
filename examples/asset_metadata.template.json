@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "id": "replace-with-stable-id",
+  "type": "character",
+  "version": "0.1.0",
+  "review_status": "draft",
+  "coordinate_system": {
+    "width": 440,
+    "height": 640,
+    "units": "svg-user-units"
+  },
+  "anchors": {
+    "origin": [
+      220,
+      0
+    ],
+    "ground_y": 569
+  },
+  "views": [],
+  "expressions": [],
+  "palette": {},
+  "layers": [],
+  "sources": [],
+  "rights": "Record creator, source and license/permission here.",
+  "known_limits": []
+}

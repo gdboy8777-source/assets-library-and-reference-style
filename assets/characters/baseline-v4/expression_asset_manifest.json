@@ -1,0 +1,5042 @@
+[
+  {
+    "character": "mitu",
+    "view": "front",
+    "emotion": "neutral",
+    "label_bn": "স্বাভাবিক",
+    "file": "mitu-front-neutral.svg"
+  },
+  {
+    "character": "mitu",
+    "view": "front",
+    "emotion": "smile",
+    "label_bn": "মৃদু হাসি",
+    "file": "mitu-front-smile.svg"
+  },
+  {
+    "character": "mitu",
+    "view": "front",
+    "emotion": "joy",
+    "label_bn": "আনন্দ",
+    "file": "mitu-front-joy.svg"
+  },
+  {
+    "character": "mitu",
+    "view": "front",
+    "emotion": "sad",
+    "label_bn": "দুঃখ",
+    "file": "mitu-front-sad.svg"
+  },
+  {
+    "character": "mitu",
+    "view": "front",
+    "emotion": "held_tears",
+    "label_bn": "কান্না চেপে রাখা",
+    "file": "mitu-front-held_tears.svg"
+  },
+  {
+    "character": "mitu",
+    "view": "front",
+    "emotion": "angry",
+    "label_bn": "রাগ",
+    "file": "mitu-front-angry.svg"
+  },
+  {
+    "character": "mitu",
+    "view": "front",
+    "emotion": "hurt",
+    "label_bn": "অভিমান",
+    "file": "mitu-front-hurt.svg"
+  },
+  {
+    "character": "mitu",
+    "view": "front",
+    "emotion": "surprise",
+    "label_bn": "বিস্ময়",
+    "file": "mitu-front-surprise.svg"
+  },
+  {
+    "character": "mitu",
+    "view": "front",
+    "emotion": "worried",
+    "label_bn": "চিন্তা",
+    "file": "mitu-front-worried.svg"
+  },
+  {
+    "character": "mitu",
+    "view": "front",
+    "emotion": "afraid",
+    "label_bn": "ভয়",
+    "file": "mitu-front-afraid.svg"
+  },
+  {
+    "character": "mitu",
+    "view": "front",
+    "emotion": "shy",
+    "label_bn": "লজ্জা",
+    "file": "mitu-front-shy.svg"
+  },
+  {
+    "character": "mitu",
+    "view": "front",
+    "emotion": "affection",
+    "label_bn": "মমতা",
+    "file": "mitu-front-affection.svg"
+  },
+  {
+    "character": "mitu",
+    "view": "front",
+    "emotion": "laugh",
+    "label_bn": "প্রাণখোলা হাসি",
+    "file": "mitu-front-laugh.svg"
+  },
+  {
+    "character": "mitu",
+    "view": "front",
+    "emotion": "grin",
+    "label_bn": "দুষ্টু হাসি",
+    "file": "mitu-front-grin.svg"
+  },
+  {
+    "character": "mitu",
+    "view": "front",
+    "emotion": "relief",
+    "label_bn": "স্বস্তি",
+    "file": "mitu-front-relief.svg"
+  },
+  {
+    "character": "mitu",
+    "view": "front",
+    "emotion": "proud",
+    "label_bn": "গর্ব",
+    "file": "mitu-front-proud.svg"
+  },
+  {
+    "character": "mitu",
+    "view": "front",
+    "emotion": "determined",
+    "label_bn": "দৃঢ় সংকল্প",
+    "file": "mitu-front-determined.svg"
+  },
+  {
+    "character": "mitu",
+    "view": "front",
+    "emotion": "annoyed",
+    "label_bn": "বিরক্তি",
+    "file": "mitu-front-annoyed.svg"
+  },
+  {
+    "character": "mitu",
+    "view": "front",
+    "emotion": "suspicious",
+    "label_bn": "সন্দেহ",
+    "file": "mitu-front-suspicious.svg"
+  },
+  {
+    "character": "mitu",
+    "view": "front",
+    "emotion": "confused",
+    "label_bn": "বিভ্রান্তি",
+    "file": "mitu-front-confused.svg"
+  },
+  {
+    "character": "mitu",
+    "view": "front",
+    "emotion": "disbelief",
+    "label_bn": "অবিশ্বাস",
+    "file": "mitu-front-disbelief.svg"
+  },
+  {
+    "character": "mitu",
+    "view": "front",
+    "emotion": "shocked",
+    "label_bn": "হতবাক",
+    "file": "mitu-front-shocked.svg"
+  },
+  {
+    "character": "mitu",
+    "view": "front",
+    "emotion": "panic",
+    "label_bn": "আতঙ্ক",
+    "file": "mitu-front-panic.svg"
+  },
+  {
+    "character": "mitu",
+    "view": "front",
+    "emotion": "crying",
+    "label_bn": "কান্না",
+    "file": "mitu-front-crying.svg"
+  },
+  {
+    "character": "mitu",
+    "view": "front",
+    "emotion": "sobbing",
+    "label_bn": "ফুঁপিয়ে কান্না",
+    "file": "mitu-front-sobbing.svg"
+  },
+  {
+    "character": "mitu",
+    "view": "front",
+    "emotion": "pleading",
+    "label_bn": "অনুরোধ",
+    "file": "mitu-front-pleading.svg"
+  },
+  {
+    "character": "mitu",
+    "view": "front",
+    "emotion": "guilty",
+    "label_bn": "অপরাধবোধ",
+    "file": "mitu-front-guilty.svg"
+  },
+  {
+    "character": "mitu",
+    "view": "front",
+    "emotion": "embarrassed",
+    "label_bn": "অপ্রস্তুত",
+    "file": "mitu-front-embarrassed.svg"
+  },
+  {
+    "character": "mitu",
+    "view": "front",
+    "emotion": "awkward",
+    "label_bn": "অস্বস্তি",
+    "file": "mitu-front-awkward.svg"
+  },
+  {
+    "character": "mitu",
+    "view": "front",
+    "emotion": "sleepy",
+    "label_bn": "ঘুমঘুম",
+    "file": "mitu-front-sleepy.svg"
+  },
+  {
+    "character": "mitu",
+    "view": "front",
+    "emotion": "tired",
+    "label_bn": "ক্লান্তি",
+    "file": "mitu-front-tired.svg"
+  },
+  {
+    "character": "mitu",
+    "view": "front",
+    "emotion": "bored",
+    "label_bn": "একঘেয়েমি",
+    "file": "mitu-front-bored.svg"
+  },
+  {
+    "character": "mitu",
+    "view": "front",
+    "emotion": "disgust",
+    "label_bn": "বিতৃষ্ণা",
+    "file": "mitu-front-disgust.svg"
+  },
+  {
+    "character": "mitu",
+    "view": "front",
+    "emotion": "curious",
+    "label_bn": "কৌতূহল",
+    "file": "mitu-front-curious.svg"
+  },
+  {
+    "character": "mitu",
+    "view": "front",
+    "emotion": "thinking",
+    "label_bn": "গভীর ভাবনা",
+    "file": "mitu-front-thinking.svg"
+  },
+  {
+    "character": "mitu",
+    "view": "front",
+    "emotion": "touched",
+    "label_bn": "আবেগে আপ্লুত",
+    "file": "mitu-front-touched.svg"
+  },
+  {
+    "character": "mitu",
+    "view": "profile",
+    "emotion": "neutral",
+    "label_bn": "স্বাভাবিক",
+    "file": "mitu-profile-neutral.svg"
+  },
+  {
+    "character": "mitu",
+    "view": "profile",
+    "emotion": "smile",
+    "label_bn": "মৃদু হাসি",
+    "file": "mitu-profile-smile.svg"
+  },
+  {
+    "character": "mitu",
+    "view": "profile",
+    "emotion": "joy",
+    "label_bn": "আনন্দ",
+    "file": "mitu-profile-joy.svg"
+  },
+  {
+    "character": "mitu",
+    "view": "profile",
+    "emotion": "sad",
+    "label_bn": "দুঃখ",
+    "file": "mitu-profile-sad.svg"
+  },
+  {
+    "character": "mitu",
+    "view": "profile",
+    "emotion": "held_tears",
+    "label_bn": "কান্না চেপে রাখা",
+    "file": "mitu-profile-held_tears.svg"
+  },
+  {
+    "character": "mitu",
+    "view": "profile",
+    "emotion": "angry",
+    "label_bn": "রাগ",
+    "file": "mitu-profile-angry.svg"
+  },
+  {
+    "character": "mitu",
+    "view": "profile",
+    "emotion": "hurt",
+    "label_bn": "অভিমান",
+    "file": "mitu-profile-hurt.svg"
+  },
+  {
+    "character": "mitu",
+    "view": "profile",
+    "emotion": "surprise",
+    "label_bn": "বিস্ময়",
+    "file": "mitu-profile-surprise.svg"
+  },
+  {
+    "character": "mitu",
+    "view": "profile",
+    "emotion": "worried",
+    "label_bn": "চিন্তা",
+    "file": "mitu-profile-worried.svg"
+  },
+  {
+    "character": "mitu",
+    "view": "profile",
+    "emotion": "afraid",
+    "label_bn": "ভয়",
+    "file": "mitu-profile-afraid.svg"
+  },
+  {
+    "character": "mitu",
+    "view": "profile",
+    "emotion": "shy",
+    "label_bn": "লজ্জা",
+    "file": "mitu-profile-shy.svg"
+  },
+  {
+    "character": "mitu",
+    "view": "profile",
+    "emotion": "affection",
+    "label_bn": "মমতা",
+    "file": "mitu-profile-affection.svg"
+  },
+  {
+    "character": "mitu",
+    "view": "profile",
+    "emotion": "laugh",
+    "label_bn": "প্রাণখোলা হাসি",
+    "file": "mitu-profile-laugh.svg"
+  },
+  {
+    "character": "mitu",
+    "view": "profile",
+    "emotion": "grin",
+    "label_bn": "দুষ্টু হাসি",
+    "file": "mitu-profile-grin.svg"
+  },
+  {
+    "character": "mitu",
+    "view": "profile",
+    "emotion": "relief",
+    "label_bn": "স্বস্তি",
+    "file": "mitu-profile-relief.svg"
+  },
+  {
+    "character": "mitu",
+    "view": "profile",
+    "emotion": "proud",
+    "label_bn": "গর্ব",
+    "file": "mitu-profile-proud.svg"
+  },
+  {
+    "character": "mitu",
+    "view": "profile",
+    "emotion": "determined",
+    "label_bn": "দৃঢ় সংকল্প",
+    "file": "mitu-profile-determined.svg"
+  },
+  {
+    "character": "mitu",
+    "view": "profile",
+    "emotion": "annoyed",
+    "label_bn": "বিরক্তি",
+    "file": "mitu-profile-annoyed.svg"
+  },
+  {
+    "character": "mitu",
+    "view": "profile",
+    "emotion": "suspicious",
+    "label_bn": "সন্দেহ",
+    "file": "mitu-profile-suspicious.svg"
+  },
+  {
+    "character": "mitu",
+    "view": "profile",
+    "emotion": "confused",
+    "label_bn": "বিভ্রান্তি",
+    "file": "mitu-profile-confused.svg"
+  },
+  {
+    "character": "mitu",
+    "view": "profile",
+    "emotion": "disbelief",
+    "label_bn": "অবিশ্বাস",
+    "file": "mitu-profile-disbelief.svg"
+  },
+  {
+    "character": "mitu",
+    "view": "profile",
+    "emotion": "shocked",
+    "label_bn": "হতবাক",
+    "file": "mitu-profile-shocked.svg"
+  },
+  {
+    "character": "mitu",
+    "view": "profile",
+    "emotion": "panic",
+    "label_bn": "আতঙ্ক",
+    "file": "mitu-profile-panic.svg"
+  },
+  {
+    "character": "mitu",
+    "view": "profile",
+    "emotion": "crying",
+    "label_bn": "কান্না",
+    "file": "mitu-profile-crying.svg"
+  },
+  {
+    "character": "mitu",
+    "view": "profile",
+    "emotion": "sobbing",
+    "label_bn": "ফুঁপিয়ে কান্না",
+    "file": "mitu-profile-sobbing.svg"
+  },
+  {
+    "character": "mitu",
+    "view": "profile",
+    "emotion": "pleading",
+    "label_bn": "অনুরোধ",
+    "file": "mitu-profile-pleading.svg"
+  },
+  {
+    "character": "mitu",
+    "view": "profile",
+    "emotion": "guilty",
+    "label_bn": "অপরাধবোধ",
+    "file": "mitu-profile-guilty.svg"
+  },
+  {
+    "character": "mitu",
+    "view": "profile",
+    "emotion": "embarrassed",
+    "label_bn": "অপ্রস্তুত",
+    "file": "mitu-profile-embarrassed.svg"
+  },
+  {
+    "character": "mitu",
+    "view": "profile",
+    "emotion": "awkward",
+    "label_bn": "অস্বস্তি",
+    "file": "mitu-profile-awkward.svg"
+  },
+  {
+    "character": "mitu",
+    "view": "profile",
+    "emotion": "sleepy",
+    "label_bn": "ঘুমঘুম",
+    "file": "mitu-profile-sleepy.svg"
+  },
+  {
+    "character": "mitu",
+    "view": "profile",
+    "emotion": "tired",
+    "label_bn": "ক্লান্তি",
+    "file": "mitu-profile-tired.svg"
+  },
+  {
+    "character": "mitu",
+    "view": "profile",
+    "emotion": "bored",
+    "label_bn": "একঘেয়েমি",
+    "file": "mitu-profile-bored.svg"
+  },
+  {
+    "character": "mitu",
+    "view": "profile",
+    "emotion": "disgust",
+    "label_bn": "বিতৃষ্ণা",
+    "file": "mitu-profile-disgust.svg"
+  },
+  {
+    "character": "mitu",
+    "view": "profile",
+    "emotion": "curious",
+    "label_bn": "কৌতূহল",
+    "file": "mitu-profile-curious.svg"
+  },
+  {
+    "character": "mitu",
+    "view": "profile",
+    "emotion": "thinking",
+    "label_bn": "গভীর ভাবনা",
+    "file": "mitu-profile-thinking.svg"
+  },
+  {
+    "character": "mitu",
+    "view": "profile",
+    "emotion": "touched",
+    "label_bn": "আবেগে আপ্লুত",
+    "file": "mitu-profile-touched.svg"
+  },
+  {
+    "character": "amena",
+    "view": "front",
+    "emotion": "neutral",
+    "label_bn": "স্বাভাবিক",
+    "file": "amena-front-neutral.svg"
+  },
+  {
+    "character": "amena",
+    "view": "front",
+    "emotion": "smile",
+    "label_bn": "মৃদু হাসি",
+    "file": "amena-front-smile.svg"
+  },
+  {
+    "character": "amena",
+    "view": "front",
+    "emotion": "joy",
+    "label_bn": "আনন্দ",
+    "file": "amena-front-joy.svg"
+  },
+  {
+    "character": "amena",
+    "view": "front",
+    "emotion": "sad",
+    "label_bn": "দুঃখ",
+    "file": "amena-front-sad.svg"
+  },
+  {
+    "character": "amena",
+    "view": "front",
+    "emotion": "held_tears",
+    "label_bn": "কান্না চেপে রাখা",
+    "file": "amena-front-held_tears.svg"
+  },
+  {
+    "character": "amena",
+    "view": "front",
+    "emotion": "angry",
+    "label_bn": "রাগ",
+    "file": "amena-front-angry.svg"
+  },
+  {
+    "character": "amena",
+    "view": "front",
+    "emotion": "hurt",
+    "label_bn": "অভিমান",
+    "file": "amena-front-hurt.svg"
+  },
+  {
+    "character": "amena",
+    "view": "front",
+    "emotion": "surprise",
+    "label_bn": "বিস্ময়",
+    "file": "amena-front-surprise.svg"
+  },
+  {
+    "character": "amena",
+    "view": "front",
+    "emotion": "worried",
+    "label_bn": "চিন্তা",
+    "file": "amena-front-worried.svg"
+  },
+  {
+    "character": "amena",
+    "view": "front",
+    "emotion": "afraid",
+    "label_bn": "ভয়",
+    "file": "amena-front-afraid.svg"
+  },
+  {
+    "character": "amena",
+    "view": "front",
+    "emotion": "shy",
+    "label_bn": "লজ্জা",
+    "file": "amena-front-shy.svg"
+  },
+  {
+    "character": "amena",
+    "view": "front",
+    "emotion": "affection",
+    "label_bn": "মমতা",
+    "file": "amena-front-affection.svg"
+  },
+  {
+    "character": "amena",
+    "view": "front",
+    "emotion": "laugh",
+    "label_bn": "প্রাণখোলা হাসি",
+    "file": "amena-front-laugh.svg"
+  },
+  {
+    "character": "amena",
+    "view": "front",
+    "emotion": "grin",
+    "label_bn": "দুষ্টু হাসি",
+    "file": "amena-front-grin.svg"
+  },
+  {
+    "character": "amena",
+    "view": "front",
+    "emotion": "relief",
+    "label_bn": "স্বস্তি",
+    "file": "amena-front-relief.svg"
+  },
+  {
+    "character": "amena",
+    "view": "front",
+    "emotion": "proud",
+    "label_bn": "গর্ব",
+    "file": "amena-front-proud.svg"
+  },
+  {
+    "character": "amena",
+    "view": "front",
+    "emotion": "determined",
+    "label_bn": "দৃঢ় সংকল্প",
+    "file": "amena-front-determined.svg"
+  },
+  {
+    "character": "amena",
+    "view": "front",
+    "emotion": "annoyed",
+    "label_bn": "বিরক্তি",
+    "file": "amena-front-annoyed.svg"
+  },
+  {
+    "character": "amena",
+    "view": "front",
+    "emotion": "suspicious",
+    "label_bn": "সন্দেহ",
+    "file": "amena-front-suspicious.svg"
+  },
+  {
+    "character": "amena",
+    "view": "front",
+    "emotion": "confused",
+    "label_bn": "বিভ্রান্তি",
+    "file": "amena-front-confused.svg"
+  },
+  {
+    "character": "amena",
+    "view": "front",
+    "emotion": "disbelief",
+    "label_bn": "অবিশ্বাস",
+    "file": "amena-front-disbelief.svg"
+  },
+  {
+    "character": "amena",
+    "view": "front",
+    "emotion": "shocked",
+    "label_bn": "হতবাক",
+    "file": "amena-front-shocked.svg"
+  },
+  {
+    "character": "amena",
+    "view": "front",
+    "emotion": "panic",
+    "label_bn": "আতঙ্ক",
+    "file": "amena-front-panic.svg"
+  },
+  {
+    "character": "amena",
+    "view": "front",
+    "emotion": "crying",
+    "label_bn": "কান্না",
+    "file": "amena-front-crying.svg"
+  },
+  {
+    "character": "amena",
+    "view": "front",
+    "emotion": "sobbing",
+    "label_bn": "ফুঁপিয়ে কান্না",
+    "file": "amena-front-sobbing.svg"
+  },
+  {
+    "character": "amena",
+    "view": "front",
+    "emotion": "pleading",
+    "label_bn": "অনুরোধ",
+    "file": "amena-front-pleading.svg"
+  },
+  {
+    "character": "amena",
+    "view": "front",
+    "emotion": "guilty",
+    "label_bn": "অপরাধবোধ",
+    "file": "amena-front-guilty.svg"
+  },
+  {
+    "character": "amena",
+    "view": "front",
+    "emotion": "embarrassed",
+    "label_bn": "অপ্রস্তুত",
+    "file": "amena-front-embarrassed.svg"
+  },
+  {
+    "character": "amena",
+    "view": "front",
+    "emotion": "awkward",
+    "label_bn": "অস্বস্তি",
+    "file": "amena-front-awkward.svg"
+  },
+  {
+    "character": "amena",
+    "view": "front",
+    "emotion": "sleepy",
+    "label_bn": "ঘুমঘুম",
+    "file": "amena-front-sleepy.svg"
+  },
+  {
+    "character": "amena",
+    "view": "front",
+    "emotion": "tired",
+    "label_bn": "ক্লান্তি",
+    "file": "amena-front-tired.svg"
+  },
+  {
+    "character": "amena",
+    "view": "front",
+    "emotion": "bored",
+    "label_bn": "একঘেয়েমি",
+    "file": "amena-front-bored.svg"
+  },
+  {
+    "character": "amena",
+    "view": "front",
+    "emotion": "disgust",
+    "label_bn": "বিতৃষ্ণা",
+    "file": "amena-front-disgust.svg"
+  },
+  {
+    "character": "amena",
+    "view": "front",
+    "emotion": "curious",
+    "label_bn": "কৌতূহল",
+    "file": "amena-front-curious.svg"
+  },
+  {
+    "character": "amena",
+    "view": "front",
+    "emotion": "thinking",
+    "label_bn": "গভীর ভাবনা",
+    "file": "amena-front-thinking.svg"
+  },
+  {
+    "character": "amena",
+    "view": "front",
+    "emotion": "touched",
+    "label_bn": "আবেগে আপ্লুত",
+    "file": "amena-front-touched.svg"
+  },
+  {
+    "character": "amena",
+    "view": "profile",
+    "emotion": "neutral",
+    "label_bn": "স্বাভাবিক",
+    "file": "amena-profile-neutral.svg"
+  },
+  {
+    "character": "amena",
+    "view": "profile",
+    "emotion": "smile",
+    "label_bn": "মৃদু হাসি",
+    "file": "amena-profile-smile.svg"
+  },
+  {
+    "character": "amena",
+    "view": "profile",
+    "emotion": "joy",
+    "label_bn": "আনন্দ",
+    "file": "amena-profile-joy.svg"
+  },
+  {
+    "character": "amena",
+    "view": "profile",
+    "emotion": "sad",
+    "label_bn": "দুঃখ",
+    "file": "amena-profile-sad.svg"
+  },
+  {
+    "character": "amena",
+    "view": "profile",
+    "emotion": "held_tears",
+    "label_bn": "কান্না চেপে রাখা",
+    "file": "amena-profile-held_tears.svg"
+  },
+  {
+    "character": "amena",
+    "view": "profile",
+    "emotion": "angry",
+    "label_bn": "রাগ",
+    "file": "amena-profile-angry.svg"
+  },
+  {
+    "character": "amena",
+    "view": "profile",
+    "emotion": "hurt",
+    "label_bn": "অভিমান",
+    "file": "amena-profile-hurt.svg"
+  },
+  {
+    "character": "amena",
+    "view": "profile",
+    "emotion": "surprise",
+    "label_bn": "বিস্ময়",
+    "file": "amena-profile-surprise.svg"
+  },
+  {
+    "character": "amena",
+    "view": "profile",
+    "emotion": "worried",
+    "label_bn": "চিন্তা",
+    "file": "amena-profile-worried.svg"
+  },
+  {
+    "character": "amena",
+    "view": "profile",
+    "emotion": "afraid",
+    "label_bn": "ভয়",
+    "file": "amena-profile-afraid.svg"
+  },
+  {
+    "character": "amena",
+    "view": "profile",
+    "emotion": "shy",
+    "label_bn": "লজ্জা",
+    "file": "amena-profile-shy.svg"
+  },
+  {
+    "character": "amena",
+    "view": "profile",
+    "emotion": "affection",
+    "label_bn": "মমতা",
+    "file": "amena-profile-affection.svg"
+  },
+  {
+    "character": "amena",
+    "view": "profile",
+    "emotion": "laugh",
+    "label_bn": "প্রাণখোলা হাসি",
+    "file": "amena-profile-laugh.svg"
+  },
+  {
+    "character": "amena",
+    "view": "profile",
+    "emotion": "grin",
+    "label_bn": "দুষ্টু হাসি",
+    "file": "amena-profile-grin.svg"
+  },
+  {
+    "character": "amena",
+    "view": "profile",
+    "emotion": "relief",
+    "label_bn": "স্বস্তি",
+    "file": "amena-profile-relief.svg"
+  },
+  {
+    "character": "amena",
+    "view": "profile",
+    "emotion": "proud",
+    "label_bn": "গর্ব",
+    "file": "amena-profile-proud.svg"
+  },
+  {
+    "character": "amena",
+    "view": "profile",
+    "emotion": "determined",
+    "label_bn": "দৃঢ় সংকল্প",
+    "file": "amena-profile-determined.svg"
+  },
+  {
+    "character": "amena",
+    "view": "profile",
+    "emotion": "annoyed",
+    "label_bn": "বিরক্তি",
+    "file": "amena-profile-annoyed.svg"
+  },
+  {
+    "character": "amena",
+    "view": "profile",
+    "emotion": "suspicious",
+    "label_bn": "সন্দেহ",
+    "file": "amena-profile-suspicious.svg"
+  },
+  {
+    "character": "amena",
+    "view": "profile",
+    "emotion": "confused",
+    "label_bn": "বিভ্রান্তি",
+    "file": "amena-profile-confused.svg"
+  },
+  {
+    "character": "amena",
+    "view": "profile",
+    "emotion": "disbelief",
+    "label_bn": "অবিশ্বাস",
+    "file": "amena-profile-disbelief.svg"
+  },
+  {
+    "character": "amena",
+    "view": "profile",
+    "emotion": "shocked",
+    "label_bn": "হতবাক",
+    "file": "amena-profile-shocked.svg"
+  },
+  {
+    "character": "amena",
+    "view": "profile",
+    "emotion": "panic",
+    "label_bn": "আতঙ্ক",
+    "file": "amena-profile-panic.svg"
+  },
+  {
+    "character": "amena",
+    "view": "profile",
+    "emotion": "crying",
+    "label_bn": "কান্না",
+    "file": "amena-profile-crying.svg"
+  },
+  {
+    "character": "amena",
+    "view": "profile",
+    "emotion": "sobbing",
+    "label_bn": "ফুঁপিয়ে কান্না",
+    "file": "amena-profile-sobbing.svg"
+  },
+  {
+    "character": "amena",
+    "view": "profile",
+    "emotion": "pleading",
+    "label_bn": "অনুরোধ",
+    "file": "amena-profile-pleading.svg"
+  },
+  {
+    "character": "amena",
+    "view": "profile",
+    "emotion": "guilty",
+    "label_bn": "অপরাধবোধ",
+    "file": "amena-profile-guilty.svg"
+  },
+  {
+    "character": "amena",
+    "view": "profile",
+    "emotion": "embarrassed",
+    "label_bn": "অপ্রস্তুত",
+    "file": "amena-profile-embarrassed.svg"
+  },
+  {
+    "character": "amena",
+    "view": "profile",
+    "emotion": "awkward",
+    "label_bn": "অস্বস্তি",
+    "file": "amena-profile-awkward.svg"
+  },
+  {
+    "character": "amena",
+    "view": "profile",
+    "emotion": "sleepy",
+    "label_bn": "ঘুমঘুম",
+    "file": "amena-profile-sleepy.svg"
+  },
+  {
+    "character": "amena",
+    "view": "profile",
+    "emotion": "tired",
+    "label_bn": "ক্লান্তি",
+    "file": "amena-profile-tired.svg"
+  },
+  {
+    "character": "amena",
+    "view": "profile",
+    "emotion": "bored",
+    "label_bn": "একঘেয়েমি",
+    "file": "amena-profile-bored.svg"
+  },
+  {
+    "character": "amena",
+    "view": "profile",
+    "emotion": "disgust",
+    "label_bn": "বিতৃষ্ণা",
+    "file": "amena-profile-disgust.svg"
+  },
+  {
+    "character": "amena",
+    "view": "profile",
+    "emotion": "curious",
+    "label_bn": "কৌতূহল",
+    "file": "amena-profile-curious.svg"
+  },
+  {
+    "character": "amena",
+    "view": "profile",
+    "emotion": "thinking",
+    "label_bn": "গভীর ভাবনা",
+    "file": "amena-profile-thinking.svg"
+  },
+  {
+    "character": "amena",
+    "view": "profile",
+    "emotion": "touched",
+    "label_bn": "আবেগে আপ্লুত",
+    "file": "amena-profile-touched.svg"
+  },
+  {
+    "character": "anwar",
+    "view": "front",
+    "emotion": "neutral",
+    "label_bn": "স্বাভাবিক",
+    "file": "anwar-front-neutral.svg"
+  },
+  {
+    "character": "anwar",
+    "view": "front",
+    "emotion": "smile",
+    "label_bn": "মৃদু হাসি",
+    "file": "anwar-front-smile.svg"
+  },
+  {
+    "character": "anwar",
+    "view": "front",
+    "emotion": "joy",
+    "label_bn": "আনন্দ",
+    "file": "anwar-front-joy.svg"
+  },
+  {
+    "character": "anwar",
+    "view": "front",
+    "emotion": "sad",
+    "label_bn": "দুঃখ",
+    "file": "anwar-front-sad.svg"
+  },
+  {
+    "character": "anwar",
+    "view": "front",
+    "emotion": "held_tears",
+    "label_bn": "কান্না চেপে রাখা",
+    "file": "anwar-front-held_tears.svg"
+  },
+  {
+    "character": "anwar",
+    "view": "front",
+    "emotion": "angry",
+    "label_bn": "রাগ",
+    "file": "anwar-front-angry.svg"
+  },
+  {
+    "character": "anwar",
+    "view": "front",
+    "emotion": "hurt",
+    "label_bn": "অভিমান",
+    "file": "anwar-front-hurt.svg"
+  },
+  {
+    "character": "anwar",
+    "view": "front",
+    "emotion": "surprise",
+    "label_bn": "বিস্ময়",
+    "file": "anwar-front-surprise.svg"
+  },
+  {
+    "character": "anwar",
+    "view": "front",
+    "emotion": "worried",
+    "label_bn": "চিন্তা",
+    "file": "anwar-front-worried.svg"
+  },
+  {
+    "character": "anwar",
+    "view": "front",
+    "emotion": "afraid",
+    "label_bn": "ভয়",
+    "file": "anwar-front-afraid.svg"
+  },
+  {
+    "character": "anwar",
+    "view": "front",
+    "emotion": "shy",
+    "label_bn": "লজ্জা",
+    "file": "anwar-front-shy.svg"
+  },
+  {
+    "character": "anwar",
+    "view": "front",
+    "emotion": "affection",
+    "label_bn": "মমতা",
+    "file": "anwar-front-affection.svg"
+  },
+  {
+    "character": "anwar",
+    "view": "front",
+    "emotion": "laugh",
+    "label_bn": "প্রাণখোলা হাসি",
+    "file": "anwar-front-laugh.svg"
+  },
+  {
+    "character": "anwar",
+    "view": "front",
+    "emotion": "grin",
+    "label_bn": "দুষ্টু হাসি",
+    "file": "anwar-front-grin.svg"
+  },
+  {
+    "character": "anwar",
+    "view": "front",
+    "emotion": "relief",
+    "label_bn": "স্বস্তি",
+    "file": "anwar-front-relief.svg"
+  },
+  {
+    "character": "anwar",
+    "view": "front",
+    "emotion": "proud",
+    "label_bn": "গর্ব",
+    "file": "anwar-front-proud.svg"
+  },
+  {
+    "character": "anwar",
+    "view": "front",
+    "emotion": "determined",
+    "label_bn": "দৃঢ় সংকল্প",
+    "file": "anwar-front-determined.svg"
+  },
+  {
+    "character": "anwar",
+    "view": "front",
+    "emotion": "annoyed",
+    "label_bn": "বিরক্তি",
+    "file": "anwar-front-annoyed.svg"
+  },
+  {
+    "character": "anwar",
+    "view": "front",
+    "emotion": "suspicious",
+    "label_bn": "সন্দেহ",
+    "file": "anwar-front-suspicious.svg"
+  },
+  {
+    "character": "anwar",
+    "view": "front",
+    "emotion": "confused",
+    "label_bn": "বিভ্রান্তি",
+    "file": "anwar-front-confused.svg"
+  },
+  {
+    "character": "anwar",
+    "view": "front",
+    "emotion": "disbelief",
+    "label_bn": "অবিশ্বাস",
+    "file": "anwar-front-disbelief.svg"
+  },
+  {
+    "character": "anwar",
+    "view": "front",
+    "emotion": "shocked",
+    "label_bn": "হতবাক",
+    "file": "anwar-front-shocked.svg"
+  },
+  {
+    "character": "anwar",
+    "view": "front",
+    "emotion": "panic",
+    "label_bn": "আতঙ্ক",
+    "file": "anwar-front-panic.svg"
+  },
+  {
+    "character": "anwar",
+    "view": "front",
+    "emotion": "crying",
+    "label_bn": "কান্না",
+    "file": "anwar-front-crying.svg"
+  },
+  {
+    "character": "anwar",
+    "view": "front",
+    "emotion": "sobbing",
+    "label_bn": "ফুঁপিয়ে কান্না",
+    "file": "anwar-front-sobbing.svg"
+  },
+  {
+    "character": "anwar",
+    "view": "front",
+    "emotion": "pleading",
+    "label_bn": "অনুরোধ",
+    "file": "anwar-front-pleading.svg"
+  },
+  {
+    "character": "anwar",
+    "view": "front",
+    "emotion": "guilty",
+    "label_bn": "অপরাধবোধ",
+    "file": "anwar-front-guilty.svg"
+  },
+  {
+    "character": "anwar",
+    "view": "front",
+    "emotion": "embarrassed",
+    "label_bn": "অপ্রস্তুত",
+    "file": "anwar-front-embarrassed.svg"
+  },
+  {
+    "character": "anwar",
+    "view": "front",
+    "emotion": "awkward",
+    "label_bn": "অস্বস্তি",
+    "file": "anwar-front-awkward.svg"
+  },
+  {
+    "character": "anwar",
+    "view": "front",
+    "emotion": "sleepy",
+    "label_bn": "ঘুমঘুম",
+    "file": "anwar-front-sleepy.svg"
+  },
+  {
+    "character": "anwar",
+    "view": "front",
+    "emotion": "tired",
+    "label_bn": "ক্লান্তি",
+    "file": "anwar-front-tired.svg"
+  },
+  {
+    "character": "anwar",
+    "view": "front",
+    "emotion": "bored",
+    "label_bn": "একঘেয়েমি",
+    "file": "anwar-front-bored.svg"
+  },
+  {
+    "character": "anwar",
+    "view": "front",
+    "emotion": "disgust",
+    "label_bn": "বিতৃষ্ণা",
+    "file": "anwar-front-disgust.svg"
+  },
+  {
+    "character": "anwar",
+    "view": "front",
+    "emotion": "curious",
+    "label_bn": "কৌতূহল",
+    "file": "anwar-front-curious.svg"
+  },
+  {
+    "character": "anwar",
+    "view": "front",
+    "emotion": "thinking",
+    "label_bn": "গভীর ভাবনা",
+    "file": "anwar-front-thinking.svg"
+  },
+  {
+    "character": "anwar",
+    "view": "front",
+    "emotion": "touched",
+    "label_bn": "আবেগে আপ্লুত",
+    "file": "anwar-front-touched.svg"
+  },
+  {
+    "character": "anwar",
+    "view": "profile",
+    "emotion": "neutral",
+    "label_bn": "স্বাভাবিক",
+    "file": "anwar-profile-neutral.svg"
+  },
+  {
+    "character": "anwar",
+    "view": "profile",
+    "emotion": "smile",
+    "label_bn": "মৃদু হাসি",
+    "file": "anwar-profile-smile.svg"
+  },
+  {
+    "character": "anwar",
+    "view": "profile",
+    "emotion": "joy",
+    "label_bn": "আনন্দ",
+    "file": "anwar-profile-joy.svg"
+  },
+  {
+    "character": "anwar",
+    "view": "profile",
+    "emotion": "sad",
+    "label_bn": "দুঃখ",
+    "file": "anwar-profile-sad.svg"
+  },
+  {
+    "character": "anwar",
+    "view": "profile",
+    "emotion": "held_tears",
+    "label_bn": "কান্না চেপে রাখা",
+    "file": "anwar-profile-held_tears.svg"
+  },
+  {
+    "character": "anwar",
+    "view": "profile",
+    "emotion": "angry",
+    "label_bn": "রাগ",
+    "file": "anwar-profile-angry.svg"
+  },
+  {
+    "character": "anwar",
+    "view": "profile",
+    "emotion": "hurt",
+    "label_bn": "অভিমান",
+    "file": "anwar-profile-hurt.svg"
+  },
+  {
+    "character": "anwar",
+    "view": "profile",
+    "emotion": "surprise",
+    "label_bn": "বিস্ময়",
+    "file": "anwar-profile-surprise.svg"
+  },
+  {
+    "character": "anwar",
+    "view": "profile",
+    "emotion": "worried",
+    "label_bn": "চিন্তা",
+    "file": "anwar-profile-worried.svg"
+  },
+  {
+    "character": "anwar",
+    "view": "profile",
+    "emotion": "afraid",
+    "label_bn": "ভয়",
+    "file": "anwar-profile-afraid.svg"
+  },
+  {
+    "character": "anwar",
+    "view": "profile",
+    "emotion": "shy",
+    "label_bn": "লজ্জা",
+    "file": "anwar-profile-shy.svg"
+  },
+  {
+    "character": "anwar",
+    "view": "profile",
+    "emotion": "affection",
+    "label_bn": "মমতা",
+    "file": "anwar-profile-affection.svg"
+  },
+  {
+    "character": "anwar",
+    "view": "profile",
+    "emotion": "laugh",
+    "label_bn": "প্রাণখোলা হাসি",
+    "file": "anwar-profile-laugh.svg"
+  },
+  {
+    "character": "anwar",
+    "view": "profile",
+    "emotion": "grin",
+    "label_bn": "দুষ্টু হাসি",
+    "file": "anwar-profile-grin.svg"
+  },
+  {
+    "character": "anwar",
+    "view": "profile",
+    "emotion": "relief",
+    "label_bn": "স্বস্তি",
+    "file": "anwar-profile-relief.svg"
+  },
+  {
+    "character": "anwar",
+    "view": "profile",
+    "emotion": "proud",
+    "label_bn": "গর্ব",
+    "file": "anwar-profile-proud.svg"
+  },
+  {
+    "character": "anwar",
+    "view": "profile",
+    "emotion": "determined",
+    "label_bn": "দৃঢ় সংকল্প",
+    "file": "anwar-profile-determined.svg"
+  },
+  {
+    "character": "anwar",
+    "view": "profile",
+    "emotion": "annoyed",
+    "label_bn": "বিরক্তি",
+    "file": "anwar-profile-annoyed.svg"
+  },
+  {
+    "character": "anwar",
+    "view": "profile",
+    "emotion": "suspicious",
+    "label_bn": "সন্দেহ",
+    "file": "anwar-profile-suspicious.svg"
+  },
+  {
+    "character": "anwar",
+    "view": "profile",
+    "emotion": "confused",
+    "label_bn": "বিভ্রান্তি",
+    "file": "anwar-profile-confused.svg"
+  },
+  {
+    "character": "anwar",
+    "view": "profile",
+    "emotion": "disbelief",
+    "label_bn": "অবিশ্বাস",
+    "file": "anwar-profile-disbelief.svg"
+  },
+  {
+    "character": "anwar",
+    "view": "profile",
+    "emotion": "shocked",
+    "label_bn": "হতবাক",
+    "file": "anwar-profile-shocked.svg"
+  },
+  {
+    "character": "anwar",
+    "view": "profile",
+    "emotion": "panic",
+    "label_bn": "আতঙ্ক",
+    "file": "anwar-profile-panic.svg"
+  },
+  {
+    "character": "anwar",
+    "view": "profile",
+    "emotion": "crying",
+    "label_bn": "কান্না",
+    "file": "anwar-profile-crying.svg"
+  },
+  {
+    "character": "anwar",
+    "view": "profile",
+    "emotion": "sobbing",
+    "label_bn": "ফুঁপিয়ে কান্না",
+    "file": "anwar-profile-sobbing.svg"
+  },
+  {
+    "character": "anwar",
+    "view": "profile",
+    "emotion": "pleading",
+    "label_bn": "অনুরোধ",
+    "file": "anwar-profile-pleading.svg"
+  },
+  {
+    "character": "anwar",
+    "view": "profile",
+    "emotion": "guilty",
+    "label_bn": "অপরাধবোধ",
+    "file": "anwar-profile-guilty.svg"
+  },
+  {
+    "character": "anwar",
+    "view": "profile",
+    "emotion": "embarrassed",
+    "label_bn": "অপ্রস্তুত",
+    "file": "anwar-profile-embarrassed.svg"
+  },
+  {
+    "character": "anwar",
+    "view": "profile",
+    "emotion": "awkward",
+    "label_bn": "অস্বস্তি",
+    "file": "anwar-profile-awkward.svg"
+  },
+  {
+    "character": "anwar",
+    "view": "profile",
+    "emotion": "sleepy",
+    "label_bn": "ঘুমঘুম",
+    "file": "anwar-profile-sleepy.svg"
+  },
+  {
+    "character": "anwar",
+    "view": "profile",
+    "emotion": "tired",
+    "label_bn": "ক্লান্তি",
+    "file": "anwar-profile-tired.svg"
+  },
+  {
+    "character": "anwar",
+    "view": "profile",
+    "emotion": "bored",
+    "label_bn": "একঘেয়েমি",
+    "file": "anwar-profile-bored.svg"
+  },
+  {
+    "character": "anwar",
+    "view": "profile",
+    "emotion": "disgust",
+    "label_bn": "বিতৃষ্ণা",
+    "file": "anwar-profile-disgust.svg"
+  },
+  {
+    "character": "anwar",
+    "view": "profile",
+    "emotion": "curious",
+    "label_bn": "কৌতূহল",
+    "file": "anwar-profile-curious.svg"
+  },
+  {
+    "character": "anwar",
+    "view": "profile",
+    "emotion": "thinking",
+    "label_bn": "গভীর ভাবনা",
+    "file": "anwar-profile-thinking.svg"
+  },
+  {
+    "character": "anwar",
+    "view": "profile",
+    "emotion": "touched",
+    "label_bn": "আবেগে আপ্লুত",
+    "file": "anwar-profile-touched.svg"
+  },
+  {
+    "character": "karim",
+    "view": "front",
+    "emotion": "neutral",
+    "label_bn": "স্বাভাবিক",
+    "file": "karim-front-neutral.svg"
+  },
+  {
+    "character": "karim",
+    "view": "front",
+    "emotion": "smile",
+    "label_bn": "মৃদু হাসি",
+    "file": "karim-front-smile.svg"
+  },
+  {
+    "character": "karim",
+    "view": "front",
+    "emotion": "joy",
+    "label_bn": "আনন্দ",
+    "file": "karim-front-joy.svg"
+  },
+  {
+    "character": "karim",
+    "view": "front",
+    "emotion": "sad",
+    "label_bn": "দুঃখ",
+    "file": "karim-front-sad.svg"
+  },
+  {
+    "character": "karim",
+    "view": "front",
+    "emotion": "held_tears",
+    "label_bn": "কান্না চেপে রাখা",
+    "file": "karim-front-held_tears.svg"
+  },
+  {
+    "character": "karim",
+    "view": "front",
+    "emotion": "angry",
+    "label_bn": "রাগ",
+    "file": "karim-front-angry.svg"
+  },
+  {
+    "character": "karim",
+    "view": "front",
+    "emotion": "hurt",
+    "label_bn": "অভিমান",
+    "file": "karim-front-hurt.svg"
+  },
+  {
+    "character": "karim",
+    "view": "front",
+    "emotion": "surprise",
+    "label_bn": "বিস্ময়",
+    "file": "karim-front-surprise.svg"
+  },
+  {
+    "character": "karim",
+    "view": "front",
+    "emotion": "worried",
+    "label_bn": "চিন্তা",
+    "file": "karim-front-worried.svg"
+  },
+  {
+    "character": "karim",
+    "view": "front",
+    "emotion": "afraid",
+    "label_bn": "ভয়",
+    "file": "karim-front-afraid.svg"
+  },
+  {
+    "character": "karim",
+    "view": "front",
+    "emotion": "shy",
+    "label_bn": "লজ্জা",
+    "file": "karim-front-shy.svg"
+  },
+  {
+    "character": "karim",
+    "view": "front",
+    "emotion": "affection",
+    "label_bn": "মমতা",
+    "file": "karim-front-affection.svg"
+  },
+  {
+    "character": "karim",
+    "view": "front",
+    "emotion": "laugh",
+    "label_bn": "প্রাণখোলা হাসি",
+    "file": "karim-front-laugh.svg"
+  },
+  {
+    "character": "karim",
+    "view": "front",
+    "emotion": "grin",
+    "label_bn": "দুষ্টু হাসি",
+    "file": "karim-front-grin.svg"
+  },
+  {
+    "character": "karim",
+    "view": "front",
+    "emotion": "relief",
+    "label_bn": "স্বস্তি",
+    "file": "karim-front-relief.svg"
+  },
+  {
+    "character": "karim",
+    "view": "front",
+    "emotion": "proud",
+    "label_bn": "গর্ব",
+    "file": "karim-front-proud.svg"
+  },
+  {
+    "character": "karim",
+    "view": "front",
+    "emotion": "determined",
+    "label_bn": "দৃঢ় সংকল্প",
+    "file": "karim-front-determined.svg"
+  },
+  {
+    "character": "karim",
+    "view": "front",
+    "emotion": "annoyed",
+    "label_bn": "বিরক্তি",
+    "file": "karim-front-annoyed.svg"
+  },
+  {
+    "character": "karim",
+    "view": "front",
+    "emotion": "suspicious",
+    "label_bn": "সন্দেহ",
+    "file": "karim-front-suspicious.svg"
+  },
+  {
+    "character": "karim",
+    "view": "front",
+    "emotion": "confused",
+    "label_bn": "বিভ্রান্তি",
+    "file": "karim-front-confused.svg"
+  },
+  {
+    "character": "karim",
+    "view": "front",
+    "emotion": "disbelief",
+    "label_bn": "অবিশ্বাস",
+    "file": "karim-front-disbelief.svg"
+  },
+  {
+    "character": "karim",
+    "view": "front",
+    "emotion": "shocked",
+    "label_bn": "হতবাক",
+    "file": "karim-front-shocked.svg"
+  },
+  {
+    "character": "karim",
+    "view": "front",
+    "emotion": "panic",
+    "label_bn": "আতঙ্ক",
+    "file": "karim-front-panic.svg"
+  },
+  {
+    "character": "karim",
+    "view": "front",
+    "emotion": "crying",
+    "label_bn": "কান্না",
+    "file": "karim-front-crying.svg"
+  },
+  {
+    "character": "karim",
+    "view": "front",
+    "emotion": "sobbing",
+    "label_bn": "ফুঁপিয়ে কান্না",
+    "file": "karim-front-sobbing.svg"
+  },
+  {
+    "character": "karim",
+    "view": "front",
+    "emotion": "pleading",
+    "label_bn": "অনুরোধ",
+    "file": "karim-front-pleading.svg"
+  },
+  {
+    "character": "karim",
+    "view": "front",
+    "emotion": "guilty",
+    "label_bn": "অপরাধবোধ",
+    "file": "karim-front-guilty.svg"
+  },
+  {
+    "character": "karim",
+    "view": "front",
+    "emotion": "embarrassed",
+    "label_bn": "অপ্রস্তুত",
+    "file": "karim-front-embarrassed.svg"
+  },
+  {
+    "character": "karim",
+    "view": "front",
+    "emotion": "awkward",
+    "label_bn": "অস্বস্তি",
+    "file": "karim-front-awkward.svg"
+  },
+  {
+    "character": "karim",
+    "view": "front",
+    "emotion": "sleepy",
+    "label_bn": "ঘুমঘুম",
+    "file": "karim-front-sleepy.svg"
+  },
+  {
+    "character": "karim",
+    "view": "front",
+    "emotion": "tired",
+    "label_bn": "ক্লান্তি",
+    "file": "karim-front-tired.svg"
+  },
+  {
+    "character": "karim",
+    "view": "front",
+    "emotion": "bored",
+    "label_bn": "একঘেয়েমি",
+    "file": "karim-front-bored.svg"
+  },
+  {
+    "character": "karim",
+    "view": "front",
+    "emotion": "disgust",
+    "label_bn": "বিতৃষ্ণা",
+    "file": "karim-front-disgust.svg"
+  },
+  {
+    "character": "karim",
+    "view": "front",
+    "emotion": "curious",
+    "label_bn": "কৌতূহল",
+    "file": "karim-front-curious.svg"
+  },
+  {
+    "character": "karim",
+    "view": "front",
+    "emotion": "thinking",
+    "label_bn": "গভীর ভাবনা",
+    "file": "karim-front-thinking.svg"
+  },
+  {
+    "character": "karim",
+    "view": "front",
+    "emotion": "touched",
+    "label_bn": "আবেগে আপ্লুত",
+    "file": "karim-front-touched.svg"
+  },
+  {
+    "character": "karim",
+    "view": "profile",
+    "emotion": "neutral",
+    "label_bn": "স্বাভাবিক",
+    "file": "karim-profile-neutral.svg"
+  },
+  {
+    "character": "karim",
+    "view": "profile",
+    "emotion": "smile",
+    "label_bn": "মৃদু হাসি",
+    "file": "karim-profile-smile.svg"
+  },
+  {
+    "character": "karim",
+    "view": "profile",
+    "emotion": "joy",
+    "label_bn": "আনন্দ",
+    "file": "karim-profile-joy.svg"
+  },
+  {
+    "character": "karim",
+    "view": "profile",
+    "emotion": "sad",
+    "label_bn": "দুঃখ",
+    "file": "karim-profile-sad.svg"
+  },
+  {
+    "character": "karim",
+    "view": "profile",
+    "emotion": "held_tears",
+    "label_bn": "কান্না চেপে রাখা",
+    "file": "karim-profile-held_tears.svg"
+  },
+  {
+    "character": "karim",
+    "view": "profile",
+    "emotion": "angry",
+    "label_bn": "রাগ",
+    "file": "karim-profile-angry.svg"
+  },
+  {
+    "character": "karim",
+    "view": "profile",
+    "emotion": "hurt",
+    "label_bn": "অভিমান",
+    "file": "karim-profile-hurt.svg"
+  },
+  {
+    "character": "karim",
+    "view": "profile",
+    "emotion": "surprise",
+    "label_bn": "বিস্ময়",
+    "file": "karim-profile-surprise.svg"
+  },
+  {
+    "character": "karim",
+    "view": "profile",
+    "emotion": "worried",
+    "label_bn": "চিন্তা",
+    "file": "karim-profile-worried.svg"
+  },
+  {
+    "character": "karim",
+    "view": "profile",
+    "emotion": "afraid",
+    "label_bn": "ভয়",
+    "file": "karim-profile-afraid.svg"
+  },
+  {
+    "character": "karim",
+    "view": "profile",
+    "emotion": "shy",
+    "label_bn": "লজ্জা",
+    "file": "karim-profile-shy.svg"
+  },
+  {
+    "character": "karim",
+    "view": "profile",
+    "emotion": "affection",
+    "label_bn": "মমতা",
+    "file": "karim-profile-affection.svg"
+  },
+  {
+    "character": "karim",
+    "view": "profile",
+    "emotion": "laugh",
+    "label_bn": "প্রাণখোলা হাসি",
+    "file": "karim-profile-laugh.svg"
+  },
+  {
+    "character": "karim",
+    "view": "profile",
+    "emotion": "grin",
+    "label_bn": "দুষ্টু হাসি",
+    "file": "karim-profile-grin.svg"
+  },
+  {
+    "character": "karim",
+    "view": "profile",
+    "emotion": "relief",
+    "label_bn": "স্বস্তি",
+    "file": "karim-profile-relief.svg"
+  },
+  {
+    "character": "karim",
+    "view": "profile",
+    "emotion": "proud",
+    "label_bn": "গর্ব",
+    "file": "karim-profile-proud.svg"
+  },
+  {
+    "character": "karim",
+    "view": "profile",
+    "emotion": "determined",
+    "label_bn": "দৃঢ় সংকল্প",
+    "file": "karim-profile-determined.svg"
+  },
+  {
+    "character": "karim",
+    "view": "profile",
+    "emotion": "annoyed",
+    "label_bn": "বিরক্তি",
+    "file": "karim-profile-annoyed.svg"
+  },
+  {
+    "character": "karim",
+    "view": "profile",
+    "emotion": "suspicious",
+    "label_bn": "সন্দেহ",
+    "file": "karim-profile-suspicious.svg"
+  },
+  {
+    "character": "karim",
+    "view": "profile",
+    "emotion": "confused",
+    "label_bn": "বিভ্রান্তি",
+    "file": "karim-profile-confused.svg"
+  },
+  {
+    "character": "karim",
+    "view": "profile",
+    "emotion": "disbelief",
+    "label_bn": "অবিশ্বাস",
+    "file": "karim-profile-disbelief.svg"
+  },
+  {
+    "character": "karim",
+    "view": "profile",
+    "emotion": "shocked",
+    "label_bn": "হতবাক",
+    "file": "karim-profile-shocked.svg"
+  },
+  {
+    "character": "karim",
+    "view": "profile",
+    "emotion": "panic",
+    "label_bn": "আতঙ্ক",
+    "file": "karim-profile-panic.svg"
+  },
+  {
+    "character": "karim",
+    "view": "profile",
+    "emotion": "crying",
+    "label_bn": "কান্না",
+    "file": "karim-profile-crying.svg"
+  },
+  {
+    "character": "karim",
+    "view": "profile",
+    "emotion": "sobbing",
+    "label_bn": "ফুঁপিয়ে কান্না",
+    "file": "karim-profile-sobbing.svg"
+  },
+  {
+    "character": "karim",
+    "view": "profile",
+    "emotion": "pleading",
+    "label_bn": "অনুরোধ",
+    "file": "karim-profile-pleading.svg"
+  },
+  {
+    "character": "karim",
+    "view": "profile",
+    "emotion": "guilty",
+    "label_bn": "অপরাধবোধ",
+    "file": "karim-profile-guilty.svg"
+  },
+  {
+    "character": "karim",
+    "view": "profile",
+    "emotion": "embarrassed",
+    "label_bn": "অপ্রস্তুত",
+    "file": "karim-profile-embarrassed.svg"
+  },
+  {
+    "character": "karim",
+    "view": "profile",
+    "emotion": "awkward",
+    "label_bn": "অস্বস্তি",
+    "file": "karim-profile-awkward.svg"
+  },
+  {
+    "character": "karim",
+    "view": "profile",
+    "emotion": "sleepy",
+    "label_bn": "ঘুমঘুম",
+    "file": "karim-profile-sleepy.svg"
+  },
+  {
+    "character": "karim",
+    "view": "profile",
+    "emotion": "tired",
+    "label_bn": "ক্লান্তি",
+    "file": "karim-profile-tired.svg"
+  },
+  {
+    "character": "karim",
+    "view": "profile",
+    "emotion": "bored",
+    "label_bn": "একঘেয়েমি",
+    "file": "karim-profile-bored.svg"
+  },
+  {
+    "character": "karim",
+    "view": "profile",
+    "emotion": "disgust",
+    "label_bn": "বিতৃষ্ণা",
+    "file": "karim-profile-disgust.svg"
+  },
+  {
+    "character": "karim",
+    "view": "profile",
+    "emotion": "curious",
+    "label_bn": "কৌতূহল",
+    "file": "karim-profile-curious.svg"
+  },
+  {
+    "character": "karim",
+    "view": "profile",
+    "emotion": "thinking",
+    "label_bn": "গভীর ভাবনা",
+    "file": "karim-profile-thinking.svg"
+  },
+  {
+    "character": "karim",
+    "view": "profile",
+    "emotion": "touched",
+    "label_bn": "আবেগে আপ্লুত",
+    "file": "karim-profile-touched.svg"
+  },
+  {
+    "character": "rakib",
+    "view": "front",
+    "emotion": "neutral",
+    "label_bn": "স্বাভাবিক",
+    "file": "rakib-front-neutral.svg"
+  },
+  {
+    "character": "rakib",
+    "view": "front",
+    "emotion": "smile",
+    "label_bn": "মৃদু হাসি",
+    "file": "rakib-front-smile.svg"
+  },
+  {
+    "character": "rakib",
+    "view": "front",
+    "emotion": "joy",
+    "label_bn": "আনন্দ",
+    "file": "rakib-front-joy.svg"
+  },
+  {
+    "character": "rakib",
+    "view": "front",
+    "emotion": "sad",
+    "label_bn": "দুঃখ",
+    "file": "rakib-front-sad.svg"
+  },
+  {
+    "character": "rakib",
+    "view": "front",
+    "emotion": "held_tears",
+    "label_bn": "কান্না চেপে রাখা",
+    "file": "rakib-front-held_tears.svg"
+  },
+  {
+    "character": "rakib",
+    "view": "front",
+    "emotion": "angry",
+    "label_bn": "রাগ",
+    "file": "rakib-front-angry.svg"
+  },
+  {
+    "character": "rakib",
+    "view": "front",
+    "emotion": "hurt",
+    "label_bn": "অভিমান",
+    "file": "rakib-front-hurt.svg"
+  },
+  {
+    "character": "rakib",
+    "view": "front",
+    "emotion": "surprise",
+    "label_bn": "বিস্ময়",
+    "file": "rakib-front-surprise.svg"
+  },
+  {
+    "character": "rakib",
+    "view": "front",
+    "emotion": "worried",
+    "label_bn": "চিন্তা",
+    "file": "rakib-front-worried.svg"
+  },
+  {
+    "character": "rakib",
+    "view": "front",
+    "emotion": "afraid",
+    "label_bn": "ভয়",
+    "file": "rakib-front-afraid.svg"
+  },
+  {
+    "character": "rakib",
+    "view": "front",
+    "emotion": "shy",
+    "label_bn": "লজ্জা",
+    "file": "rakib-front-shy.svg"
+  },
+  {
+    "character": "rakib",
+    "view": "front",
+    "emotion": "affection",
+    "label_bn": "মমতা",
+    "file": "rakib-front-affection.svg"
+  },
+  {
+    "character": "rakib",
+    "view": "front",
+    "emotion": "laugh",
+    "label_bn": "প্রাণখোলা হাসি",
+    "file": "rakib-front-laugh.svg"
+  },
+  {
+    "character": "rakib",
+    "view": "front",
+    "emotion": "grin",
+    "label_bn": "দুষ্টু হাসি",
+    "file": "rakib-front-grin.svg"
+  },
+  {
+    "character": "rakib",
+    "view": "front",
+    "emotion": "relief",
+    "label_bn": "স্বস্তি",
+    "file": "rakib-front-relief.svg"
+  },
+  {
+    "character": "rakib",
+    "view": "front",
+    "emotion": "proud",
+    "label_bn": "গর্ব",
+    "file": "rakib-front-proud.svg"
+  },
+  {
+    "character": "rakib",
+    "view": "front",
+    "emotion": "determined",
+    "label_bn": "দৃঢ় সংকল্প",
+    "file": "rakib-front-determined.svg"
+  },
+  {
+    "character": "rakib",
+    "view": "front",
+    "emotion": "annoyed",
+    "label_bn": "বিরক্তি",
+    "file": "rakib-front-annoyed.svg"
+  },
+  {
+    "character": "rakib",
+    "view": "front",
+    "emotion": "suspicious",
+    "label_bn": "সন্দেহ",
+    "file": "rakib-front-suspicious.svg"
+  },
+  {
+    "character": "rakib",
+    "view": "front",
+    "emotion": "confused",
+    "label_bn": "বিভ্রান্তি",
+    "file": "rakib-front-confused.svg"
+  },
+  {
+    "character": "rakib",
+    "view": "front",
+    "emotion": "disbelief",
+    "label_bn": "অবিশ্বাস",
+    "file": "rakib-front-disbelief.svg"
+  },
+  {
+    "character": "rakib",
+    "view": "front",
+    "emotion": "shocked",
+    "label_bn": "হতবাক",
+    "file": "rakib-front-shocked.svg"
+  },
+  {
+    "character": "rakib",
+    "view": "front",
+    "emotion": "panic",
+    "label_bn": "আতঙ্ক",
+    "file": "rakib-front-panic.svg"
+  },
+  {
+    "character": "rakib",
+    "view": "front",
+    "emotion": "crying",
+    "label_bn": "কান্না",
+    "file": "rakib-front-crying.svg"
+  },
+  {
+    "character": "rakib",
+    "view": "front",
+    "emotion": "sobbing",
+    "label_bn": "ফুঁপিয়ে কান্না",
+    "file": "rakib-front-sobbing.svg"
+  },
+  {
+    "character": "rakib",
+    "view": "front",
+    "emotion": "pleading",
+    "label_bn": "অনুরোধ",
+    "file": "rakib-front-pleading.svg"
+  },
+  {
+    "character": "rakib",
+    "view": "front",
+    "emotion": "guilty",
+    "label_bn": "অপরাধবোধ",
+    "file": "rakib-front-guilty.svg"
+  },
+  {
+    "character": "rakib",
+    "view": "front",
+    "emotion": "embarrassed",
+    "label_bn": "অপ্রস্তুত",
+    "file": "rakib-front-embarrassed.svg"
+  },
+  {
+    "character": "rakib",
+    "view": "front",
+    "emotion": "awkward",
+    "label_bn": "অস্বস্তি",
+    "file": "rakib-front-awkward.svg"
+  },
+  {
+    "character": "rakib",
+    "view": "front",
+    "emotion": "sleepy",
+    "label_bn": "ঘুমঘুম",
+    "file": "rakib-front-sleepy.svg"
+  },
+  {
+    "character": "rakib",
+    "view": "front",
+    "emotion": "tired",
+    "label_bn": "ক্লান্তি",
+    "file": "rakib-front-tired.svg"
+  },
+  {
+    "character": "rakib",
+    "view": "front",
+    "emotion": "bored",
+    "label_bn": "একঘেয়েমি",
+    "file": "rakib-front-bored.svg"
+  },
+  {
+    "character": "rakib",
+    "view": "front",
+    "emotion": "disgust",
+    "label_bn": "বিতৃষ্ণা",
+    "file": "rakib-front-disgust.svg"
+  },
+  {
+    "character": "rakib",
+    "view": "front",
+    "emotion": "curious",
+    "label_bn": "কৌতূহল",
+    "file": "rakib-front-curious.svg"
+  },
+  {
+    "character": "rakib",
+    "view": "front",
+    "emotion": "thinking",
+    "label_bn": "গভীর ভাবনা",
+    "file": "rakib-front-thinking.svg"
+  },
+  {
+    "character": "rakib",
+    "view": "front",
+    "emotion": "touched",
+    "label_bn": "আবেগে আপ্লুত",
+    "file": "rakib-front-touched.svg"
+  },
+  {
+    "character": "rakib",
+    "view": "profile",
+    "emotion": "neutral",
+    "label_bn": "স্বাভাবিক",
+    "file": "rakib-profile-neutral.svg"
+  },
+  {
+    "character": "rakib",
+    "view": "profile",
+    "emotion": "smile",
+    "label_bn": "মৃদু হাসি",
+    "file": "rakib-profile-smile.svg"
+  },
+  {
+    "character": "rakib",
+    "view": "profile",
+    "emotion": "joy",
+    "label_bn": "আনন্দ",
+    "file": "rakib-profile-joy.svg"
+  },
+  {
+    "character": "rakib",
+    "view": "profile",
+    "emotion": "sad",
+    "label_bn": "দুঃখ",
+    "file": "rakib-profile-sad.svg"
+  },
+  {
+    "character": "rakib",
+    "view": "profile",
+    "emotion": "held_tears",
+    "label_bn": "কান্না চেপে রাখা",
+    "file": "rakib-profile-held_tears.svg"
+  },
+  {
+    "character": "rakib",
+    "view": "profile",
+    "emotion": "angry",
+    "label_bn": "রাগ",
+    "file": "rakib-profile-angry.svg"
+  },
+  {
+    "character": "rakib",
+    "view": "profile",
+    "emotion": "hurt",
+    "label_bn": "অভিমান",
+    "file": "rakib-profile-hurt.svg"
+  },
+  {
+    "character": "rakib",
+    "view": "profile",
+    "emotion": "surprise",
+    "label_bn": "বিস্ময়",
+    "file": "rakib-profile-surprise.svg"
+  },
+  {
+    "character": "rakib",
+    "view": "profile",
+    "emotion": "worried",
+    "label_bn": "চিন্তা",
+    "file": "rakib-profile-worried.svg"
+  },
+  {
+    "character": "rakib",
+    "view": "profile",
+    "emotion": "afraid",
+    "label_bn": "ভয়",
+    "file": "rakib-profile-afraid.svg"
+  },
+  {
+    "character": "rakib",
+    "view": "profile",
+    "emotion": "shy",
+    "label_bn": "লজ্জা",
+    "file": "rakib-profile-shy.svg"
+  },
+  {
+    "character": "rakib",
+    "view": "profile",
+    "emotion": "affection",
+    "label_bn": "মমতা",
+    "file": "rakib-profile-affection.svg"
+  },
+  {
+    "character": "rakib",
+    "view": "profile",
+    "emotion": "laugh",
+    "label_bn": "প্রাণখোলা হাসি",
+    "file": "rakib-profile-laugh.svg"
+  },
+  {
+    "character": "rakib",
+    "view": "profile",
+    "emotion": "grin",
+    "label_bn": "দুষ্টু হাসি",
+    "file": "rakib-profile-grin.svg"
+  },
+  {
+    "character": "rakib",
+    "view": "profile",
+    "emotion": "relief",
+    "label_bn": "স্বস্তি",
+    "file": "rakib-profile-relief.svg"
+  },
+  {
+    "character": "rakib",
+    "view": "profile",
+    "emotion": "proud",
+    "label_bn": "গর্ব",
+    "file": "rakib-profile-proud.svg"
+  },
+  {
+    "character": "rakib",
+    "view": "profile",
+    "emotion": "determined",
+    "label_bn": "দৃঢ় সংকল্প",
+    "file": "rakib-profile-determined.svg"
+  },
+  {
+    "character": "rakib",
+    "view": "profile",
+    "emotion": "annoyed",
+    "label_bn": "বিরক্তি",
+    "file": "rakib-profile-annoyed.svg"
+  },
+  {
+    "character": "rakib",
+    "view": "profile",
+    "emotion": "suspicious",
+    "label_bn": "সন্দেহ",
+    "file": "rakib-profile-suspicious.svg"
+  },
+  {
+    "character": "rakib",
+    "view": "profile",
+    "emotion": "confused",
+    "label_bn": "বিভ্রান্তি",
+    "file": "rakib-profile-confused.svg"
+  },
+  {
+    "character": "rakib",
+    "view": "profile",
+    "emotion": "disbelief",
+    "label_bn": "অবিশ্বাস",
+    "file": "rakib-profile-disbelief.svg"
+  },
+  {
+    "character": "rakib",
+    "view": "profile",
+    "emotion": "shocked",
+    "label_bn": "হতবাক",
+    "file": "rakib-profile-shocked.svg"
+  },
+  {
+    "character": "rakib",
+    "view": "profile",
+    "emotion": "panic",
+    "label_bn": "আতঙ্ক",
+    "file": "rakib-profile-panic.svg"
+  },
+  {
+    "character": "rakib",
+    "view": "profile",
+    "emotion": "crying",
+    "label_bn": "কান্না",
+    "file": "rakib-profile-crying.svg"
+  },
+  {
+    "character": "rakib",
+    "view": "profile",
+    "emotion": "sobbing",
+    "label_bn": "ফুঁপিয়ে কান্না",
+    "file": "rakib-profile-sobbing.svg"
+  },
+  {
+    "character": "rakib",
+    "view": "profile",
+    "emotion": "pleading",
+    "label_bn": "অনুরোধ",
+    "file": "rakib-profile-pleading.svg"
+  },
+  {
+    "character": "rakib",
+    "view": "profile",
+    "emotion": "guilty",
+    "label_bn": "অপরাধবোধ",
+    "file": "rakib-profile-guilty.svg"
+  },
+  {
+    "character": "rakib",
+    "view": "profile",
+    "emotion": "embarrassed",
+    "label_bn": "অপ্রস্তুত",
+    "file": "rakib-profile-embarrassed.svg"
+  },
+  {
+    "character": "rakib",
+    "view": "profile",
+    "emotion": "awkward",
+    "label_bn": "অস্বস্তি",
+    "file": "rakib-profile-awkward.svg"
+  },
+  {
+    "character": "rakib",
+    "view": "profile",
+    "emotion": "sleepy",
+    "label_bn": "ঘুমঘুম",
+    "file": "rakib-profile-sleepy.svg"
+  },
+  {
+    "character": "rakib",
+    "view": "profile",
+    "emotion": "tired",
+    "label_bn": "ক্লান্তি",
+    "file": "rakib-profile-tired.svg"
+  },
+  {
+    "character": "rakib",
+    "view": "profile",
+    "emotion": "bored",
+    "label_bn": "একঘেয়েমি",
+    "file": "rakib-profile-bored.svg"
+  },
+  {
+    "character": "rakib",
+    "view": "profile",
+    "emotion": "disgust",
+    "label_bn": "বিতৃষ্ণা",
+    "file": "rakib-profile-disgust.svg"
+  },
+  {
+    "character": "rakib",
+    "view": "profile",
+    "emotion": "curious",
+    "label_bn": "কৌতূহল",
+    "file": "rakib-profile-curious.svg"
+  },
+  {
+    "character": "rakib",
+    "view": "profile",
+    "emotion": "thinking",
+    "label_bn": "গভীর ভাবনা",
+    "file": "rakib-profile-thinking.svg"
+  },
+  {
+    "character": "rakib",
+    "view": "profile",
+    "emotion": "touched",
+    "label_bn": "আবেগে আপ্লুত",
+    "file": "rakib-profile-touched.svg"
+  },
+  {
+    "character": "mahbub",
+    "view": "front",
+    "emotion": "neutral",
+    "label_bn": "স্বাভাবিক",
+    "file": "mahbub-front-neutral.svg"
+  },
+  {
+    "character": "mahbub",
+    "view": "front",
+    "emotion": "smile",
+    "label_bn": "মৃদু হাসি",
+    "file": "mahbub-front-smile.svg"
+  },
+  {
+    "character": "mahbub",
+    "view": "front",
+    "emotion": "joy",
+    "label_bn": "আনন্দ",
+    "file": "mahbub-front-joy.svg"
+  },
+  {
+    "character": "mahbub",
+    "view": "front",
+    "emotion": "sad",
+    "label_bn": "দুঃখ",
+    "file": "mahbub-front-sad.svg"
+  },
+  {
+    "character": "mahbub",
+    "view": "front",
+    "emotion": "held_tears",
+    "label_bn": "কান্না চেপে রাখা",
+    "file": "mahbub-front-held_tears.svg"
+  },
+  {
+    "character": "mahbub",
+    "view": "front",
+    "emotion": "angry",
+    "label_bn": "রাগ",
+    "file": "mahbub-front-angry.svg"
+  },
+  {
+    "character": "mahbub",
+    "view": "front",
+    "emotion": "hurt",
+    "label_bn": "অভিমান",
+    "file": "mahbub-front-hurt.svg"
+  },
+  {
+    "character": "mahbub",
+    "view": "front",
+    "emotion": "surprise",
+    "label_bn": "বিস্ময়",
+    "file": "mahbub-front-surprise.svg"
+  },
+  {
+    "character": "mahbub",
+    "view": "front",
+    "emotion": "worried",
+    "label_bn": "চিন্তা",
+    "file": "mahbub-front-worried.svg"
+  },
+  {
+    "character": "mahbub",
+    "view": "front",
+    "emotion": "afraid",
+    "label_bn": "ভয়",
+    "file": "mahbub-front-afraid.svg"
+  },
+  {
+    "character": "mahbub",
+    "view": "front",
+    "emotion": "shy",
+    "label_bn": "লজ্জা",
+    "file": "mahbub-front-shy.svg"
+  },
+  {
+    "character": "mahbub",
+    "view": "front",
+    "emotion": "affection",
+    "label_bn": "মমতা",
+    "file": "mahbub-front-affection.svg"
+  },
+  {
+    "character": "mahbub",
+    "view": "front",
+    "emotion": "laugh",
+    "label_bn": "প্রাণখোলা হাসি",
+    "file": "mahbub-front-laugh.svg"
+  },
+  {
+    "character": "mahbub",
+    "view": "front",
+    "emotion": "grin",
+    "label_bn": "দুষ্টু হাসি",
+    "file": "mahbub-front-grin.svg"
+  },
+  {
+    "character": "mahbub",
+    "view": "front",
+    "emotion": "relief",
+    "label_bn": "স্বস্তি",
+    "file": "mahbub-front-relief.svg"
+  },
+  {
+    "character": "mahbub",
+    "view": "front",
+    "emotion": "proud",
+    "label_bn": "গর্ব",
+    "file": "mahbub-front-proud.svg"
+  },
+  {
+    "character": "mahbub",
+    "view": "front",
+    "emotion": "determined",
+    "label_bn": "দৃঢ় সংকল্প",
+    "file": "mahbub-front-determined.svg"
+  },
+  {
+    "character": "mahbub",
+    "view": "front",
+    "emotion": "annoyed",
+    "label_bn": "বিরক্তি",
+    "file": "mahbub-front-annoyed.svg"
+  },
+  {
+    "character": "mahbub",
+    "view": "front",
+    "emotion": "suspicious",
+    "label_bn": "সন্দেহ",
+    "file": "mahbub-front-suspicious.svg"
+  },
+  {
+    "character": "mahbub",
+    "view": "front",
+    "emotion": "confused",
+    "label_bn": "বিভ্রান্তি",
+    "file": "mahbub-front-confused.svg"
+  },
+  {
+    "character": "mahbub",
+    "view": "front",
+    "emotion": "disbelief",
+    "label_bn": "অবিশ্বাস",
+    "file": "mahbub-front-disbelief.svg"
+  },
+  {
+    "character": "mahbub",
+    "view": "front",
+    "emotion": "shocked",
+    "label_bn": "হতবাক",
+    "file": "mahbub-front-shocked.svg"
+  },
+  {
+    "character": "mahbub",
+    "view": "front",
+    "emotion": "panic",
+    "label_bn": "আতঙ্ক",
+    "file": "mahbub-front-panic.svg"
+  },
+  {
+    "character": "mahbub",
+    "view": "front",
+    "emotion": "crying",
+    "label_bn": "কান্না",
+    "file": "mahbub-front-crying.svg"
+  },
+  {
+    "character": "mahbub",
+    "view": "front",
+    "emotion": "sobbing",
+    "label_bn": "ফুঁপিয়ে কান্না",
+    "file": "mahbub-front-sobbing.svg"
+  },
+  {
+    "character": "mahbub",
+    "view": "front",
+    "emotion": "pleading",
+    "label_bn": "অনুরোধ",
+    "file": "mahbub-front-pleading.svg"
+  },
+  {
+    "character": "mahbub",
+    "view": "front",
+    "emotion": "guilty",
+    "label_bn": "অপরাধবোধ",
+    "file": "mahbub-front-guilty.svg"
+  },
+  {
+    "character": "mahbub",
+    "view": "front",
+    "emotion": "embarrassed",
+    "label_bn": "অপ্রস্তুত",
+    "file": "mahbub-front-embarrassed.svg"
+  },
+  {
+    "character": "mahbub",
+    "view": "front",
+    "emotion": "awkward",
+    "label_bn": "অস্বস্তি",
+    "file": "mahbub-front-awkward.svg"
+  },
+  {
+    "character": "mahbub",
+    "view": "front",
+    "emotion": "sleepy",
+    "label_bn": "ঘুমঘুম",
+    "file": "mahbub-front-sleepy.svg"
+  },
+  {
+    "character": "mahbub",
+    "view": "front",
+    "emotion": "tired",
+    "label_bn": "ক্লান্তি",
+    "file": "mahbub-front-tired.svg"
+  },
+  {
+    "character": "mahbub",
+    "view": "front",
+    "emotion": "bored",
+    "label_bn": "একঘেয়েমি",
+    "file": "mahbub-front-bored.svg"
+  },
+  {
+    "character": "mahbub",
+    "view": "front",
+    "emotion": "disgust",
+    "label_bn": "বিতৃষ্ণা",
+    "file": "mahbub-front-disgust.svg"
+  },
+  {
+    "character": "mahbub",
+    "view": "front",
+    "emotion": "curious",
+    "label_bn": "কৌতূহল",
+    "file": "mahbub-front-curious.svg"
+  },
+  {
+    "character": "mahbub",
+    "view": "front",
+    "emotion": "thinking",
+    "label_bn": "গভীর ভাবনা",
+    "file": "mahbub-front-thinking.svg"
+  },
+  {
+    "character": "mahbub",
+    "view": "front",
+    "emotion": "touched",
+    "label_bn": "আবেগে আপ্লুত",
+    "file": "mahbub-front-touched.svg"
+  },
+  {
+    "character": "mahbub",
+    "view": "profile",
+    "emotion": "neutral",
+    "label_bn": "স্বাভাবিক",
+    "file": "mahbub-profile-neutral.svg"
+  },
+  {
+    "character": "mahbub",
+    "view": "profile",
+    "emotion": "smile",
+    "label_bn": "মৃদু হাসি",
+    "file": "mahbub-profile-smile.svg"
+  },
+  {
+    "character": "mahbub",
+    "view": "profile",
+    "emotion": "joy",
+    "label_bn": "আনন্দ",
+    "file": "mahbub-profile-joy.svg"
+  },
+  {
+    "character": "mahbub",
+    "view": "profile",
+    "emotion": "sad",
+    "label_bn": "দুঃখ",
+    "file": "mahbub-profile-sad.svg"
+  },
+  {
+    "character": "mahbub",
+    "view": "profile",
+    "emotion": "held_tears",
+    "label_bn": "কান্না চেপে রাখা",
+    "file": "mahbub-profile-held_tears.svg"
+  },
+  {
+    "character": "mahbub",
+    "view": "profile",
+    "emotion": "angry",
+    "label_bn": "রাগ",
+    "file": "mahbub-profile-angry.svg"
+  },
+  {
+    "character": "mahbub",
+    "view": "profile",
+    "emotion": "hurt",
+    "label_bn": "অভিমান",
+    "file": "mahbub-profile-hurt.svg"
+  },
+  {
+    "character": "mahbub",
+    "view": "profile",
+    "emotion": "surprise",
+    "label_bn": "বিস্ময়",
+    "file": "mahbub-profile-surprise.svg"
+  },
+  {
+    "character": "mahbub",
+    "view": "profile",
+    "emotion": "worried",
+    "label_bn": "চিন্তা",
+    "file": "mahbub-profile-worried.svg"
+  },
+  {
+    "character": "mahbub",
+    "view": "profile",
+    "emotion": "afraid",
+    "label_bn": "ভয়",
+    "file": "mahbub-profile-afraid.svg"
+  },
+  {
+    "character": "mahbub",
+    "view": "profile",
+    "emotion": "shy",
+    "label_bn": "লজ্জা",
+    "file": "mahbub-profile-shy.svg"
+  },
+  {
+    "character": "mahbub",
+    "view": "profile",
+    "emotion": "affection",
+    "label_bn": "মমতা",
+    "file": "mahbub-profile-affection.svg"
+  },
+  {
+    "character": "mahbub",
+    "view": "profile",
+    "emotion": "laugh",
+    "label_bn": "প্রাণখোলা হাসি",
+    "file": "mahbub-profile-laugh.svg"
+  },
+  {
+    "character": "mahbub",
+    "view": "profile",
+    "emotion": "grin",
+    "label_bn": "দুষ্টু হাসি",
+    "file": "mahbub-profile-grin.svg"
+  },
+  {
+    "character": "mahbub",
+    "view": "profile",
+    "emotion": "relief",
+    "label_bn": "স্বস্তি",
+    "file": "mahbub-profile-relief.svg"
+  },
+  {
+    "character": "mahbub",
+    "view": "profile",
+    "emotion": "proud",
+    "label_bn": "গর্ব",
+    "file": "mahbub-profile-proud.svg"
+  },
+  {
+    "character": "mahbub",
+    "view": "profile",
+    "emotion": "determined",
+    "label_bn": "দৃঢ় সংকল্প",
+    "file": "mahbub-profile-determined.svg"
+  },
+  {
+    "character": "mahbub",
+    "view": "profile",
+    "emotion": "annoyed",
+    "label_bn": "বিরক্তি",
+    "file": "mahbub-profile-annoyed.svg"
+  },
+  {
+    "character": "mahbub",
+    "view": "profile",
+    "emotion": "suspicious",
+    "label_bn": "সন্দেহ",
+    "file": "mahbub-profile-suspicious.svg"
+  },
+  {
+    "character": "mahbub",
+    "view": "profile",
+    "emotion": "confused",
+    "label_bn": "বিভ্রান্তি",
+    "file": "mahbub-profile-confused.svg"
+  },
+  {
+    "character": "mahbub",
+    "view": "profile",
+    "emotion": "disbelief",
+    "label_bn": "অবিশ্বাস",
+    "file": "mahbub-profile-disbelief.svg"
+  },
+  {
+    "character": "mahbub",
+    "view": "profile",
+    "emotion": "shocked",
+    "label_bn": "হতবাক",
+    "file": "mahbub-profile-shocked.svg"
+  },
+  {
+    "character": "mahbub",
+    "view": "profile",
+    "emotion": "panic",
+    "label_bn": "আতঙ্ক",
+    "file": "mahbub-profile-panic.svg"
+  },
+  {
+    "character": "mahbub",
+    "view": "profile",
+    "emotion": "crying",
+    "label_bn": "কান্না",
+    "file": "mahbub-profile-crying.svg"
+  },
+  {
+    "character": "mahbub",
+    "view": "profile",
+    "emotion": "sobbing",
+    "label_bn": "ফুঁপিয়ে কান্না",
+    "file": "mahbub-profile-sobbing.svg"
+  },
+  {
+    "character": "mahbub",
+    "view": "profile",
+    "emotion": "pleading",
+    "label_bn": "অনুরোধ",
+    "file": "mahbub-profile-pleading.svg"
+  },
+  {
+    "character": "mahbub",
+    "view": "profile",
+    "emotion": "guilty",
+    "label_bn": "অপরাধবোধ",
+    "file": "mahbub-profile-guilty.svg"
+  },
+  {
+    "character": "mahbub",
+    "view": "profile",
+    "emotion": "embarrassed",
+    "label_bn": "অপ্রস্তুত",
+    "file": "mahbub-profile-embarrassed.svg"
+  },
+  {
+    "character": "mahbub",
+    "view": "profile",
+    "emotion": "awkward",
+    "label_bn": "অস্বস্তি",
+    "file": "mahbub-profile-awkward.svg"
+  },
+  {
+    "character": "mahbub",
+    "view": "profile",
+    "emotion": "sleepy",
+    "label_bn": "ঘুমঘুম",
+    "file": "mahbub-profile-sleepy.svg"
+  },
+  {
+    "character": "mahbub",
+    "view": "profile",
+    "emotion": "tired",
+    "label_bn": "ক্লান্তি",
+    "file": "mahbub-profile-tired.svg"
+  },
+  {
+    "character": "mahbub",
+    "view": "profile",
+    "emotion": "bored",
+    "label_bn": "একঘেয়েমি",
+    "file": "mahbub-profile-bored.svg"
+  },
+  {
+    "character": "mahbub",
+    "view": "profile",
+    "emotion": "disgust",
+    "label_bn": "বিতৃষ্ণা",
+    "file": "mahbub-profile-disgust.svg"
+  },
+  {
+    "character": "mahbub",
+    "view": "profile",
+    "emotion": "curious",
+    "label_bn": "কৌতূহল",
+    "file": "mahbub-profile-curious.svg"
+  },
+  {
+    "character": "mahbub",
+    "view": "profile",
+    "emotion": "thinking",
+    "label_bn": "গভীর ভাবনা",
+    "file": "mahbub-profile-thinking.svg"
+  },
+  {
+    "character": "mahbub",
+    "view": "profile",
+    "emotion": "touched",
+    "label_bn": "আবেগে আপ্লুত",
+    "file": "mahbub-profile-touched.svg"
+  },
+  {
+    "character": "shiuli",
+    "view": "front",
+    "emotion": "neutral",
+    "label_bn": "স্বাভাবিক",
+    "file": "shiuli-front-neutral.svg"
+  },
+  {
+    "character": "shiuli",
+    "view": "front",
+    "emotion": "smile",
+    "label_bn": "মৃদু হাসি",
+    "file": "shiuli-front-smile.svg"
+  },
+  {
+    "character": "shiuli",
+    "view": "front",
+    "emotion": "joy",
+    "label_bn": "আনন্দ",
+    "file": "shiuli-front-joy.svg"
+  },
+  {
+    "character": "shiuli",
+    "view": "front",
+    "emotion": "sad",
+    "label_bn": "দুঃখ",
+    "file": "shiuli-front-sad.svg"
+  },
+  {
+    "character": "shiuli",
+    "view": "front",
+    "emotion": "held_tears",
+    "label_bn": "কান্না চেপে রাখা",
+    "file": "shiuli-front-held_tears.svg"
+  },
+  {
+    "character": "shiuli",
+    "view": "front",
+    "emotion": "angry",
+    "label_bn": "রাগ",
+    "file": "shiuli-front-angry.svg"
+  },
+  {
+    "character": "shiuli",
+    "view": "front",
+    "emotion": "hurt",
+    "label_bn": "অভিমান",
+    "file": "shiuli-front-hurt.svg"
+  },
+  {
+    "character": "shiuli",
+    "view": "front",
+    "emotion": "surprise",
+    "label_bn": "বিস্ময়",
+    "file": "shiuli-front-surprise.svg"
+  },
+  {
+    "character": "shiuli",
+    "view": "front",
+    "emotion": "worried",
+    "label_bn": "চিন্তা",
+    "file": "shiuli-front-worried.svg"
+  },
+  {
+    "character": "shiuli",
+    "view": "front",
+    "emotion": "afraid",
+    "label_bn": "ভয়",
+    "file": "shiuli-front-afraid.svg"
+  },
+  {
+    "character": "shiuli",
+    "view": "front",
+    "emotion": "shy",
+    "label_bn": "লজ্জা",
+    "file": "shiuli-front-shy.svg"
+  },
+  {
+    "character": "shiuli",
+    "view": "front",
+    "emotion": "affection",
+    "label_bn": "মমতা",
+    "file": "shiuli-front-affection.svg"
+  },
+  {
+    "character": "shiuli",
+    "view": "front",
+    "emotion": "laugh",
+    "label_bn": "প্রাণখোলা হাসি",
+    "file": "shiuli-front-laugh.svg"
+  },
+  {
+    "character": "shiuli",
+    "view": "front",
+    "emotion": "grin",
+    "label_bn": "দুষ্টু হাসি",
+    "file": "shiuli-front-grin.svg"
+  },
+  {
+    "character": "shiuli",
+    "view": "front",
+    "emotion": "relief",
+    "label_bn": "স্বস্তি",
+    "file": "shiuli-front-relief.svg"
+  },
+  {
+    "character": "shiuli",
+    "view": "front",
+    "emotion": "proud",
+    "label_bn": "গর্ব",
+    "file": "shiuli-front-proud.svg"
+  },
+  {
+    "character": "shiuli",
+    "view": "front",
+    "emotion": "determined",
+    "label_bn": "দৃঢ় সংকল্প",
+    "file": "shiuli-front-determined.svg"
+  },
+  {
+    "character": "shiuli",
+    "view": "front",
+    "emotion": "annoyed",
+    "label_bn": "বিরক্তি",
+    "file": "shiuli-front-annoyed.svg"
+  },
+  {
+    "character": "shiuli",
+    "view": "front",
+    "emotion": "suspicious",
+    "label_bn": "সন্দেহ",
+    "file": "shiuli-front-suspicious.svg"
+  },
+  {
+    "character": "shiuli",
+    "view": "front",
+    "emotion": "confused",
+    "label_bn": "বিভ্রান্তি",
+    "file": "shiuli-front-confused.svg"
+  },
+  {
+    "character": "shiuli",
+    "view": "front",
+    "emotion": "disbelief",
+    "label_bn": "অবিশ্বাস",
+    "file": "shiuli-front-disbelief.svg"
+  },
+  {
+    "character": "shiuli",
+    "view": "front",
+    "emotion": "shocked",
+    "label_bn": "হতবাক",
+    "file": "shiuli-front-shocked.svg"
+  },
+  {
+    "character": "shiuli",
+    "view": "front",
+    "emotion": "panic",
+    "label_bn": "আতঙ্ক",
+    "file": "shiuli-front-panic.svg"
+  },
+  {
+    "character": "shiuli",
+    "view": "front",
+    "emotion": "crying",
+    "label_bn": "কান্না",
+    "file": "shiuli-front-crying.svg"
+  },
+  {
+    "character": "shiuli",
+    "view": "front",
+    "emotion": "sobbing",
+    "label_bn": "ফুঁপিয়ে কান্না",
+    "file": "shiuli-front-sobbing.svg"
+  },
+  {
+    "character": "shiuli",
+    "view": "front",
+    "emotion": "pleading",
+    "label_bn": "অনুরোধ",
+    "file": "shiuli-front-pleading.svg"
+  },
+  {
+    "character": "shiuli",
+    "view": "front",
+    "emotion": "guilty",
+    "label_bn": "অপরাধবোধ",
+    "file": "shiuli-front-guilty.svg"
+  },
+  {
+    "character": "shiuli",
+    "view": "front",
+    "emotion": "embarrassed",
+    "label_bn": "অপ্রস্তুত",
+    "file": "shiuli-front-embarrassed.svg"
+  },
+  {
+    "character": "shiuli",
+    "view": "front",
+    "emotion": "awkward",
+    "label_bn": "অস্বস্তি",
+    "file": "shiuli-front-awkward.svg"
+  },
+  {
+    "character": "shiuli",
+    "view": "front",
+    "emotion": "sleepy",
+    "label_bn": "ঘুমঘুম",
+    "file": "shiuli-front-sleepy.svg"
+  },
+  {
+    "character": "shiuli",
+    "view": "front",
+    "emotion": "tired",
+    "label_bn": "ক্লান্তি",
+    "file": "shiuli-front-tired.svg"
+  },
+  {
+    "character": "shiuli",
+    "view": "front",
+    "emotion": "bored",
+    "label_bn": "একঘেয়েমি",
+    "file": "shiuli-front-bored.svg"
+  },
+  {
+    "character": "shiuli",
+    "view": "front",
+    "emotion": "disgust",
+    "label_bn": "বিতৃষ্ণা",
+    "file": "shiuli-front-disgust.svg"
+  },
+  {
+    "character": "shiuli",
+    "view": "front",
+    "emotion": "curious",
+    "label_bn": "কৌতূহল",
+    "file": "shiuli-front-curious.svg"
+  },
+  {
+    "character": "shiuli",
+    "view": "front",
+    "emotion": "thinking",
+    "label_bn": "গভীর ভাবনা",
+    "file": "shiuli-front-thinking.svg"
+  },
+  {
+    "character": "shiuli",
+    "view": "front",
+    "emotion": "touched",
+    "label_bn": "আবেগে আপ্লুত",
+    "file": "shiuli-front-touched.svg"
+  },
+  {
+    "character": "shiuli",
+    "view": "profile",
+    "emotion": "neutral",
+    "label_bn": "স্বাভাবিক",
+    "file": "shiuli-profile-neutral.svg"
+  },
+  {
+    "character": "shiuli",
+    "view": "profile",
+    "emotion": "smile",
+    "label_bn": "মৃদু হাসি",
+    "file": "shiuli-profile-smile.svg"
+  },
+  {
+    "character": "shiuli",
+    "view": "profile",
+    "emotion": "joy",
+    "label_bn": "আনন্দ",
+    "file": "shiuli-profile-joy.svg"
+  },
+  {
+    "character": "shiuli",
+    "view": "profile",
+    "emotion": "sad",
+    "label_bn": "দুঃখ",
+    "file": "shiuli-profile-sad.svg"
+  },
+  {
+    "character": "shiuli",
+    "view": "profile",
+    "emotion": "held_tears",
+    "label_bn": "কান্না চেপে রাখা",
+    "file": "shiuli-profile-held_tears.svg"
+  },
+  {
+    "character": "shiuli",
+    "view": "profile",
+    "emotion": "angry",
+    "label_bn": "রাগ",
+    "file": "shiuli-profile-angry.svg"
+  },
+  {
+    "character": "shiuli",
+    "view": "profile",
+    "emotion": "hurt",
+    "label_bn": "অভিমান",
+    "file": "shiuli-profile-hurt.svg"
+  },
+  {
+    "character": "shiuli",
+    "view": "profile",
+    "emotion": "surprise",
+    "label_bn": "বিস্ময়",
+    "file": "shiuli-profile-surprise.svg"
+  },
+  {
+    "character": "shiuli",
+    "view": "profile",
+    "emotion": "worried",
+    "label_bn": "চিন্তা",
+    "file": "shiuli-profile-worried.svg"
+  },
+  {
+    "character": "shiuli",
+    "view": "profile",
+    "emotion": "afraid",
+    "label_bn": "ভয়",
+    "file": "shiuli-profile-afraid.svg"
+  },
+  {
+    "character": "shiuli",
+    "view": "profile",
+    "emotion": "shy",
+    "label_bn": "লজ্জা",
+    "file": "shiuli-profile-shy.svg"
+  },
+  {
+    "character": "shiuli",
+    "view": "profile",
+    "emotion": "affection",
+    "label_bn": "মমতা",
+    "file": "shiuli-profile-affection.svg"
+  },
+  {
+    "character": "shiuli",
+    "view": "profile",
+    "emotion": "laugh",
+    "label_bn": "প্রাণখোলা হাসি",
+    "file": "shiuli-profile-laugh.svg"
+  },
+  {
+    "character": "shiuli",
+    "view": "profile",
+    "emotion": "grin",
+    "label_bn": "দুষ্টু হাসি",
+    "file": "shiuli-profile-grin.svg"
+  },
+  {
+    "character": "shiuli",
+    "view": "profile",
+    "emotion": "relief",
+    "label_bn": "স্বস্তি",
+    "file": "shiuli-profile-relief.svg"
+  },
+  {
+    "character": "shiuli",
+    "view": "profile",
+    "emotion": "proud",
+    "label_bn": "গর্ব",
+    "file": "shiuli-profile-proud.svg"
+  },
+  {
+    "character": "shiuli",
+    "view": "profile",
+    "emotion": "determined",
+    "label_bn": "দৃঢ় সংকল্প",
+    "file": "shiuli-profile-determined.svg"
+  },
+  {
+    "character": "shiuli",
+    "view": "profile",
+    "emotion": "annoyed",
+    "label_bn": "বিরক্তি",
+    "file": "shiuli-profile-annoyed.svg"
+  },
+  {
+    "character": "shiuli",
+    "view": "profile",
+    "emotion": "suspicious",
+    "label_bn": "সন্দেহ",
+    "file": "shiuli-profile-suspicious.svg"
+  },
+  {
+    "character": "shiuli",
+    "view": "profile",
+    "emotion": "confused",
+    "label_bn": "বিভ্রান্তি",
+    "file": "shiuli-profile-confused.svg"
+  },
+  {
+    "character": "shiuli",
+    "view": "profile",
+    "emotion": "disbelief",
+    "label_bn": "অবিশ্বাস",
+    "file": "shiuli-profile-disbelief.svg"
+  },
+  {
+    "character": "shiuli",
+    "view": "profile",
+    "emotion": "shocked",
+    "label_bn": "হতবাক",
+    "file": "shiuli-profile-shocked.svg"
+  },
+  {
+    "character": "shiuli",
+    "view": "profile",
+    "emotion": "panic",
+    "label_bn": "আতঙ্ক",
+    "file": "shiuli-profile-panic.svg"
+  },
+  {
+    "character": "shiuli",
+    "view": "profile",
+    "emotion": "crying",
+    "label_bn": "কান্না",
+    "file": "shiuli-profile-crying.svg"
+  },
+  {
+    "character": "shiuli",
+    "view": "profile",
+    "emotion": "sobbing",
+    "label_bn": "ফুঁপিয়ে কান্না",
+    "file": "shiuli-profile-sobbing.svg"
+  },
+  {
+    "character": "shiuli",
+    "view": "profile",
+    "emotion": "pleading",
+    "label_bn": "অনুরোধ",
+    "file": "shiuli-profile-pleading.svg"
+  },
+  {
+    "character": "shiuli",
+    "view": "profile",
+    "emotion": "guilty",
+    "label_bn": "অপরাধবোধ",
+    "file": "shiuli-profile-guilty.svg"
+  },
+  {
+    "character": "shiuli",
+    "view": "profile",
+    "emotion": "embarrassed",
+    "label_bn": "অপ্রস্তুত",
+    "file": "shiuli-profile-embarrassed.svg"
+  },
+  {
+    "character": "shiuli",
+    "view": "profile",
+    "emotion": "awkward",
+    "label_bn": "অস্বস্তি",
+    "file": "shiuli-profile-awkward.svg"
+  },
+  {
+    "character": "shiuli",
+    "view": "profile",
+    "emotion": "sleepy",
+    "label_bn": "ঘুমঘুম",
+    "file": "shiuli-profile-sleepy.svg"
+  },
+  {
+    "character": "shiuli",
+    "view": "profile",
+    "emotion": "tired",
+    "label_bn": "ক্লান্তি",
+    "file": "shiuli-profile-tired.svg"
+  },
+  {
+    "character": "shiuli",
+    "view": "profile",
+    "emotion": "bored",
+    "label_bn": "একঘেয়েমি",
+    "file": "shiuli-profile-bored.svg"
+  },
+  {
+    "character": "shiuli",
+    "view": "profile",
+    "emotion": "disgust",
+    "label_bn": "বিতৃষ্ণা",
+    "file": "shiuli-profile-disgust.svg"
+  },
+  {
+    "character": "shiuli",
+    "view": "profile",
+    "emotion": "curious",
+    "label_bn": "কৌতূহল",
+    "file": "shiuli-profile-curious.svg"
+  },
+  {
+    "character": "shiuli",
+    "view": "profile",
+    "emotion": "thinking",
+    "label_bn": "গভীর ভাবনা",
+    "file": "shiuli-profile-thinking.svg"
+  },
+  {
+    "character": "shiuli",
+    "view": "profile",
+    "emotion": "touched",
+    "label_bn": "আবেগে আপ্লুত",
+    "file": "shiuli-profile-touched.svg"
+  },
+  {
+    "character": "piu",
+    "view": "front",
+    "emotion": "neutral",
+    "label_bn": "স্বাভাবিক",
+    "file": "piu-front-neutral.svg"
+  },
+  {
+    "character": "piu",
+    "view": "front",
+    "emotion": "smile",
+    "label_bn": "মৃদু হাসি",
+    "file": "piu-front-smile.svg"
+  },
+  {
+    "character": "piu",
+    "view": "front",
+    "emotion": "joy",
+    "label_bn": "আনন্দ",
+    "file": "piu-front-joy.svg"
+  },
+  {
+    "character": "piu",
+    "view": "front",
+    "emotion": "sad",
+    "label_bn": "দুঃখ",
+    "file": "piu-front-sad.svg"
+  },
+  {
+    "character": "piu",
+    "view": "front",
+    "emotion": "held_tears",
+    "label_bn": "কান্না চেপে রাখা",
+    "file": "piu-front-held_tears.svg"
+  },
+  {
+    "character": "piu",
+    "view": "front",
+    "emotion": "angry",
+    "label_bn": "রাগ",
+    "file": "piu-front-angry.svg"
+  },
+  {
+    "character": "piu",
+    "view": "front",
+    "emotion": "hurt",
+    "label_bn": "অভিমান",
+    "file": "piu-front-hurt.svg"
+  },
+  {
+    "character": "piu",
+    "view": "front",
+    "emotion": "surprise",
+    "label_bn": "বিস্ময়",
+    "file": "piu-front-surprise.svg"
+  },
+  {
+    "character": "piu",
+    "view": "front",
+    "emotion": "worried",
+    "label_bn": "চিন্তা",
+    "file": "piu-front-worried.svg"
+  },
+  {
+    "character": "piu",
+    "view": "front",
+    "emotion": "afraid",
+    "label_bn": "ভয়",
+    "file": "piu-front-afraid.svg"
+  },
+  {
+    "character": "piu",
+    "view": "front",
+    "emotion": "shy",
+    "label_bn": "লজ্জা",
+    "file": "piu-front-shy.svg"
+  },
+  {
+    "character": "piu",
+    "view": "front",
+    "emotion": "affection",
+    "label_bn": "মমতা",
+    "file": "piu-front-affection.svg"
+  },
+  {
+    "character": "piu",
+    "view": "front",
+    "emotion": "laugh",
+    "label_bn": "প্রাণখোলা হাসি",
+    "file": "piu-front-laugh.svg"
+  },
+  {
+    "character": "piu",
+    "view": "front",
+    "emotion": "grin",
+    "label_bn": "দুষ্টু হাসি",
+    "file": "piu-front-grin.svg"
+  },
+  {
+    "character": "piu",
+    "view": "front",
+    "emotion": "relief",
+    "label_bn": "স্বস্তি",
+    "file": "piu-front-relief.svg"
+  },
+  {
+    "character": "piu",
+    "view": "front",
+    "emotion": "proud",
+    "label_bn": "গর্ব",
+    "file": "piu-front-proud.svg"
+  },
+  {
+    "character": "piu",
+    "view": "front",
+    "emotion": "determined",
+    "label_bn": "দৃঢ় সংকল্প",
+    "file": "piu-front-determined.svg"
+  },
+  {
+    "character": "piu",
+    "view": "front",
+    "emotion": "annoyed",
+    "label_bn": "বিরক্তি",
+    "file": "piu-front-annoyed.svg"
+  },
+  {
+    "character": "piu",
+    "view": "front",
+    "emotion": "suspicious",
+    "label_bn": "সন্দেহ",
+    "file": "piu-front-suspicious.svg"
+  },
+  {
+    "character": "piu",
+    "view": "front",
+    "emotion": "confused",
+    "label_bn": "বিভ্রান্তি",
+    "file": "piu-front-confused.svg"
+  },
+  {
+    "character": "piu",
+    "view": "front",
+    "emotion": "disbelief",
+    "label_bn": "অবিশ্বাস",
+    "file": "piu-front-disbelief.svg"
+  },
+  {
+    "character": "piu",
+    "view": "front",
+    "emotion": "shocked",
+    "label_bn": "হতবাক",
+    "file": "piu-front-shocked.svg"
+  },
+  {
+    "character": "piu",
+    "view": "front",
+    "emotion": "panic",
+    "label_bn": "আতঙ্ক",
+    "file": "piu-front-panic.svg"
+  },
+  {
+    "character": "piu",
+    "view": "front",
+    "emotion": "crying",
+    "label_bn": "কান্না",
+    "file": "piu-front-crying.svg"
+  },
+  {
+    "character": "piu",
+    "view": "front",
+    "emotion": "sobbing",
+    "label_bn": "ফুঁপিয়ে কান্না",
+    "file": "piu-front-sobbing.svg"
+  },
+  {
+    "character": "piu",
+    "view": "front",
+    "emotion": "pleading",
+    "label_bn": "অনুরোধ",
+    "file": "piu-front-pleading.svg"
+  },
+  {
+    "character": "piu",
+    "view": "front",
+    "emotion": "guilty",
+    "label_bn": "অপরাধবোধ",
+    "file": "piu-front-guilty.svg"
+  },
+  {
+    "character": "piu",
+    "view": "front",
+    "emotion": "embarrassed",
+    "label_bn": "অপ্রস্তুত",
+    "file": "piu-front-embarrassed.svg"
+  },
+  {
+    "character": "piu",
+    "view": "front",
+    "emotion": "awkward",
+    "label_bn": "অস্বস্তি",
+    "file": "piu-front-awkward.svg"
+  },
+  {
+    "character": "piu",
+    "view": "front",
+    "emotion": "sleepy",
+    "label_bn": "ঘুমঘুম",
+    "file": "piu-front-sleepy.svg"
+  },
+  {
+    "character": "piu",
+    "view": "front",
+    "emotion": "tired",
+    "label_bn": "ক্লান্তি",
+    "file": "piu-front-tired.svg"
+  },
+  {
+    "character": "piu",
+    "view": "front",
+    "emotion": "bored",
+    "label_bn": "একঘেয়েমি",
+    "file": "piu-front-bored.svg"
+  },
+  {
+    "character": "piu",
+    "view": "front",
+    "emotion": "disgust",
+    "label_bn": "বিতৃষ্ণা",
+    "file": "piu-front-disgust.svg"
+  },
+  {
+    "character": "piu",
+    "view": "front",
+    "emotion": "curious",
+    "label_bn": "কৌতূহল",
+    "file": "piu-front-curious.svg"
+  },
+  {
+    "character": "piu",
+    "view": "front",
+    "emotion": "thinking",
+    "label_bn": "গভীর ভাবনা",
+    "file": "piu-front-thinking.svg"
+  },
+  {
+    "character": "piu",
+    "view": "front",
+    "emotion": "touched",
+    "label_bn": "আবেগে আপ্লুত",
+    "file": "piu-front-touched.svg"
+  },
+  {
+    "character": "piu",
+    "view": "profile",
+    "emotion": "neutral",
+    "label_bn": "স্বাভাবিক",
+    "file": "piu-profile-neutral.svg"
+  },
+  {
+    "character": "piu",
+    "view": "profile",
+    "emotion": "smile",
+    "label_bn": "মৃদু হাসি",
+    "file": "piu-profile-smile.svg"
+  },
+  {
+    "character": "piu",
+    "view": "profile",
+    "emotion": "joy",
+    "label_bn": "আনন্দ",
+    "file": "piu-profile-joy.svg"
+  },
+  {
+    "character": "piu",
+    "view": "profile",
+    "emotion": "sad",
+    "label_bn": "দুঃখ",
+    "file": "piu-profile-sad.svg"
+  },
+  {
+    "character": "piu",
+    "view": "profile",
+    "emotion": "held_tears",
+    "label_bn": "কান্না চেপে রাখা",
+    "file": "piu-profile-held_tears.svg"
+  },
+  {
+    "character": "piu",
+    "view": "profile",
+    "emotion": "angry",
+    "label_bn": "রাগ",
+    "file": "piu-profile-angry.svg"
+  },
+  {
+    "character": "piu",
+    "view": "profile",
+    "emotion": "hurt",
+    "label_bn": "অভিমান",
+    "file": "piu-profile-hurt.svg"
+  },
+  {
+    "character": "piu",
+    "view": "profile",
+    "emotion": "surprise",
+    "label_bn": "বিস্ময়",
+    "file": "piu-profile-surprise.svg"
+  },
+  {
+    "character": "piu",
+    "view": "profile",
+    "emotion": "worried",
+    "label_bn": "চিন্তা",
+    "file": "piu-profile-worried.svg"
+  },
+  {
+    "character": "piu",
+    "view": "profile",
+    "emotion": "afraid",
+    "label_bn": "ভয়",
+    "file": "piu-profile-afraid.svg"
+  },
+  {
+    "character": "piu",
+    "view": "profile",
+    "emotion": "shy",
+    "label_bn": "লজ্জা",
+    "file": "piu-profile-shy.svg"
+  },
+  {
+    "character": "piu",
+    "view": "profile",
+    "emotion": "affection",
+    "label_bn": "মমতা",
+    "file": "piu-profile-affection.svg"
+  },
+  {
+    "character": "piu",
+    "view": "profile",
+    "emotion": "laugh",
+    "label_bn": "প্রাণখোলা হাসি",
+    "file": "piu-profile-laugh.svg"
+  },
+  {
+    "character": "piu",
+    "view": "profile",
+    "emotion": "grin",
+    "label_bn": "দুষ্টু হাসি",
+    "file": "piu-profile-grin.svg"
+  },
+  {
+    "character": "piu",
+    "view": "profile",
+    "emotion": "relief",
+    "label_bn": "স্বস্তি",
+    "file": "piu-profile-relief.svg"
+  },
+  {
+    "character": "piu",
+    "view": "profile",
+    "emotion": "proud",
+    "label_bn": "গর্ব",
+    "file": "piu-profile-proud.svg"
+  },
+  {
+    "character": "piu",
+    "view": "profile",
+    "emotion": "determined",
+    "label_bn": "দৃঢ় সংকল্প",
+    "file": "piu-profile-determined.svg"
+  },
+  {
+    "character": "piu",
+    "view": "profile",
+    "emotion": "annoyed",
+    "label_bn": "বিরক্তি",
+    "file": "piu-profile-annoyed.svg"
+  },
+  {
+    "character": "piu",
+    "view": "profile",
+    "emotion": "suspicious",
+    "label_bn": "সন্দেহ",
+    "file": "piu-profile-suspicious.svg"
+  },
+  {
+    "character": "piu",
+    "view": "profile",
+    "emotion": "confused",
+    "label_bn": "বিভ্রান্তি",
+    "file": "piu-profile-confused.svg"
+  },
+  {
+    "character": "piu",
+    "view": "profile",
+    "emotion": "disbelief",
+    "label_bn": "অবিশ্বাস",
+    "file": "piu-profile-disbelief.svg"
+  },
+  {
+    "character": "piu",
+    "view": "profile",
+    "emotion": "shocked",
+    "label_bn": "হতবাক",
+    "file": "piu-profile-shocked.svg"
+  },
+  {
+    "character": "piu",
+    "view": "profile",
+    "emotion": "panic",
+    "label_bn": "আতঙ্ক",
+    "file": "piu-profile-panic.svg"
+  },
+  {
+    "character": "piu",
+    "view": "profile",
+    "emotion": "crying",
+    "label_bn": "কান্না",
+    "file": "piu-profile-crying.svg"
+  },
+  {
+    "character": "piu",
+    "view": "profile",
+    "emotion": "sobbing",
+    "label_bn": "ফুঁপিয়ে কান্না",
+    "file": "piu-profile-sobbing.svg"
+  },
+  {
+    "character": "piu",
+    "view": "profile",
+    "emotion": "pleading",
+    "label_bn": "অনুরোধ",
+    "file": "piu-profile-pleading.svg"
+  },
+  {
+    "character": "piu",
+    "view": "profile",
+    "emotion": "guilty",
+    "label_bn": "অপরাধবোধ",
+    "file": "piu-profile-guilty.svg"
+  },
+  {
+    "character": "piu",
+    "view": "profile",
+    "emotion": "embarrassed",
+    "label_bn": "অপ্রস্তুত",
+    "file": "piu-profile-embarrassed.svg"
+  },
+  {
+    "character": "piu",
+    "view": "profile",
+    "emotion": "awkward",
+    "label_bn": "অস্বস্তি",
+    "file": "piu-profile-awkward.svg"
+  },
+  {
+    "character": "piu",
+    "view": "profile",
+    "emotion": "sleepy",
+    "label_bn": "ঘুমঘুম",
+    "file": "piu-profile-sleepy.svg"
+  },
+  {
+    "character": "piu",
+    "view": "profile",
+    "emotion": "tired",
+    "label_bn": "ক্লান্তি",
+    "file": "piu-profile-tired.svg"
+  },
+  {
+    "character": "piu",
+    "view": "profile",
+    "emotion": "bored",
+    "label_bn": "একঘেয়েমি",
+    "file": "piu-profile-bored.svg"
+  },
+  {
+    "character": "piu",
+    "view": "profile",
+    "emotion": "disgust",
+    "label_bn": "বিতৃষ্ণা",
+    "file": "piu-profile-disgust.svg"
+  },
+  {
+    "character": "piu",
+    "view": "profile",
+    "emotion": "curious",
+    "label_bn": "কৌতূহল",
+    "file": "piu-profile-curious.svg"
+  },
+  {
+    "character": "piu",
+    "view": "profile",
+    "emotion": "thinking",
+    "label_bn": "গভীর ভাবনা",
+    "file": "piu-profile-thinking.svg"
+  },
+  {
+    "character": "piu",
+    "view": "profile",
+    "emotion": "touched",
+    "label_bn": "আবেগে আপ্লুত",
+    "file": "piu-profile-touched.svg"
+  },
+  {
+    "character": "mitu_child",
+    "view": "front",
+    "emotion": "neutral",
+    "label_bn": "স্বাভাবিক",
+    "file": "mitu_child-front-neutral.svg"
+  },
+  {
+    "character": "mitu_child",
+    "view": "front",
+    "emotion": "smile",
+    "label_bn": "মৃদু হাসি",
+    "file": "mitu_child-front-smile.svg"
+  },
+  {
+    "character": "mitu_child",
+    "view": "front",
+    "emotion": "joy",
+    "label_bn": "আনন্দ",
+    "file": "mitu_child-front-joy.svg"
+  },
+  {
+    "character": "mitu_child",
+    "view": "front",
+    "emotion": "sad",
+    "label_bn": "দুঃখ",
+    "file": "mitu_child-front-sad.svg"
+  },
+  {
+    "character": "mitu_child",
+    "view": "front",
+    "emotion": "held_tears",
+    "label_bn": "কান্না চেপে রাখা",
+    "file": "mitu_child-front-held_tears.svg"
+  },
+  {
+    "character": "mitu_child",
+    "view": "front",
+    "emotion": "angry",
+    "label_bn": "রাগ",
+    "file": "mitu_child-front-angry.svg"
+  },
+  {
+    "character": "mitu_child",
+    "view": "front",
+    "emotion": "hurt",
+    "label_bn": "অভিমান",
+    "file": "mitu_child-front-hurt.svg"
+  },
+  {
+    "character": "mitu_child",
+    "view": "front",
+    "emotion": "surprise",
+    "label_bn": "বিস্ময়",
+    "file": "mitu_child-front-surprise.svg"
+  },
+  {
+    "character": "mitu_child",
+    "view": "front",
+    "emotion": "worried",
+    "label_bn": "চিন্তা",
+    "file": "mitu_child-front-worried.svg"
+  },
+  {
+    "character": "mitu_child",
+    "view": "front",
+    "emotion": "afraid",
+    "label_bn": "ভয়",
+    "file": "mitu_child-front-afraid.svg"
+  },
+  {
+    "character": "mitu_child",
+    "view": "front",
+    "emotion": "shy",
+    "label_bn": "লজ্জা",
+    "file": "mitu_child-front-shy.svg"
+  },
+  {
+    "character": "mitu_child",
+    "view": "front",
+    "emotion": "affection",
+    "label_bn": "মমতা",
+    "file": "mitu_child-front-affection.svg"
+  },
+  {
+    "character": "mitu_child",
+    "view": "front",
+    "emotion": "laugh",
+    "label_bn": "প্রাণখোলা হাসি",
+    "file": "mitu_child-front-laugh.svg"
+  },
+  {
+    "character": "mitu_child",
+    "view": "front",
+    "emotion": "grin",
+    "label_bn": "দুষ্টু হাসি",
+    "file": "mitu_child-front-grin.svg"
+  },
+  {
+    "character": "mitu_child",
+    "view": "front",
+    "emotion": "relief",
+    "label_bn": "স্বস্তি",
+    "file": "mitu_child-front-relief.svg"
+  },
+  {
+    "character": "mitu_child",
+    "view": "front",
+    "emotion": "proud",
+    "label_bn": "গর্ব",
+    "file": "mitu_child-front-proud.svg"
+  },
+  {
+    "character": "mitu_child",
+    "view": "front",
+    "emotion": "determined",
+    "label_bn": "দৃঢ় সংকল্প",
+    "file": "mitu_child-front-determined.svg"
+  },
+  {
+    "character": "mitu_child",
+    "view": "front",
+    "emotion": "annoyed",
+    "label_bn": "বিরক্তি",
+    "file": "mitu_child-front-annoyed.svg"
+  },
+  {
+    "character": "mitu_child",
+    "view": "front",
+    "emotion": "suspicious",
+    "label_bn": "সন্দেহ",
+    "file": "mitu_child-front-suspicious.svg"
+  },
+  {
+    "character": "mitu_child",
+    "view": "front",
+    "emotion": "confused",
+    "label_bn": "বিভ্রান্তি",
+    "file": "mitu_child-front-confused.svg"
+  },
+  {
+    "character": "mitu_child",
+    "view": "front",
+    "emotion": "disbelief",
+    "label_bn": "অবিশ্বাস",
+    "file": "mitu_child-front-disbelief.svg"
+  },
+  {
+    "character": "mitu_child",
+    "view": "front",
+    "emotion": "shocked",
+    "label_bn": "হতবাক",
+    "file": "mitu_child-front-shocked.svg"
+  },
+  {
+    "character": "mitu_child",
+    "view": "front",
+    "emotion": "panic",
+    "label_bn": "আতঙ্ক",
+    "file": "mitu_child-front-panic.svg"
+  },
+  {
+    "character": "mitu_child",
+    "view": "front",
+    "emotion": "crying",
+    "label_bn": "কান্না",
+    "file": "mitu_child-front-crying.svg"
+  },
+  {
+    "character": "mitu_child",
+    "view": "front",
+    "emotion": "sobbing",
+    "label_bn": "ফুঁপিয়ে কান্না",
+    "file": "mitu_child-front-sobbing.svg"
+  },
+  {
+    "character": "mitu_child",
+    "view": "front",
+    "emotion": "pleading",
+    "label_bn": "অনুরোধ",
+    "file": "mitu_child-front-pleading.svg"
+  },
+  {
+    "character": "mitu_child",
+    "view": "front",
+    "emotion": "guilty",
+    "label_bn": "অপরাধবোধ",
+    "file": "mitu_child-front-guilty.svg"
+  },
+  {
+    "character": "mitu_child",
+    "view": "front",
+    "emotion": "embarrassed",
+    "label_bn": "অপ্রস্তুত",
+    "file": "mitu_child-front-embarrassed.svg"
+  },
+  {
+    "character": "mitu_child",
+    "view": "front",
+    "emotion": "awkward",
+    "label_bn": "অস্বস্তি",
+    "file": "mitu_child-front-awkward.svg"
+  },
+  {
+    "character": "mitu_child",
+    "view": "front",
+    "emotion": "sleepy",
+    "label_bn": "ঘুমঘুম",
+    "file": "mitu_child-front-sleepy.svg"
+  },
+  {
+    "character": "mitu_child",
+    "view": "front",
+    "emotion": "tired",
+    "label_bn": "ক্লান্তি",
+    "file": "mitu_child-front-tired.svg"
+  },
+  {
+    "character": "mitu_child",
+    "view": "front",
+    "emotion": "bored",
+    "label_bn": "একঘেয়েমি",
+    "file": "mitu_child-front-bored.svg"
+  },
+  {
+    "character": "mitu_child",
+    "view": "front",
+    "emotion": "disgust",
+    "label_bn": "বিতৃষ্ণা",
+    "file": "mitu_child-front-disgust.svg"
+  },
+  {
+    "character": "mitu_child",
+    "view": "front",
+    "emotion": "curious",
+    "label_bn": "কৌতূহল",
+    "file": "mitu_child-front-curious.svg"
+  },
+  {
+    "character": "mitu_child",
+    "view": "front",
+    "emotion": "thinking",
+    "label_bn": "গভীর ভাবনা",
+    "file": "mitu_child-front-thinking.svg"
+  },
+  {
+    "character": "mitu_child",
+    "view": "front",
+    "emotion": "touched",
+    "label_bn": "আবেগে আপ্লুত",
+    "file": "mitu_child-front-touched.svg"
+  },
+  {
+    "character": "mitu_child",
+    "view": "profile",
+    "emotion": "neutral",
+    "label_bn": "স্বাভাবিক",
+    "file": "mitu_child-profile-neutral.svg"
+  },
+  {
+    "character": "mitu_child",
+    "view": "profile",
+    "emotion": "smile",
+    "label_bn": "মৃদু হাসি",
+    "file": "mitu_child-profile-smile.svg"
+  },
+  {
+    "character": "mitu_child",
+    "view": "profile",
+    "emotion": "joy",
+    "label_bn": "আনন্দ",
+    "file": "mitu_child-profile-joy.svg"
+  },
+  {
+    "character": "mitu_child",
+    "view": "profile",
+    "emotion": "sad",
+    "label_bn": "দুঃখ",
+    "file": "mitu_child-profile-sad.svg"
+  },
+  {
+    "character": "mitu_child",
+    "view": "profile",
+    "emotion": "held_tears",
+    "label_bn": "কান্না চেপে রাখা",
+    "file": "mitu_child-profile-held_tears.svg"
+  },
+  {
+    "character": "mitu_child",
+    "view": "profile",
+    "emotion": "angry",
+    "label_bn": "রাগ",
+    "file": "mitu_child-profile-angry.svg"
+  },
+  {
+    "character": "mitu_child",
+    "view": "profile",
+    "emotion": "hurt",
+    "label_bn": "অভিমান",
+    "file": "mitu_child-profile-hurt.svg"
+  },
+  {
+    "character": "mitu_child",
+    "view": "profile",
+    "emotion": "surprise",
+    "label_bn": "বিস্ময়",
+    "file": "mitu_child-profile-surprise.svg"
+  },
+  {
+    "character": "mitu_child",
+    "view": "profile",
+    "emotion": "worried",
+    "label_bn": "চিন্তা",
+    "file": "mitu_child-profile-worried.svg"
+  },
+  {
+    "character": "mitu_child",
+    "view": "profile",
+    "emotion": "afraid",
+    "label_bn": "ভয়",
+    "file": "mitu_child-profile-afraid.svg"
+  },
+  {
+    "character": "mitu_child",
+    "view": "profile",
+    "emotion": "shy",
+    "label_bn": "লজ্জা",
+    "file": "mitu_child-profile-shy.svg"
+  },
+  {
+    "character": "mitu_child",
+    "view": "profile",
+    "emotion": "affection",
+    "label_bn": "মমতা",
+    "file": "mitu_child-profile-affection.svg"
+  },
+  {
+    "character": "mitu_child",
+    "view": "profile",
+    "emotion": "laugh",
+    "label_bn": "প্রাণখোলা হাসি",
+    "file": "mitu_child-profile-laugh.svg"
+  },
+  {
+    "character": "mitu_child",
+    "view": "profile",
+    "emotion": "grin",
+    "label_bn": "দুষ্টু হাসি",
+    "file": "mitu_child-profile-grin.svg"
+  },
+  {
+    "character": "mitu_child",
+    "view": "profile",
+    "emotion": "relief",
+    "label_bn": "স্বস্তি",
+    "file": "mitu_child-profile-relief.svg"
+  },
+  {
+    "character": "mitu_child",
+    "view": "profile",
+    "emotion": "proud",
+    "label_bn": "গর্ব",
+    "file": "mitu_child-profile-proud.svg"
+  },
+  {
+    "character": "mitu_child",
+    "view": "profile",
+    "emotion": "determined",
+    "label_bn": "দৃঢ় সংকল্প",
+    "file": "mitu_child-profile-determined.svg"
+  },
+  {
+    "character": "mitu_child",
+    "view": "profile",
+    "emotion": "annoyed",
+    "label_bn": "বিরক্তি",
+    "file": "mitu_child-profile-annoyed.svg"
+  },
+  {
+    "character": "mitu_child",
+    "view": "profile",
+    "emotion": "suspicious",
+    "label_bn": "সন্দেহ",
+    "file": "mitu_child-profile-suspicious.svg"
+  },
+  {
+    "character": "mitu_child",
+    "view": "profile",
+    "emotion": "confused",
+    "label_bn": "বিভ্রান্তি",
+    "file": "mitu_child-profile-confused.svg"
+  },
+  {
+    "character": "mitu_child",
+    "view": "profile",
+    "emotion": "disbelief",
+    "label_bn": "অবিশ্বাস",
+    "file": "mitu_child-profile-disbelief.svg"
+  },
+  {
+    "character": "mitu_child",
+    "view": "profile",
+    "emotion": "shocked",
+    "label_bn": "হতবাক",
+    "file": "mitu_child-profile-shocked.svg"
+  },
+  {
+    "character": "mitu_child",
+    "view": "profile",
+    "emotion": "panic",
+    "label_bn": "আতঙ্ক",
+    "file": "mitu_child-profile-panic.svg"
+  },
+  {
+    "character": "mitu_child",
+    "view": "profile",
+    "emotion": "crying",
+    "label_bn": "কান্না",
+    "file": "mitu_child-profile-crying.svg"
+  },
+  {
+    "character": "mitu_child",
+    "view": "profile",
+    "emotion": "sobbing",
+    "label_bn": "ফুঁপিয়ে কান্না",
+    "file": "mitu_child-profile-sobbing.svg"
+  },
+  {
+    "character": "mitu_child",
+    "view": "profile",
+    "emotion": "pleading",
+    "label_bn": "অনুরোধ",
+    "file": "mitu_child-profile-pleading.svg"
+  },
+  {
+    "character": "mitu_child",
+    "view": "profile",
+    "emotion": "guilty",
+    "label_bn": "অপরাধবোধ",
+    "file": "mitu_child-profile-guilty.svg"
+  },
+  {
+    "character": "mitu_child",
+    "view": "profile",
+    "emotion": "embarrassed",
+    "label_bn": "অপ্রস্তুত",
+    "file": "mitu_child-profile-embarrassed.svg"
+  },
+  {
+    "character": "mitu_child",
+    "view": "profile",
+    "emotion": "awkward",
+    "label_bn": "অস্বস্তি",
+    "file": "mitu_child-profile-awkward.svg"
+  },
+  {
+    "character": "mitu_child",
+    "view": "profile",
+    "emotion": "sleepy",
+    "label_bn": "ঘুমঘুম",
+    "file": "mitu_child-profile-sleepy.svg"
+  },
+  {
+    "character": "mitu_child",
+    "view": "profile",
+    "emotion": "tired",
+    "label_bn": "ক্লান্তি",
+    "file": "mitu_child-profile-tired.svg"
+  },
+  {
+    "character": "mitu_child",
+    "view": "profile",
+    "emotion": "bored",
+    "label_bn": "একঘেয়েমি",
+    "file": "mitu_child-profile-bored.svg"
+  },
+  {
+    "character": "mitu_child",
+    "view": "profile",
+    "emotion": "disgust",
+    "label_bn": "বিতৃষ্ণা",
+    "file": "mitu_child-profile-disgust.svg"
+  },
+  {
+    "character": "mitu_child",
+    "view": "profile",
+    "emotion": "curious",
+    "label_bn": "কৌতূহল",
+    "file": "mitu_child-profile-curious.svg"
+  },
+  {
+    "character": "mitu_child",
+    "view": "profile",
+    "emotion": "thinking",
+    "label_bn": "গভীর ভাবনা",
+    "file": "mitu_child-profile-thinking.svg"
+  },
+  {
+    "character": "mitu_child",
+    "view": "profile",
+    "emotion": "touched",
+    "label_bn": "আবেগে আপ্লুত",
+    "file": "mitu_child-profile-touched.svg"
+  },
+  {
+    "character": "rakib_child",
+    "view": "front",
+    "emotion": "neutral",
+    "label_bn": "স্বাভাবিক",
+    "file": "rakib_child-front-neutral.svg"
+  },
+  {
+    "character": "rakib_child",
+    "view": "front",
+    "emotion": "smile",
+    "label_bn": "মৃদু হাসি",
+    "file": "rakib_child-front-smile.svg"
+  },
+  {
+    "character": "rakib_child",
+    "view": "front",
+    "emotion": "joy",
+    "label_bn": "আনন্দ",
+    "file": "rakib_child-front-joy.svg"
+  },
+  {
+    "character": "rakib_child",
+    "view": "front",
+    "emotion": "sad",
+    "label_bn": "দুঃখ",
+    "file": "rakib_child-front-sad.svg"
+  },
+  {
+    "character": "rakib_child",
+    "view": "front",
+    "emotion": "held_tears",
+    "label_bn": "কান্না চেপে রাখা",
+    "file": "rakib_child-front-held_tears.svg"
+  },
+  {
+    "character": "rakib_child",
+    "view": "front",
+    "emotion": "angry",
+    "label_bn": "রাগ",
+    "file": "rakib_child-front-angry.svg"
+  },
+  {
+    "character": "rakib_child",
+    "view": "front",
+    "emotion": "hurt",
+    "label_bn": "অভিমান",
+    "file": "rakib_child-front-hurt.svg"
+  },
+  {
+    "character": "rakib_child",
+    "view": "front",
+    "emotion": "surprise",
+    "label_bn": "বিস্ময়",
+    "file": "rakib_child-front-surprise.svg"
+  },
+  {
+    "character": "rakib_child",
+    "view": "front",
+    "emotion": "worried",
+    "label_bn": "চিন্তা",
+    "file": "rakib_child-front-worried.svg"
+  },
+  {
+    "character": "rakib_child",
+    "view": "front",
+    "emotion": "afraid",
+    "label_bn": "ভয়",
+    "file": "rakib_child-front-afraid.svg"
+  },
+  {
+    "character": "rakib_child",
+    "view": "front",
+    "emotion": "shy",
+    "label_bn": "লজ্জা",
+    "file": "rakib_child-front-shy.svg"
+  },
+  {
+    "character": "rakib_child",
+    "view": "front",
+    "emotion": "affection",
+    "label_bn": "মমতা",
+    "file": "rakib_child-front-affection.svg"
+  },
+  {
+    "character": "rakib_child",
+    "view": "front",
+    "emotion": "laugh",
+    "label_bn": "প্রাণখোলা হাসি",
+    "file": "rakib_child-front-laugh.svg"
+  },
+  {
+    "character": "rakib_child",
+    "view": "front",
+    "emotion": "grin",
+    "label_bn": "দুষ্টু হাসি",
+    "file": "rakib_child-front-grin.svg"
+  },
+  {
+    "character": "rakib_child",
+    "view": "front",
+    "emotion": "relief",
+    "label_bn": "স্বস্তি",
+    "file": "rakib_child-front-relief.svg"
+  },
+  {
+    "character": "rakib_child",
+    "view": "front",
+    "emotion": "proud",
+    "label_bn": "গর্ব",
+    "file": "rakib_child-front-proud.svg"
+  },
+  {
+    "character": "rakib_child",
+    "view": "front",
+    "emotion": "determined",
+    "label_bn": "দৃঢ় সংকল্প",
+    "file": "rakib_child-front-determined.svg"
+  },
+  {
+    "character": "rakib_child",
+    "view": "front",
+    "emotion": "annoyed",
+    "label_bn": "বিরক্তি",
+    "file": "rakib_child-front-annoyed.svg"
+  },
+  {
+    "character": "rakib_child",
+    "view": "front",
+    "emotion": "suspicious",
+    "label_bn": "সন্দেহ",
+    "file": "rakib_child-front-suspicious.svg"
+  },
+  {
+    "character": "rakib_child",
+    "view": "front",
+    "emotion": "confused",
+    "label_bn": "বিভ্রান্তি",
+    "file": "rakib_child-front-confused.svg"
+  },
+  {
+    "character": "rakib_child",
+    "view": "front",
+    "emotion": "disbelief",
+    "label_bn": "অবিশ্বাস",
+    "file": "rakib_child-front-disbelief.svg"
+  },
+  {
+    "character": "rakib_child",
+    "view": "front",
+    "emotion": "shocked",
+    "label_bn": "হতবাক",
+    "file": "rakib_child-front-shocked.svg"
+  },
+  {
+    "character": "rakib_child",
+    "view": "front",
+    "emotion": "panic",
+    "label_bn": "আতঙ্ক",
+    "file": "rakib_child-front-panic.svg"
+  },
+  {
+    "character": "rakib_child",
+    "view": "front",
+    "emotion": "crying",
+    "label_bn": "কান্না",
+    "file": "rakib_child-front-crying.svg"
+  },
+  {
+    "character": "rakib_child",
+    "view": "front",
+    "emotion": "sobbing",
+    "label_bn": "ফুঁপিয়ে কান্না",
+    "file": "rakib_child-front-sobbing.svg"
+  },
+  {
+    "character": "rakib_child",
+    "view": "front",
+    "emotion": "pleading",
+    "label_bn": "অনুরোধ",
+    "file": "rakib_child-front-pleading.svg"
+  },
+  {
+    "character": "rakib_child",
+    "view": "front",
+    "emotion": "guilty",
+    "label_bn": "অপরাধবোধ",
+    "file": "rakib_child-front-guilty.svg"
+  },
+  {
+    "character": "rakib_child",
+    "view": "front",
+    "emotion": "embarrassed",
+    "label_bn": "অপ্রস্তুত",
+    "file": "rakib_child-front-embarrassed.svg"
+  },
+  {
+    "character": "rakib_child",
+    "view": "front",
+    "emotion": "awkward",
+    "label_bn": "অস্বস্তি",
+    "file": "rakib_child-front-awkward.svg"
+  },
+  {
+    "character": "rakib_child",
+    "view": "front",
+    "emotion": "sleepy",
+    "label_bn": "ঘুমঘুম",
+    "file": "rakib_child-front-sleepy.svg"
+  },
+  {
+    "character": "rakib_child",
+    "view": "front",
+    "emotion": "tired",
+    "label_bn": "ক্লান্তি",
+    "file": "rakib_child-front-tired.svg"
+  },
+  {
+    "character": "rakib_child",
+    "view": "front",
+    "emotion": "bored",
+    "label_bn": "একঘেয়েমি",
+    "file": "rakib_child-front-bored.svg"
+  },
+  {
+    "character": "rakib_child",
+    "view": "front",
+    "emotion": "disgust",
+    "label_bn": "বিতৃষ্ণা",
+    "file": "rakib_child-front-disgust.svg"
+  },
+  {
+    "character": "rakib_child",
+    "view": "front",
+    "emotion": "curious",
+    "label_bn": "কৌতূহল",
+    "file": "rakib_child-front-curious.svg"
+  },
+  {
+    "character": "rakib_child",
+    "view": "front",
+    "emotion": "thinking",
+    "label_bn": "গভীর ভাবনা",
+    "file": "rakib_child-front-thinking.svg"
+  },
+  {
+    "character": "rakib_child",
+    "view": "front",
+    "emotion": "touched",
+    "label_bn": "আবেগে আপ্লুত",
+    "file": "rakib_child-front-touched.svg"
+  },
+  {
+    "character": "rakib_child",
+    "view": "profile",
+    "emotion": "neutral",
+    "label_bn": "স্বাভাবিক",
+    "file": "rakib_child-profile-neutral.svg"
+  },
+  {
+    "character": "rakib_child",
+    "view": "profile",
+    "emotion": "smile",
+    "label_bn": "মৃদু হাসি",
+    "file": "rakib_child-profile-smile.svg"
+  },
+  {
+    "character": "rakib_child",
+    "view": "profile",
+    "emotion": "joy",
+    "label_bn": "আনন্দ",
+    "file": "rakib_child-profile-joy.svg"
+  },
+  {
+    "character": "rakib_child",
+    "view": "profile",
+    "emotion": "sad",
+    "label_bn": "দুঃখ",
+    "file": "rakib_child-profile-sad.svg"
+  },
+  {
+    "character": "rakib_child",
+    "view": "profile",
+    "emotion": "held_tears",
+    "label_bn": "কান্না চেপে রাখা",
+    "file": "rakib_child-profile-held_tears.svg"
+  },
+  {
+    "character": "rakib_child",
+    "view": "profile",
+    "emotion": "angry",
+    "label_bn": "রাগ",
+    "file": "rakib_child-profile-angry.svg"
+  },
+  {
+    "character": "rakib_child",
+    "view": "profile",
+    "emotion": "hurt",
+    "label_bn": "অভিমান",
+    "file": "rakib_child-profile-hurt.svg"
+  },
+  {
+    "character": "rakib_child",
+    "view": "profile",
+    "emotion": "surprise",
+    "label_bn": "বিস্ময়",
+    "file": "rakib_child-profile-surprise.svg"
+  },
+  {
+    "character": "rakib_child",
+    "view": "profile",
+    "emotion": "worried",
+    "label_bn": "চিন্তা",
+    "file": "rakib_child-profile-worried.svg"
+  },
+  {
+    "character": "rakib_child",
+    "view": "profile",
+    "emotion": "afraid",
+    "label_bn": "ভয়",
+    "file": "rakib_child-profile-afraid.svg"
+  },
+  {
+    "character": "rakib_child",
+    "view": "profile",
+    "emotion": "shy",
+    "label_bn": "লজ্জা",
+    "file": "rakib_child-profile-shy.svg"
+  },
+  {
+    "character": "rakib_child",
+    "view": "profile",
+    "emotion": "affection",
+    "label_bn": "মমতা",
+    "file": "rakib_child-profile-affection.svg"
+  },
+  {
+    "character": "rakib_child",
+    "view": "profile",
+    "emotion": "laugh",
+    "label_bn": "প্রাণখোলা হাসি",
+    "file": "rakib_child-profile-laugh.svg"
+  },
+  {
+    "character": "rakib_child",
+    "view": "profile",
+    "emotion": "grin",
+    "label_bn": "দুষ্টু হাসি",
+    "file": "rakib_child-profile-grin.svg"
+  },
+  {
+    "character": "rakib_child",
+    "view": "profile",
+    "emotion": "relief",
+    "label_bn": "স্বস্তি",
+    "file": "rakib_child-profile-relief.svg"
+  },
+  {
+    "character": "rakib_child",
+    "view": "profile",
+    "emotion": "proud",
+    "label_bn": "গর্ব",
+    "file": "rakib_child-profile-proud.svg"
+  },
+  {
+    "character": "rakib_child",
+    "view": "profile",
+    "emotion": "determined",
+    "label_bn": "দৃঢ় সংকল্প",
+    "file": "rakib_child-profile-determined.svg"
+  },
+  {
+    "character": "rakib_child",
+    "view": "profile",
+    "emotion": "annoyed",
+    "label_bn": "বিরক্তি",
+    "file": "rakib_child-profile-annoyed.svg"
+  },
+  {
+    "character": "rakib_child",
+    "view": "profile",
+    "emotion": "suspicious",
+    "label_bn": "সন্দেহ",
+    "file": "rakib_child-profile-suspicious.svg"
+  },
+  {
+    "character": "rakib_child",
+    "view": "profile",
+    "emotion": "confused",
+    "label_bn": "বিভ্রান্তি",
+    "file": "rakib_child-profile-confused.svg"
+  },
+  {
+    "character": "rakib_child",
+    "view": "profile",
+    "emotion": "disbelief",
+    "label_bn": "অবিশ্বাস",
+    "file": "rakib_child-profile-disbelief.svg"
+  },
+  {
+    "character": "rakib_child",
+    "view": "profile",
+    "emotion": "shocked",
+    "label_bn": "হতবাক",
+    "file": "rakib_child-profile-shocked.svg"
+  },
+  {
+    "character": "rakib_child",
+    "view": "profile",
+    "emotion": "panic",
+    "label_bn": "আতঙ্ক",
+    "file": "rakib_child-profile-panic.svg"
+  },
+  {
+    "character": "rakib_child",
+    "view": "profile",
+    "emotion": "crying",
+    "label_bn": "কান্না",
+    "file": "rakib_child-profile-crying.svg"
+  },
+  {
+    "character": "rakib_child",
+    "view": "profile",
+    "emotion": "sobbing",
+    "label_bn": "ফুঁপিয়ে কান্না",
+    "file": "rakib_child-profile-sobbing.svg"
+  },
+  {
+    "character": "rakib_child",
+    "view": "profile",
+    "emotion": "pleading",
+    "label_bn": "অনুরোধ",
+    "file": "rakib_child-profile-pleading.svg"
+  },
+  {
+    "character": "rakib_child",
+    "view": "profile",
+    "emotion": "guilty",
+    "label_bn": "অপরাধবোধ",
+    "file": "rakib_child-profile-guilty.svg"
+  },
+  {
+    "character": "rakib_child",
+    "view": "profile",
+    "emotion": "embarrassed",
+    "label_bn": "অপ্রস্তুত",
+    "file": "rakib_child-profile-embarrassed.svg"
+  },
+  {
+    "character": "rakib_child",
+    "view": "profile",
+    "emotion": "awkward",
+    "label_bn": "অস্বস্তি",
+    "file": "rakib_child-profile-awkward.svg"
+  },
+  {
+    "character": "rakib_child",
+    "view": "profile",
+    "emotion": "sleepy",
+    "label_bn": "ঘুমঘুম",
+    "file": "rakib_child-profile-sleepy.svg"
+  },
+  {
+    "character": "rakib_child",
+    "view": "profile",
+    "emotion": "tired",
+    "label_bn": "ক্লান্তি",
+    "file": "rakib_child-profile-tired.svg"
+  },
+  {
+    "character": "rakib_child",
+    "view": "profile",
+    "emotion": "bored",
+    "label_bn": "একঘেয়েমি",
+    "file": "rakib_child-profile-bored.svg"
+  },
+  {
+    "character": "rakib_child",
+    "view": "profile",
+    "emotion": "disgust",
+    "label_bn": "বিতৃষ্ণা",
+    "file": "rakib_child-profile-disgust.svg"
+  },
+  {
+    "character": "rakib_child",
+    "view": "profile",
+    "emotion": "curious",
+    "label_bn": "কৌতূহল",
+    "file": "rakib_child-profile-curious.svg"
+  },
+  {
+    "character": "rakib_child",
+    "view": "profile",
+    "emotion": "thinking",
+    "label_bn": "গভীর ভাবনা",
+    "file": "rakib_child-profile-thinking.svg"
+  },
+  {
+    "character": "rakib_child",
+    "view": "profile",
+    "emotion": "touched",
+    "label_bn": "আবেগে আপ্লুত",
+    "file": "rakib_child-profile-touched.svg"
+  }
+]

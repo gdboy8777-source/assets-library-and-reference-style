@@ -1,0 +1,642 @@
+[
+  {
+    "character": "mitu",
+    "pose": "rest",
+    "expression": "neutral",
+    "lean_degrees": 0,
+    "head_degrees": 0,
+    "file": "assets/characters/baseline-v4/acting-poses/mitu-rest-neutral.svg"
+  },
+  {
+    "character": "mitu",
+    "pose": "open",
+    "expression": "curious",
+    "lean_degrees": -3,
+    "head_degrees": -5,
+    "file": "assets/characters/baseline-v4/acting-poses/mitu-open-curious.svg"
+  },
+  {
+    "character": "mitu",
+    "pose": "think",
+    "expression": "thinking",
+    "lean_degrees": 2,
+    "head_degrees": 7,
+    "file": "assets/characters/baseline-v4/acting-poses/mitu-think-thinking.svg"
+  },
+  {
+    "character": "mitu",
+    "pose": "startle",
+    "expression": "shocked",
+    "lean_degrees": -5,
+    "head_degrees": -5,
+    "file": "assets/characters/baseline-v4/acting-poses/mitu-startle-shocked.svg"
+  },
+  {
+    "character": "mitu",
+    "pose": "cross",
+    "expression": "annoyed",
+    "lean_degrees": 3,
+    "head_degrees": 5,
+    "file": "assets/characters/baseline-v4/acting-poses/mitu-cross-annoyed.svg"
+  },
+  {
+    "character": "mitu",
+    "pose": "heart",
+    "expression": "affection",
+    "lean_degrees": -2,
+    "head_degrees": -6,
+    "file": "assets/characters/baseline-v4/acting-poses/mitu-heart-affection.svg"
+  },
+  {
+    "character": "mitu",
+    "pose": "apology",
+    "expression": "guilty",
+    "lean_degrees": 3,
+    "head_degrees": 8,
+    "file": "assets/characters/baseline-v4/acting-poses/mitu-apology-guilty.svg"
+  },
+  {
+    "character": "mitu",
+    "pose": "wave",
+    "expression": "joy",
+    "lean_degrees": -2,
+    "head_degrees": -5,
+    "file": "assets/characters/baseline-v4/acting-poses/mitu-wave-joy.svg"
+  },
+  {
+    "character": "amena",
+    "pose": "rest",
+    "expression": "neutral",
+    "lean_degrees": 0,
+    "head_degrees": 0,
+    "file": "assets/characters/baseline-v4/acting-poses/amena-rest-neutral.svg"
+  },
+  {
+    "character": "amena",
+    "pose": "open",
+    "expression": "curious",
+    "lean_degrees": -3,
+    "head_degrees": -5,
+    "file": "assets/characters/baseline-v4/acting-poses/amena-open-curious.svg"
+  },
+  {
+    "character": "amena",
+    "pose": "think",
+    "expression": "thinking",
+    "lean_degrees": 2,
+    "head_degrees": 7,
+    "file": "assets/characters/baseline-v4/acting-poses/amena-think-thinking.svg"
+  },
+  {
+    "character": "amena",
+    "pose": "startle",
+    "expression": "shocked",
+    "lean_degrees": -5,
+    "head_degrees": -5,
+    "file": "assets/characters/baseline-v4/acting-poses/amena-startle-shocked.svg"
+  },
+  {
+    "character": "amena",
+    "pose": "cross",
+    "expression": "annoyed",
+    "lean_degrees": 3,
+    "head_degrees": 5,
+    "file": "assets/characters/baseline-v4/acting-poses/amena-cross-annoyed.svg"
+  },
+  {
+    "character": "amena",
+    "pose": "heart",
+    "expression": "affection",
+    "lean_degrees": -2,
+    "head_degrees": -6,
+    "file": "assets/characters/baseline-v4/acting-poses/amena-heart-affection.svg"
+  },
+  {
+    "character": "amena",
+    "pose": "apology",
+    "expression": "guilty",
+    "lean_degrees": 3,
+    "head_degrees": 8,
+    "file": "assets/characters/baseline-v4/acting-poses/amena-apology-guilty.svg"
+  },
+  {
+    "character": "amena",
+    "pose": "wave",
+    "expression": "joy",
+    "lean_degrees": -2,
+    "head_degrees": -5,
+    "file": "assets/characters/baseline-v4/acting-poses/amena-wave-joy.svg"
+  },
+  {
+    "character": "anwar",
+    "pose": "rest",
+    "expression": "neutral",
+    "lean_degrees": 0,
+    "head_degrees": 0,
+    "file": "assets/characters/baseline-v4/acting-poses/anwar-rest-neutral.svg"
+  },
+  {
+    "character": "anwar",
+    "pose": "open",
+    "expression": "curious",
+    "lean_degrees": -3,
+    "head_degrees": -5,
+    "file": "assets/characters/baseline-v4/acting-poses/anwar-open-curious.svg"
+  },
+  {
+    "character": "anwar",
+    "pose": "think",
+    "expression": "thinking",
+    "lean_degrees": 2,
+    "head_degrees": 7,
+    "file": "assets/characters/baseline-v4/acting-poses/anwar-think-thinking.svg"
+  },
+  {
+    "character": "anwar",
+    "pose": "startle",
+    "expression": "shocked",
+    "lean_degrees": -5,
+    "head_degrees": -5,
+    "file": "assets/characters/baseline-v4/acting-poses/anwar-startle-shocked.svg"
+  },
+  {
+    "character": "anwar",
+    "pose": "cross",
+    "expression": "annoyed",
+    "lean_degrees": 3,
+    "head_degrees": 5,
+    "file": "assets/characters/baseline-v4/acting-poses/anwar-cross-annoyed.svg"
+  },
+  {
+    "character": "anwar",
+    "pose": "heart",
+    "expression": "affection",
+    "lean_degrees": -2,
+    "head_degrees": -6,
+    "file": "assets/characters/baseline-v4/acting-poses/anwar-heart-affection.svg"
+  },
+  {
+    "character": "anwar",
+    "pose": "apology",
+    "expression": "guilty",
+    "lean_degrees": 3,
+    "head_degrees": 8,
+    "file": "assets/characters/baseline-v4/acting-poses/anwar-apology-guilty.svg"
+  },
+  {
+    "character": "anwar",
+    "pose": "wave",
+    "expression": "joy",
+    "lean_degrees": -2,
+    "head_degrees": -5,
+    "file": "assets/characters/baseline-v4/acting-poses/anwar-wave-joy.svg"
+  },
+  {
+    "character": "karim",
+    "pose": "rest",
+    "expression": "neutral",
+    "lean_degrees": 0,
+    "head_degrees": 0,
+    "file": "assets/characters/baseline-v4/acting-poses/karim-rest-neutral.svg"
+  },
+  {
+    "character": "karim",
+    "pose": "open",
+    "expression": "curious",
+    "lean_degrees": -3,
+    "head_degrees": -5,
+    "file": "assets/characters/baseline-v4/acting-poses/karim-open-curious.svg"
+  },
+  {
+    "character": "karim",
+    "pose": "think",
+    "expression": "thinking",
+    "lean_degrees": 2,
+    "head_degrees": 7,
+    "file": "assets/characters/baseline-v4/acting-poses/karim-think-thinking.svg"
+  },
+  {
+    "character": "karim",
+    "pose": "startle",
+    "expression": "shocked",
+    "lean_degrees": -5,
+    "head_degrees": -5,
+    "file": "assets/characters/baseline-v4/acting-poses/karim-startle-shocked.svg"
+  },
+  {
+    "character": "karim",
+    "pose": "cross",
+    "expression": "annoyed",
+    "lean_degrees": 3,
+    "head_degrees": 5,
+    "file": "assets/characters/baseline-v4/acting-poses/karim-cross-annoyed.svg"
+  },
+  {
+    "character": "karim",
+    "pose": "heart",
+    "expression": "affection",
+    "lean_degrees": -2,
+    "head_degrees": -6,
+    "file": "assets/characters/baseline-v4/acting-poses/karim-heart-affection.svg"
+  },
+  {
+    "character": "karim",
+    "pose": "apology",
+    "expression": "guilty",
+    "lean_degrees": 3,
+    "head_degrees": 8,
+    "file": "assets/characters/baseline-v4/acting-poses/karim-apology-guilty.svg"
+  },
+  {
+    "character": "karim",
+    "pose": "wave",
+    "expression": "joy",
+    "lean_degrees": -2,
+    "head_degrees": -5,
+    "file": "assets/characters/baseline-v4/acting-poses/karim-wave-joy.svg"
+  },
+  {
+    "character": "rakib",
+    "pose": "rest",
+    "expression": "neutral",
+    "lean_degrees": 0,
+    "head_degrees": 0,
+    "file": "assets/characters/baseline-v4/acting-poses/rakib-rest-neutral.svg"
+  },
+  {
+    "character": "rakib",
+    "pose": "open",
+    "expression": "curious",
+    "lean_degrees": -3,
+    "head_degrees": -5,
+    "file": "assets/characters/baseline-v4/acting-poses/rakib-open-curious.svg"
+  },
+  {
+    "character": "rakib",
+    "pose": "think",
+    "expression": "thinking",
+    "lean_degrees": 2,
+    "head_degrees": 7,
+    "file": "assets/characters/baseline-v4/acting-poses/rakib-think-thinking.svg"
+  },
+  {
+    "character": "rakib",
+    "pose": "startle",
+    "expression": "shocked",
+    "lean_degrees": -5,
+    "head_degrees": -5,
+    "file": "assets/characters/baseline-v4/acting-poses/rakib-startle-shocked.svg"
+  },
+  {
+    "character": "rakib",
+    "pose": "cross",
+    "expression": "annoyed",
+    "lean_degrees": 3,
+    "head_degrees": 5,
+    "file": "assets/characters/baseline-v4/acting-poses/rakib-cross-annoyed.svg"
+  },
+  {
+    "character": "rakib",
+    "pose": "heart",
+    "expression": "affection",
+    "lean_degrees": -2,
+    "head_degrees": -6,
+    "file": "assets/characters/baseline-v4/acting-poses/rakib-heart-affection.svg"
+  },
+  {
+    "character": "rakib",
+    "pose": "apology",
+    "expression": "guilty",
+    "lean_degrees": 3,
+    "head_degrees": 8,
+    "file": "assets/characters/baseline-v4/acting-poses/rakib-apology-guilty.svg"
+  },
+  {
+    "character": "rakib",
+    "pose": "wave",
+    "expression": "joy",
+    "lean_degrees": -2,
+    "head_degrees": -5,
+    "file": "assets/characters/baseline-v4/acting-poses/rakib-wave-joy.svg"
+  },
+  {
+    "character": "mahbub",
+    "pose": "rest",
+    "expression": "neutral",
+    "lean_degrees": 0,
+    "head_degrees": 0,
+    "file": "assets/characters/baseline-v4/acting-poses/mahbub-rest-neutral.svg"
+  },
+  {
+    "character": "mahbub",
+    "pose": "open",
+    "expression": "curious",
+    "lean_degrees": -3,
+    "head_degrees": -5,
+    "file": "assets/characters/baseline-v4/acting-poses/mahbub-open-curious.svg"
+  },
+  {
+    "character": "mahbub",
+    "pose": "think",
+    "expression": "thinking",
+    "lean_degrees": 2,
+    "head_degrees": 7,
+    "file": "assets/characters/baseline-v4/acting-poses/mahbub-think-thinking.svg"
+  },
+  {
+    "character": "mahbub",
+    "pose": "startle",
+    "expression": "shocked",
+    "lean_degrees": -5,
+    "head_degrees": -5,
+    "file": "assets/characters/baseline-v4/acting-poses/mahbub-startle-shocked.svg"
+  },
+  {
+    "character": "mahbub",
+    "pose": "cross",
+    "expression": "annoyed",
+    "lean_degrees": 3,
+    "head_degrees": 5,
+    "file": "assets/characters/baseline-v4/acting-poses/mahbub-cross-annoyed.svg"
+  },
+  {
+    "character": "mahbub",
+    "pose": "heart",
+    "expression": "affection",
+    "lean_degrees": -2,
+    "head_degrees": -6,
+    "file": "assets/characters/baseline-v4/acting-poses/mahbub-heart-affection.svg"
+  },
+  {
+    "character": "mahbub",
+    "pose": "apology",
+    "expression": "guilty",
+    "lean_degrees": 3,
+    "head_degrees": 8,
+    "file": "assets/characters/baseline-v4/acting-poses/mahbub-apology-guilty.svg"
+  },
+  {
+    "character": "mahbub",
+    "pose": "wave",
+    "expression": "joy",
+    "lean_degrees": -2,
+    "head_degrees": -5,
+    "file": "assets/characters/baseline-v4/acting-poses/mahbub-wave-joy.svg"
+  },
+  {
+    "character": "shiuli",
+    "pose": "rest",
+    "expression": "neutral",
+    "lean_degrees": 0,
+    "head_degrees": 0,
+    "file": "assets/characters/baseline-v4/acting-poses/shiuli-rest-neutral.svg"
+  },
+  {
+    "character": "shiuli",
+    "pose": "open",
+    "expression": "curious",
+    "lean_degrees": -3,
+    "head_degrees": -5,
+    "file": "assets/characters/baseline-v4/acting-poses/shiuli-open-curious.svg"
+  },
+  {
+    "character": "shiuli",
+    "pose": "think",
+    "expression": "thinking",
+    "lean_degrees": 2,
+    "head_degrees": 7,
+    "file": "assets/characters/baseline-v4/acting-poses/shiuli-think-thinking.svg"
+  },
+  {
+    "character": "shiuli",
+    "pose": "startle",
+    "expression": "shocked",
+    "lean_degrees": -5,
+    "head_degrees": -5,
+    "file": "assets/characters/baseline-v4/acting-poses/shiuli-startle-shocked.svg"
+  },
+  {
+    "character": "shiuli",
+    "pose": "cross",
+    "expression": "annoyed",
+    "lean_degrees": 3,
+    "head_degrees": 5,
+    "file": "assets/characters/baseline-v4/acting-poses/shiuli-cross-annoyed.svg"
+  },
+  {
+    "character": "shiuli",
+    "pose": "heart",
+    "expression": "affection",
+    "lean_degrees": -2,
+    "head_degrees": -6,
+    "file": "assets/characters/baseline-v4/acting-poses/shiuli-heart-affection.svg"
+  },
+  {
+    "character": "shiuli",
+    "pose": "apology",
+    "expression": "guilty",
+    "lean_degrees": 3,
+    "head_degrees": 8,
+    "file": "assets/characters/baseline-v4/acting-poses/shiuli-apology-guilty.svg"
+  },
+  {
+    "character": "shiuli",
+    "pose": "wave",
+    "expression": "joy",
+    "lean_degrees": -2,
+    "head_degrees": -5,
+    "file": "assets/characters/baseline-v4/acting-poses/shiuli-wave-joy.svg"
+  },
+  {
+    "character": "piu",
+    "pose": "rest",
+    "expression": "neutral",
+    "lean_degrees": 0,
+    "head_degrees": 0,
+    "file": "assets/characters/baseline-v4/acting-poses/piu-rest-neutral.svg"
+  },
+  {
+    "character": "piu",
+    "pose": "open",
+    "expression": "curious",
+    "lean_degrees": -3,
+    "head_degrees": -5,
+    "file": "assets/characters/baseline-v4/acting-poses/piu-open-curious.svg"
+  },
+  {
+    "character": "piu",
+    "pose": "think",
+    "expression": "thinking",
+    "lean_degrees": 2,
+    "head_degrees": 7,
+    "file": "assets/characters/baseline-v4/acting-poses/piu-think-thinking.svg"
+  },
+  {
+    "character": "piu",
+    "pose": "startle",
+    "expression": "shocked",
+    "lean_degrees": -5,
+    "head_degrees": -5,
+    "file": "assets/characters/baseline-v4/acting-poses/piu-startle-shocked.svg"
+  },
+  {
+    "character": "piu",
+    "pose": "cross",
+    "expression": "annoyed",
+    "lean_degrees": 3,
+    "head_degrees": 5,
+    "file": "assets/characters/baseline-v4/acting-poses/piu-cross-annoyed.svg"
+  },
+  {
+    "character": "piu",
+    "pose": "heart",
+    "expression": "affection",
+    "lean_degrees": -2,
+    "head_degrees": -6,
+    "file": "assets/characters/baseline-v4/acting-poses/piu-heart-affection.svg"
+  },
+  {
+    "character": "piu",
+    "pose": "apology",
+    "expression": "guilty",
+    "lean_degrees": 3,
+    "head_degrees": 8,
+    "file": "assets/characters/baseline-v4/acting-poses/piu-apology-guilty.svg"
+  },
+  {
+    "character": "piu",
+    "pose": "wave",
+    "expression": "joy",
+    "lean_degrees": -2,
+    "head_degrees": -5,
+    "file": "assets/characters/baseline-v4/acting-poses/piu-wave-joy.svg"
+  },
+  {
+    "character": "mitu_child",
+    "pose": "rest",
+    "expression": "neutral",
+    "lean_degrees": 0,
+    "head_degrees": 0,
+    "file": "assets/characters/baseline-v4/acting-poses/mitu_child-rest-neutral.svg"
+  },
+  {
+    "character": "mitu_child",
+    "pose": "open",
+    "expression": "curious",
+    "lean_degrees": -3,
+    "head_degrees": -5,
+    "file": "assets/characters/baseline-v4/acting-poses/mitu_child-open-curious.svg"
+  },
+  {
+    "character": "mitu_child",
+    "pose": "think",
+    "expression": "thinking",
+    "lean_degrees": 2,
+    "head_degrees": 7,
+    "file": "assets/characters/baseline-v4/acting-poses/mitu_child-think-thinking.svg"
+  },
+  {
+    "character": "mitu_child",
+    "pose": "startle",
+    "expression": "shocked",
+    "lean_degrees": -5,
+    "head_degrees": -5,
+    "file": "assets/characters/baseline-v4/acting-poses/mitu_child-startle-shocked.svg"
+  },
+  {
+    "character": "mitu_child",
+    "pose": "cross",
+    "expression": "annoyed",
+    "lean_degrees": 3,
+    "head_degrees": 5,
+    "file": "assets/characters/baseline-v4/acting-poses/mitu_child-cross-annoyed.svg"
+  },
+  {
+    "character": "mitu_child",
+    "pose": "heart",
+    "expression": "affection",
+    "lean_degrees": -2,
+    "head_degrees": -6,
+    "file": "assets/characters/baseline-v4/acting-poses/mitu_child-heart-affection.svg"
+  },
+  {
+    "character": "mitu_child",
+    "pose": "apology",
+    "expression": "guilty",
+    "lean_degrees": 3,
+    "head_degrees": 8,
+    "file": "assets/characters/baseline-v4/acting-poses/mitu_child-apology-guilty.svg"
+  },
+  {
+    "character": "mitu_child",
+    "pose": "wave",
+    "expression": "joy",
+    "lean_degrees": -2,
+    "head_degrees": -5,
+    "file": "assets/characters/baseline-v4/acting-poses/mitu_child-wave-joy.svg"
+  },
+  {
+    "character": "rakib_child",
+    "pose": "rest",
+    "expression": "neutral",
+    "lean_degrees": 0,
+    "head_degrees": 0,
+    "file": "assets/characters/baseline-v4/acting-poses/rakib_child-rest-neutral.svg"
+  },
+  {
+    "character": "rakib_child",
+    "pose": "open",
+    "expression": "curious",
+    "lean_degrees": -3,
+    "head_degrees": -5,
+    "file": "assets/characters/baseline-v4/acting-poses/rakib_child-open-curious.svg"
+  },
+  {
+    "character": "rakib_child",
+    "pose": "think",
+    "expression": "thinking",
+    "lean_degrees": 2,
+    "head_degrees": 7,
+    "file": "assets/characters/baseline-v4/acting-poses/rakib_child-think-thinking.svg"
+  },
+  {
+    "character": "rakib_child",
+    "pose": "startle",
+    "expression": "shocked",
+    "lean_degrees": -5,
+    "head_degrees": -5,
+    "file": "assets/characters/baseline-v4/acting-poses/rakib_child-startle-shocked.svg"
+  },
+  {
+    "character": "rakib_child",
+    "pose": "cross",
+    "expression": "annoyed",
+    "lean_degrees": 3,
+    "head_degrees": 5,
+    "file": "assets/characters/baseline-v4/acting-poses/rakib_child-cross-annoyed.svg"
+  },
+  {
+    "character": "rakib_child",
+    "pose": "heart",
+    "expression": "affection",
+    "lean_degrees": -2,
+    "head_degrees": -6,
+    "file": "assets/characters/baseline-v4/acting-poses/rakib_child-heart-affection.svg"
+  },
+  {
+    "character": "rakib_child",
+    "pose": "apology",
+    "expression": "guilty",
+    "lean_degrees": 3,
+    "head_degrees": 8,
+    "file": "assets/characters/baseline-v4/acting-poses/rakib_child-apology-guilty.svg"
+  },
+  {
+    "character": "rakib_child",
+    "pose": "wave",
+    "expression": "joy",
+    "lean_degrees": -2,
+    "head_degrees": -5,
+    "file": "assets/characters/baseline-v4/acting-poses/rakib_child-wave-joy.svg"
+  }
+]

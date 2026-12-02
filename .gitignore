@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+.cache/
+.env*
+!.env.example
+reference/showreels/frame-*.jpg
+reference/showreels/pose-*.svg
+reference/showreels/*.log
+reference/showreels/*.wav
+local/
+.DS_Store

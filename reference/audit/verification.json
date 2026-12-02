@@ -1,0 +1,4343 @@
+{
+  "pages": 73,
+  "turnaround_pdf_pages": 13,
+  "expression_pdf_pages": 60,
+  "svg_count": 768,
+  "expression_count_per_character": 36,
+  "expression_views": [
+    "front",
+    "profile"
+  ],
+  "svg_checks": [
+    {
+      "file": "shiuli-front-joy.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "anwar-profile-smile.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "shiuli-profile-disgust.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "amena-profile-smile.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu-front-panic.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu-front-thinking.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mahbub-front-shy.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu-front-afraid.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu-front-pleading.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu_child-profile-sleepy.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "shiuli-profile.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib_child-profile-tired.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib-profile-afraid.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "anwar-front-relief.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu_child-back.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu-profile-hurt.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mahbub-front-relief.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "shiuli-profile-relief.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "anwar-profile-suspicious.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "shiuli-profile-sad.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu-profile-shocked.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu-front-disbelief.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "piu-profile-annoyed.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu-profile-relief.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "anwar-profile-guilty.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu-front-angry.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "amena-profile-pleading.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib_child-front-suspicious.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu_child-profile-pleading.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu_child-profile-proud.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu_child-front-laugh.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "amena-profile-angry.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib_child-front-proud.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu_child-profile-sad.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib_child-profile-annoyed.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "karim-front-annoyed.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "piu-profile-suspicious.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "karim-profile-sobbing.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "karim-front-disgust.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "amena-front-panic.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "anwar-front-joy.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "anwar-front-shocked.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mahbub-back.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "amena-front-surprise.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mahbub-threequarter.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib-profile-worried.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mahbub-profile-grin.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "amena-front-disgust.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "amena-profile-guilty.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mahbub-profile-disbelief.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "amena-front-joy.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib_child-front-sobbing.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "piu-front-shy.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mahbub-profile-confused.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mahbub-front-grin.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "piu-profile-disbelief.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "karim-front-disbelief.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu-front-touched.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "shiuli-profile-afraid.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "anwar-profile-tired.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib_child-profile-worried.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "piu-front-smile.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mahbub-profile-shocked.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib_child-front-neutral.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu-profile-worried.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu_child-front-embarrassed.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mahbub-front-confused.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib_child-profile-crying.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "shiuli-front-determined.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu_child-profile-grin.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib_child-front-grin.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib_child-profile.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib_child-profile-curious.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "karim-front-confused.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "anwar-front-smile.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "piu-front-held_tears.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu_child-profile-bored.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu-profile-panic.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu-profile-shy.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib_child-profile-laugh.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu_child-profile-tired.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mahbub-profile-thinking.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "anwar-profile-sleepy.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu_child-profile-disbelief.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "anwar-profile-awkward.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu_child-front-held_tears.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "anwar-front-laugh.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "anwar-front-affection.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "amena-0-front-sari.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu-front-smile.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib_child-front-crying.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "amena-profile-thinking.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "anwar-profile-worried.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu_child-profile-hurt.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu_child-front-shy.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib-profile-disbelief.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "anwar-front-grin.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "anwar-profile-determined.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu-profile-embarrassed.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib_child-profile-shocked.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib_child-front-pleading.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "karim-profile-shy.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu_child-front-touched.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib_child-profile-relief.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu-front-sobbing.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "karim-front-laugh.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "amena-front-bored.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "piu-threequarter.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu_child-profile-joy.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mahbub-profile-laugh.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "karim-profile-embarrassed.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "karim-profile-worried.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "shiuli-profile-grin.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu_child-front-crying.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib_child-front-sad.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu-front-disgust.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu_child-profile-guilty.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu-profile-pleading.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "amena-profile-crying.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "karim-profile-joy.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "piu-front-disgust.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "piu-front-hurt.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "anwar-profile-sobbing.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mahbub-front-curious.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu-profile-bored.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib-profile-proud.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "anwar-front-sleepy.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib_child-profile-confused.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "amena-profile-joy.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "karim-front-held_tears.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib_child-profile-determined.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu_child-front-guilty.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "amena-front-held_tears.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "anwar-profile-pleading.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mahbub-front-sobbing.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib_child-front-joy.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "karim-front-afraid.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "amena-0-back-sari.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "shiuli-front-touched.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "piu-profile-smile.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib-front-neutral.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "shiuli-profile-proud.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu_child-front-awkward.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mahbub-front-neutral.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu_child-profile-determined.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib-front-bored.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mahbub-profile-bored.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu_child-front-confused.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "karim-front-bored.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "piu-profile-laugh.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "amena-1-profile-sari.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "shiuli-profile-suspicious.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "anwar-profile-shocked.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "piu-profile-shocked.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib_child-profile-touched.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "anwar-front-held_tears.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "piu-front-curious.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "piu-profile-sobbing.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib_child-profile-smile.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "karim-front-embarrassed.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "anwar-front-suspicious.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mahbub-front-shocked.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mahbub-profile-shy.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "piu-front-crying.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "shiuli-front-hurt.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mahbub-profile-surprise.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "shiuli-profile-determined.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib-front-shocked.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu-front-guilty.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "shiuli-front-sobbing.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mahbub-profile-touched.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mahbub-profile-suspicious.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib-profile-neutral.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "anwar-profile-touched.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "amena-front-shocked.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib-profile-curious.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu-back.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib-profile-joy.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "shiuli-front-relief.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "shiuli-profile-angry.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "shiuli-profile-confused.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mahbub-front-guilty.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "shiuli-threequarter.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "shiuli-front.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib-profile-shocked.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "karim-front-hurt.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib-front-suspicious.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "piu-profile-worried.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib-profile-pleading.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "karim-front-determined.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "anwar-profile-embarrassed.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "karim-profile-proud.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "karim-front-angry.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mahbub-front-bored.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib_child-front-annoyed.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "piu-front-sad.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "amena-0-threequarter-sari.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "amena-front-smile.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "karim-profile-awkward.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib_child-front-held_tears.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu-profile-crying.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu_child-front-grin.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu-front-shy.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib-profile-surprise.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "karim-front-curious.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "karim-front-crying.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "shiuli-front-affection.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "karim-front-pleading.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "amena-front-sleepy.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "karim-profile-sleepy.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "amena-front-awkward.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mahbub-front-tired.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "piu-front-pleading.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib_child-front-curious.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib-front-guilty.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib_child-front-determined.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mahbub-front-held_tears.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "shiuli-profile-joy.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib-profile-determined.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu_child-front-curious.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib_child-profile-suspicious.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "shiuli-profile-surprise.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "amena-1-back-sari.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib-profile-suspicious.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu-front-bored.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "amena-front-pleading.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "shiuli-profile-thinking.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mahbub-front-laugh.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "shiuli-front-surprise.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib_child-front-tired.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "piu-front-grin.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "piu-front-panic.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu_child-front-determined.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "anwar-front.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mahbub-profile.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib_child-profile-disbelief.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "karim-profile-grin.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "shiuli-front-proud.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "piu-profile-pleading.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "anwar-profile-bored.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu-profile-affection.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu-profile-disbelief.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "anwar-front-thinking.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "karim-profile-affection.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu-profile-grin.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "anwar-front-touched.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "amena-1-threequarter-sari.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "piu-profile-affection.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "piu-front-bored.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "amena-profile-sad.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "shiuli-front-panic.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "amena-front-grin.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "shiuli-profile-annoyed.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "piu-profile-shy.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "amena-profile-determined.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "karim-front-sad.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu-profile-thinking.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mahbub-front-affection.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "amena-front-affection.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "amena-front-relief.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mahbub-front-thinking.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "piu-front-confused.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu_child-profile-shocked.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu_child-profile-angry.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib_child-profile-sleepy.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "piu-profile-embarrassed.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib-profile-touched.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "shiuli-front-thinking.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "amena-front-determined.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mahbub-profile-awkward.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu_child-profile-sobbing.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu-profile-confused.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "anwar-profile-held_tears.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "amena-profile-sobbing.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib_child-front-hurt.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "karim-profile-laugh.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib_child-profile-sobbing.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu-front-suspicious.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu_child-front-worried.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib_child-front-bored.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib-profile-thinking.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib_child-profile-joy.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib_child-front-guilty.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu_child-front-sleepy.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "anwar-profile-laugh.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "shiuli-profile-guilty.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu_child-profile-annoyed.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu_child-front-sad.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib-front-grin.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "anwar-front-embarrassed.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "shiuli-profile-awkward.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "shiuli-front-held_tears.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib-front-confused.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mahbub-front-determined.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "anwar-front-afraid.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu_child-front-tired.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "karim-profile-sad.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mahbub-profile-hurt.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "karim-front-guilty.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "piu-front-embarrassed.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib_child-front-panic.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "shiuli-profile-curious.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "amena-front-hurt.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "amena-front-proud.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "amena-profile-awkward.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "anwar-front-bored.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib-front-worried.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "shiuli-front-confused.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu_child-profile-curious.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "karim-front-joy.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib_child-profile-surprise.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu_child-front-sobbing.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "karim-front-sobbing.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "amena-threequarter.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "piu-profile-sad.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "shiuli-profile-laugh.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "anwar-profile-proud.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib-profile-shy.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "shiuli-profile-affection.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mahbub-front-annoyed.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu-front-laugh.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu_child-front-bored.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "amena-front-curious.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "piu-front-thinking.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "piu-front-determined.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "anwar-front-annoyed.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib-profile-bored.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib_child-front-smile.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "amena-1-front-sari.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu-front-awkward.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "anwar-front-surprise.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "karim-profile-curious.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "karim-threequarter.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "shiuli-profile-panic.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mahbub-profile-afraid.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu_child-front-shocked.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "piu-profile-held_tears.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "piu-profile-touched.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib-front-embarrassed.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib_child-profile-sad.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu_child-front-smile.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "amena-front-neutral.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "karim-front-smile.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu_child-profile-confused.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "karim-profile-relief.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "piu-front-angry.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "shiuli-front-crying.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "anwar-front-neutral.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "karim-profile-crying.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "amena-profile-shocked.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "karim-profile-neutral.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu-profile-smile.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "piu-profile.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "karim-front-thinking.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mahbub-profile-disgust.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib_child-front-confused.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu_child-threequarter.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib_child-front-disbelief.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu-profile-tired.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu-profile-awkward.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "karim-front-panic.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "anwar-profile-shy.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib-profile-sobbing.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu-profile.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "anwar-front-shy.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu_child-front-neutral.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "karim-front-tired.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "karim-front-surprise.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu-profile-afraid.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu-profile-disgust.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib-front-affection.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib-profile-crying.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib-front-relief.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "amena-front-embarrassed.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "karim-front-shy.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu_child-profile-thinking.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "karim-back.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu-front-hurt.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "shiuli-profile-neutral.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "karim-front-worried.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu_child-profile-neutral.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "karim-front-grin.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib-profile-disgust.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mahbub-profile-panic.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib-profile-sad.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mahbub-front-disgust.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib_child-profile-hurt.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib_child-front-afraid.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "piu-profile-proud.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mahbub-profile-curious.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu_child-profile-awkward.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "karim-front.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "shiuli-profile-worried.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "piu-profile-grin.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu_child-profile-embarrassed.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu-front-shocked.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu-profile-determined.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu_child-front-thinking.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib-front-tired.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib-front-joy.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib-front-smile.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "anwar-profile-disbelief.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "shiuli-profile-disbelief.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib_child-front-touched.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib_child-profile-held_tears.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "piu-front-shocked.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib-profile-laugh.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib_child-back.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "amena-front-crying.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "anwar-front-disgust.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu_child-profile-shy.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "amena-profile-annoyed.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "piu-front-neutral.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "piu-profile-confused.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu-front-held_tears.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "karim-profile-pleading.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "anwar-profile-affection.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "amena-front-laugh.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "amena-profile-hurt.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "anwar-front-sobbing.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "piu-profile-surprise.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mahbub-front-smile.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "karim-front-sleepy.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "shiuli-front-tired.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "amena-front-sad.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib_child-front-angry.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu_child-profile-relief.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "anwar-profile-disgust.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "karim-front-suspicious.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu-profile-touched.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu-profile-joy.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mahbub-profile-sleepy.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib-profile.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "shiuli-front-disgust.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib-front-angry.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mahbub-profile-determined.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mahbub-profile-smile.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "shiuli-front-neutral.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "piu-front-touched.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "piu-profile-curious.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu_child-profile-suspicious.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "shiuli-front-shocked.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "amena-profile-curious.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib-front-curious.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu-front-confused.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mahbub-profile-pleading.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu-front-worried.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib_child-profile-thinking.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "piu-front-laugh.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "karim-profile-shocked.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu-front-tired.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib_child-front-disgust.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib-front-annoyed.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "amena-profile-affection.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib-front-sobbing.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "karim-profile-guilty.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "shiuli-profile-sobbing.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "piu-profile-relief.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu-front-sad.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib-front-proud.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "karim-front-awkward.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "karim-profile.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib-profile-smile.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu-front-grin.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "amena-profile-relief.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib_child-front-shocked.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu_child-profile-disgust.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib-back.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "amena-profile-suspicious.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu-profile-held_tears.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "amena-profile-grin.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "amena-profile-confused.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib_child-front-awkward.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu-front-curious.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu_child-front-disgust.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "amena-profile-sleepy.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib_child-profile-angry.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "piu-profile-determined.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu-front-determined.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "shiuli-profile-embarrassed.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "karim-profile-angry.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "anwar-front-awkward.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "amena-front-angry.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib-profile-grin.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib-front-crying.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib-front-laugh.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "karim-profile-panic.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "amena-profile-afraid.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu_child-profile-panic.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib_child-profile-afraid.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mahbub-front-joy.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "karim-profile-afraid.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "shiuli-front-guilty.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mahbub-front-crying.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "piu-front-suspicious.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "amena-front-shy.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib_child-front-embarrassed.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "amena-front-thinking.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib_child-front-laugh.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "anwar-profile-crying.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mahbub-front-embarrassed.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mahbub-front-panic.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib_child-front-affection.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mahbub-profile-held_tears.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "anwar-profile-hurt.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "amena-profile-proud.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "piu-front-sobbing.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib_child-profile-panic.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "anwar-threequarter.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "amena-front-afraid.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu-profile-suspicious.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu-profile-sobbing.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "anwar-profile-curious.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "shiuli-profile-touched.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu_child-front-disbelief.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mahbub-profile-guilty.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "amena-profile-disbelief.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "shiuli-front-suspicious.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib_child-profile-pleading.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu_child-front-pleading.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "karim-profile-confused.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "anwar-front-curious.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib_child-profile-bored.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib_child-profile-disgust.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "anwar-profile-thinking.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib-front-held_tears.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "anwar-front-determined.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "piu-front-tired.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu-front-crying.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib-front-determined.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "amena-profile-bored.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu_child-front-proud.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib_child-profile-embarrassed.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mahbub-profile-embarrassed.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "piu-profile-tired.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "piu-front-disbelief.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "piu-front-annoyed.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "shiuli-front-disbelief.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "amena-profile-surprise.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu_child-profile-surprise.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu-front-joy.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "shiuli-front-afraid.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib-front-touched.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib-front-awkward.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "piu-profile-angry.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu_child-front-annoyed.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu_child-front.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "amena-profile-shy.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "amena-profile-touched.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu_child-front-joy.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib-front-surprise.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "amena-profile-worried.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu_child-profile-affection.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mahbub-front-worried.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "anwar-front-angry.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "karim-front-touched.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib_child-front-surprise.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "amena-front-annoyed.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu_child-profile-touched.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib-profile-relief.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib_child-profile-proud.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "anwar-profile.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "anwar-front-sad.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu-front-neutral.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "shiuli-front-curious.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "amena-profile-laugh.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib-profile-held_tears.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu-front-affection.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "shiuli-profile-smile.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib-front-panic.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mahbub-profile-neutral.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib_child-profile-neutral.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "amena-profile-held_tears.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "piu-profile-sleepy.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "shiuli-profile-held_tears.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib_child-threequarter.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib_child-profile-affection.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "anwar-front-confused.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mahbub-profile-sad.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu-threequarter.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib-profile-tired.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mahbub-front-awkward.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mahbub-front-touched.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib-threequarter.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu-front-annoyed.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib_child-profile-shy.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "piu-profile-neutral.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "piu-front-awkward.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib-front-sad.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu_child-profile-held_tears.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mahbub-front-disbelief.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mahbub-front-sleepy.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib-front-hurt.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu_child-front-affection.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu_child-profile-crying.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu_child-profile-worried.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "anwar-front-tired.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "piu-profile-bored.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mahbub-profile-angry.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib_child-profile-grin.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu-front-surprise.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "piu-profile-crying.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu_child-front-angry.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu-profile-angry.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "piu-profile-hurt.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu_child-profile-afraid.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "anwar-profile-confused.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu_child-front-relief.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "shiuli-profile-shy.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mahbub-front-pleading.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "karim-profile-thinking.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "anwar-front-guilty.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mahbub-profile-annoyed.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "amena-profile-panic.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "shiuli-profile-shocked.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu-profile-guilty.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib-profile-sleepy.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "amena-front-confused.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "piu-front-sleepy.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "karim-front-shocked.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "amena-profile-embarrassed.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "karim-profile-tired.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mahbub-profile-proud.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu-profile-annoyed.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib-profile-confused.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "shiuli-front-embarrassed.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "piu-profile-disgust.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mahbub-profile-crying.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "anwar-profile-relief.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "shiuli-front-worried.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib_child-front-relief.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "karim-profile-suspicious.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "piu-profile-awkward.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "shiuli-back.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "karim-front-relief.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mahbub-profile-relief.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu-profile-surprise.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu-profile-sad.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "piu-front-afraid.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "anwar-profile-joy.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mahbub-profile-tired.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "piu-profile-afraid.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "shiuli-front-bored.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu_child-front-hurt.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "piu-front-relief.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu_child-front-suspicious.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mahbub-front-sad.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "anwar-front-proud.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "amena-profile-disgust.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "piu-profile-joy.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "anwar-front-pleading.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "anwar-front-hurt.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "karim-profile-surprise.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib-front-pleading.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "piu-front-worried.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "shiuli-profile-sleepy.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "karim-front-proud.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mahbub-profile-sobbing.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu_child-front-surprise.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "karim-profile-smile.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "piu-back.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mahbub-front-surprise.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "karim-front-neutral.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mahbub-profile-worried.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "amena-front-guilty.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib-front.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "amena-front-suspicious.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "karim-profile-determined.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib_child-profile-awkward.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu-profile-neutral.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "amena-front-tired.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "anwar-profile-panic.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "shiuli-profile-bored.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "amena-0-profile-sari.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib-profile-angry.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib_child-front-shy.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib-profile-affection.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "shiuli-front-annoyed.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib_child-front-worried.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "anwar-front-disbelief.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib-front-shy.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mahbub-front-suspicious.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu-front-proud.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu_child-profile.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "anwar-profile-neutral.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "shiuli-front-shy.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mahbub-front.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "anwar-front-panic.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu-front-sleepy.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "shiuli-profile-tired.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "karim-profile-bored.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mahbub-front-afraid.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "shiuli-profile-pleading.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "amena-profile-neutral.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu_child-front-panic.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "piu-profile-thinking.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib-front-disgust.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "amena-back.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib_child-profile-guilty.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib-front-thinking.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib_child-front-thinking.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "shiuli-front-awkward.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib_child-front-sleepy.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "amena-front-sobbing.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "karim-profile-annoyed.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "shiuli-front-pleading.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu_child-profile-smile.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "amena-front-disbelief.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib-profile-panic.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "karim-profile-disgust.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "shiuli-front-sleepy.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mahbub-front-hurt.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib-profile-annoyed.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "piu-profile-panic.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "piu-front-proud.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu_child-front-afraid.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "anwar-profile-sad.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "piu-profile-guilty.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib-profile-guilty.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mahbub-profile-affection.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu_child-profile-laugh.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "shiuli-profile-crying.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "amena-front-touched.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu-front-relief.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mahbub-front-angry.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "karim-profile-hurt.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "karim-profile-disbelief.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "karim-profile-held_tears.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "shiuli-front-sad.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "shiuli-front-laugh.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib-front-disbelief.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "anwar-front-worried.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu-profile-sleepy.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "piu-front-affection.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mahbub-profile-joy.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib-profile-awkward.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib-profile-hurt.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "piu-front.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "anwar-profile-annoyed.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "amena-profile-tired.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "shiuli-front-smile.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib-profile-embarrassed.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu-front-embarrassed.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "amena-front.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "piu-front-surprise.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "piu-front-guilty.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "karim-front-affection.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "shiuli-front-grin.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "amena-profile.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "anwar-profile-afraid.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "anwar-profile-surprise.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu-front.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "anwar-profile-grin.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "anwar-front-crying.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu-profile-proud.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "shiuli-front-angry.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "anwar-back.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "anwar-profile-angry.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu-profile-curious.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib-front-afraid.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mahbub-front-proud.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib_child-front.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "rakib-front-sleepy.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "amena-front-worried.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "shiuli-profile-hurt.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "mitu-profile-laugh.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "karim-profile-touched.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    },
+    {
+      "file": "piu-front-joy.svg",
+      "xml_ok": true,
+      "no_raster_or_gradient": true
+    }
+  ],
+  "bounds": [
+    {
+      "character": "mitu",
+      "view": "front",
+      "bbox": [
+        119,
+        93,
+        303,
+        568
+      ],
+      "inside": true
+    },
+    {
+      "character": "mitu",
+      "view": "threequarter",
+      "bbox": [
+        119,
+        93,
+        300,
+        568
+      ],
+      "inside": true
+    },
+    {
+      "character": "mitu",
+      "view": "profile",
+      "bbox": [
+        119,
+        93,
+        309,
+        567
+      ],
+      "inside": true
+    },
+    {
+      "character": "mitu",
+      "view": "back",
+      "bbox": [
+        140,
+        93,
+        300,
+        567
+      ],
+      "inside": true
+    },
+    {
+      "character": "amena",
+      "view": "front",
+      "bbox": [
+        133,
+        84,
+        305,
+        568
+      ],
+      "inside": true
+    },
+    {
+      "character": "amena",
+      "view": "threequarter",
+      "bbox": [
+        135,
+        84,
+        305,
+        568
+      ],
+      "inside": true
+    },
+    {
+      "character": "amena",
+      "view": "profile",
+      "bbox": [
+        135,
+        84,
+        309,
+        567
+      ],
+      "inside": true
+    },
+    {
+      "character": "amena",
+      "view": "back",
+      "bbox": [
+        137,
+        92,
+        303,
+        567
+      ],
+      "inside": true
+    },
+    {
+      "character": "anwar",
+      "view": "front",
+      "bbox": [
+        137,
+        93,
+        303,
+        568
+      ],
+      "inside": true
+    },
+    {
+      "character": "anwar",
+      "view": "threequarter",
+      "bbox": [
+        140,
+        93,
+        300,
+        568
+      ],
+      "inside": true
+    },
+    {
+      "character": "anwar",
+      "view": "profile",
+      "bbox": [
+        139,
+        93,
+        306,
+        567
+      ],
+      "inside": true
+    },
+    {
+      "character": "anwar",
+      "view": "back",
+      "bbox": [
+        140,
+        93,
+        300,
+        567
+      ],
+      "inside": true
+    },
+    {
+      "character": "karim",
+      "view": "front",
+      "bbox": [
+        137,
+        84,
+        303,
+        568
+      ],
+      "inside": true
+    },
+    {
+      "character": "karim",
+      "view": "threequarter",
+      "bbox": [
+        146,
+        84,
+        291,
+        568
+      ],
+      "inside": true
+    },
+    {
+      "character": "karim",
+      "view": "profile",
+      "bbox": [
+        148,
+        84,
+        299,
+        567
+      ],
+      "inside": true
+    },
+    {
+      "character": "karim",
+      "view": "back",
+      "bbox": [
+        140,
+        84,
+        300,
+        567
+      ],
+      "inside": true
+    },
+    {
+      "character": "rakib",
+      "view": "front",
+      "bbox": [
+        137,
+        84,
+        303,
+        568
+      ],
+      "inside": true
+    },
+    {
+      "character": "rakib",
+      "view": "threequarter",
+      "bbox": [
+        146,
+        84,
+        291,
+        568
+      ],
+      "inside": true
+    },
+    {
+      "character": "rakib",
+      "view": "profile",
+      "bbox": [
+        148,
+        84,
+        299,
+        567
+      ],
+      "inside": true
+    },
+    {
+      "character": "rakib",
+      "view": "back",
+      "bbox": [
+        140,
+        84,
+        300,
+        567
+      ],
+      "inside": true
+    },
+    {
+      "character": "mahbub",
+      "view": "front",
+      "bbox": [
+        135,
+        93,
+        305,
+        568
+      ],
+      "inside": true
+    },
+    {
+      "character": "mahbub",
+      "view": "threequarter",
+      "bbox": [
+        135,
+        93,
+        305,
+        568
+      ],
+      "inside": true
+    },
+    {
+      "character": "mahbub",
+      "view": "profile",
+      "bbox": [
+        134,
+        93,
+        314,
+        567
+      ],
+      "inside": true
+    },
+    {
+      "character": "mahbub",
+      "view": "back",
+      "bbox": [
+        135,
+        93,
+        305,
+        567
+      ],
+      "inside": true
+    },
+    {
+      "character": "shiuli",
+      "view": "front",
+      "bbox": [
+        135,
+        84,
+        303,
+        568
+      ],
+      "inside": true
+    },
+    {
+      "character": "shiuli",
+      "view": "threequarter",
+      "bbox": [
+        135,
+        84,
+        291,
+        568
+      ],
+      "inside": true
+    },
+    {
+      "character": "shiuli",
+      "view": "profile",
+      "bbox": [
+        135,
+        84,
+        299,
+        567
+      ],
+      "inside": true
+    },
+    {
+      "character": "shiuli",
+      "view": "back",
+      "bbox": [
+        140,
+        84,
+        300,
+        567
+      ],
+      "inside": true
+    },
+    {
+      "character": "piu",
+      "view": "front",
+      "bbox": [
+        120,
+        93,
+        320,
+        474
+      ],
+      "inside": true
+    },
+    {
+      "character": "piu",
+      "view": "threequarter",
+      "bbox": [
+        120,
+        93,
+        320,
+        474
+      ],
+      "inside": true
+    },
+    {
+      "character": "piu",
+      "view": "profile",
+      "bbox": [
+        120,
+        93,
+        309,
+        473
+      ],
+      "inside": true
+    },
+    {
+      "character": "piu",
+      "view": "back",
+      "bbox": [
+        120,
+        93,
+        320,
+        473
+      ],
+      "inside": true
+    },
+    {
+      "character": "mitu_child",
+      "view": "front",
+      "bbox": [
+        120,
+        93,
+        303,
+        474
+      ],
+      "inside": true
+    },
+    {
+      "character": "mitu_child",
+      "view": "threequarter",
+      "bbox": [
+        120,
+        93,
+        300,
+        474
+      ],
+      "inside": true
+    },
+    {
+      "character": "mitu_child",
+      "view": "profile",
+      "bbox": [
+        120,
+        93,
+        309,
+        473
+      ],
+      "inside": true
+    },
+    {
+      "character": "mitu_child",
+      "view": "back",
+      "bbox": [
+        140,
+        93,
+        300,
+        473
+      ],
+      "inside": true
+    },
+    {
+      "character": "rakib_child",
+      "view": "front",
+      "bbox": [
+        137,
+        93,
+        303,
+        474
+      ],
+      "inside": true
+    },
+    {
+      "character": "rakib_child",
+      "view": "threequarter",
+      "bbox": [
+        140,
+        93,
+        300,
+        474
+      ],
+      "inside": true
+    },
+    {
+      "character": "rakib_child",
+      "view": "profile",
+      "bbox": [
+        139,
+        93,
+        306,
+        473
+      ],
+      "inside": true
+    },
+    {
+      "character": "rakib_child",
+      "view": "back",
+      "bbox": [
+        140,
+        93,
+        300,
+        473
+      ],
+      "inside": true
+    }
+  ],
+  "body_hashes": {
+    "mitu": {
+      "front": "23faa013e29e086910efcb874c467c01be6f0717fcbce1b23976a546f3265816",
+      "profile": "cc32e59851411c8cb1fd5f8952662dcaa595b51f22ccbc832007a5919db9e365"
+    },
+    "amena": {
+      "front": "aa35eb4d833892f4bd3388fd4d7e21977494064be65d7c6aa5d1c3594d1ad8f2",
+      "profile": "8a459631e0005215df500cab96ea1c04998457a8cfd76720bbdba69b0704f148"
+    },
+    "anwar": {
+      "front": "41e7b77f3d5097bb9f081512903908f812273d5ea756ee3e611094f585a0bfc0",
+      "profile": "facf16be79fc40f8d0d2b6044b5827e90f53327a439e2926719d08d79f505780"
+    },
+    "karim": {
+      "front": "90af96cf01c183ad64a5194ffd71b55d19403da91ba7e40510c4f7ccb364b9e9",
+      "profile": "42a38f3de0c26329e8037aae00cf52a66a8b6ab3e7c27bb189406213f6aaa54e"
+    },
+    "rakib": {
+      "front": "abe593f70948aadc707590542239ef28a3649322d7935ddfcf5925321dfe4652",
+      "profile": "3883e0fde9aa2295122dd5fc12d0114911a28e5b5e4aa72820c80212855f8bd2"
+    },
+    "mahbub": {
+      "front": "c14a883bae70db2ea6790240934543d80853256934d2eb9659beb82d4a703f4c",
+      "profile": "505be5261b3018959a6d9a0e931115e48a5351a462f0142bf8febdf597f8b15d"
+    },
+    "shiuli": {
+      "front": "4f07566ce2176cd79dcaa1bf1f4e54e3cf4b830cffd9fb30d307e57712eea5ea",
+      "profile": "538379c7c3b6aa76c698f8d94ce3561915ffe1022697aaec92cd2c7eb29f2bb4"
+    },
+    "piu": {
+      "front": "756647909925fcba2789d8f7da116842537e434e6b4275e615afccf0df49579c",
+      "profile": "7ac55fdc12128b433f3c3ff24a8307a58a818897a2adfa61a85ea05fd91281d4"
+    },
+    "mitu_child": {
+      "front": "9bc1ccdaf2a86c04b6f02ca6def2e33ab8bd208359b7b2c28c778a102f3f746c",
+      "profile": "ebb831348c97031bdc70c6c27d0514acbb2ef6c0a7608fe7fe0f87b53a44d0a6"
+    },
+    "rakib_child": {
+      "front": "abf349b2715077c6d238b1aa3c2928ff03c9fe70496b5475df8f4bf94b28953b",
+      "profile": "0502ea3ebccf476aa04d4969681bc82d9313b548337e6255aa33b2dea90a07ad"
+    }
+  },
+  "limitations": [
+    "Static review, not animated turn interpolation",
+    "No cloth deformation, prop contact or lip-sync validation",
+    "Native three-quarter eye and face placement, but no animated turn interpolation",
+    "Other historical packs and film remain unchanged"
+  ]
+}

@@ -1,0 +1,229 @@
+{
+  "schema_version": 1,
+  "library_version": "1.0.0-baseline",
+  "assets": [
+    {
+      "id": "mitu",
+      "type": "character",
+      "version": "baseline-v4",
+      "display_name_bn": "মিতু",
+      "status": "reference-baseline",
+      "paths": [
+        "assets/characters/baseline-v4/svg/mitu-front.svg",
+        "assets/characters/baseline-v4/svg/mitu-threequarter.svg",
+        "assets/characters/baseline-v4/svg/mitu-profile.svg",
+        "assets/characters/baseline-v4/svg/mitu-back.svg"
+      ],
+      "expression_count": 36,
+      "expression_views": [
+        "front",
+        "profile"
+      ],
+      "source": "src/models.py",
+      "animation_source": "src/animation.py"
+    },
+    {
+      "id": "amena",
+      "type": "character",
+      "version": "baseline-v4",
+      "display_name_bn": "আমেনা",
+      "status": "reference-baseline",
+      "paths": [
+        "assets/characters/baseline-v4/svg/amena-front.svg",
+        "assets/characters/baseline-v4/svg/amena-threequarter.svg",
+        "assets/characters/baseline-v4/svg/amena-profile.svg",
+        "assets/characters/baseline-v4/svg/amena-back.svg"
+      ],
+      "expression_count": 36,
+      "expression_views": [
+        "front",
+        "profile"
+      ],
+      "source": "src/models.py",
+      "animation_source": "src/animation.py"
+    },
+    {
+      "id": "anwar",
+      "type": "character",
+      "version": "baseline-v4",
+      "display_name_bn": "আনোয়ার",
+      "status": "reference-baseline",
+      "paths": [
+        "assets/characters/baseline-v4/svg/anwar-front.svg",
+        "assets/characters/baseline-v4/svg/anwar-threequarter.svg",
+        "assets/characters/baseline-v4/svg/anwar-profile.svg",
+        "assets/characters/baseline-v4/svg/anwar-back.svg"
+      ],
+      "expression_count": 36,
+      "expression_views": [
+        "front",
+        "profile"
+      ],
+      "source": "src/models.py",
+      "animation_source": "src/animation.py"
+    },
+    {
+      "id": "karim",
+      "type": "character",
+      "version": "baseline-v4",
+      "display_name_bn": "করিম",
+      "status": "reference-baseline",
+      "paths": [
+        "assets/characters/baseline-v4/svg/karim-front.svg",
+        "assets/characters/baseline-v4/svg/karim-threequarter.svg",
+        "assets/characters/baseline-v4/svg/karim-profile.svg",
+        "assets/characters/baseline-v4/svg/karim-back.svg"
+      ],
+      "expression_count": 36,
+      "expression_views": [
+        "front",
+        "profile"
+      ],
+      "source": "src/models.py",
+      "animation_source": "src/animation.py"
+    },
+    {
+      "id": "rakib",
+      "type": "character",
+      "version": "baseline-v4",
+      "display_name_bn": "রাকিব",
+      "status": "reference-baseline",
+      "paths": [
+        "assets/characters/baseline-v4/svg/rakib-front.svg",
+        "assets/characters/baseline-v4/svg/rakib-threequarter.svg",
+        "assets/characters/baseline-v4/svg/rakib-profile.svg",
+        "assets/characters/baseline-v4/svg/rakib-back.svg"
+      ],
+      "expression_count": 36,
+      "expression_views": [
+        "front",
+        "profile"
+      ],
+      "source": "src/models.py",
+      "animation_source": "src/animation.py"
+    },
+    {
+      "id": "mahbub",
+      "type": "character",
+      "version": "baseline-v4",
+      "display_name_bn": "মাহবুব",
+      "status": "reference-baseline",
+      "paths": [
+        "assets/characters/baseline-v4/svg/mahbub-front.svg",
+        "assets/characters/baseline-v4/svg/mahbub-threequarter.svg",
+        "assets/characters/baseline-v4/svg/mahbub-profile.svg",
+        "assets/characters/baseline-v4/svg/mahbub-back.svg"
+      ],
+      "expression_count": 36,
+      "expression_views": [
+        "front",
+        "profile"
+      ],
+      "source": "src/models.py",
+      "animation_source": "src/animation.py"
+    },
+    {
+      "id": "shiuli",
+      "type": "character",
+      "version": "baseline-v4",
+      "display_name_bn": "শিউলি",
+      "status": "reference-baseline",
+      "paths": [
+        "assets/characters/baseline-v4/svg/shiuli-front.svg",
+        "assets/characters/baseline-v4/svg/shiuli-threequarter.svg",
+        "assets/characters/baseline-v4/svg/shiuli-profile.svg",
+        "assets/characters/baseline-v4/svg/shiuli-back.svg"
+      ],
+      "expression_count": 36,
+      "expression_views": [
+        "front",
+        "profile"
+      ],
+      "source": "src/models.py",
+      "animation_source": "src/animation.py"
+    },
+    {
+      "id": "piu",
+      "type": "character",
+      "version": "baseline-v4",
+      "display_name_bn": "পিউ",
+      "status": "reference-baseline",
+      "paths": [
+        "assets/characters/baseline-v4/svg/piu-front.svg",
+        "assets/characters/baseline-v4/svg/piu-threequarter.svg",
+        "assets/characters/baseline-v4/svg/piu-profile.svg",
+        "assets/characters/baseline-v4/svg/piu-back.svg"
+      ],
+      "expression_count": 36,
+      "expression_views": [
+        "front",
+        "profile"
+      ],
+      "source": "src/models.py",
+      "animation_source": "src/animation.py"
+    },
+    {
+      "id": "mitu_child",
+      "type": "character",
+      "version": "baseline-v4",
+      "display_name_bn": "ছোট মিতু",
+      "status": "reference-baseline",
+      "paths": [
+        "assets/characters/baseline-v4/svg/mitu_child-front.svg",
+        "assets/characters/baseline-v4/svg/mitu_child-threequarter.svg",
+        "assets/characters/baseline-v4/svg/mitu_child-profile.svg",
+        "assets/characters/baseline-v4/svg/mitu_child-back.svg"
+      ],
+      "expression_count": 36,
+      "expression_views": [
+        "front",
+        "profile"
+      ],
+      "source": "src/models.py",
+      "animation_source": "src/animation.py"
+    },
+    {
+      "id": "rakib_child",
+      "type": "character",
+      "version": "baseline-v4",
+      "display_name_bn": "ছোট রাকিব",
+      "status": "reference-baseline",
+      "paths": [
+        "assets/characters/baseline-v4/svg/rakib_child-front.svg",
+        "assets/characters/baseline-v4/svg/rakib_child-threequarter.svg",
+        "assets/characters/baseline-v4/svg/rakib_child-profile.svg",
+        "assets/characters/baseline-v4/svg/rakib_child-back.svg"
+      ],
+      "expression_count": 36,
+      "expression_views": [
+        "front",
+        "profile"
+      ],
+      "source": "src/models.py",
+      "animation_source": "src/animation.py"
+    },
+    {
+      "id": "acting-reel-v4",
+      "type": "animation-reference",
+      "status": "motion-review-reference",
+      "paths": [
+        "reference/showreels/Character_Acting_Showreel_V4_60s_1080p.mp4"
+      ],
+      "duration_seconds": 60
+    },
+    {
+      "id": "physical-acting-v4",
+      "type": "pose-reference",
+      "paths": [
+        "reference/character-sheets/Physical_Acting_Baseline_V4.pdf",
+        "assets/characters/baseline-v4/acting-poses/manifest.json"
+      ],
+      "pose_count": 80
+    }
+  ],
+  "extension_slots": {
+    "backgrounds": "assets/backgrounds",
+    "props": "assets/props",
+    "new_characters": "assets/characters/new"
+  }
+}

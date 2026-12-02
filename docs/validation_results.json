@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "locked_files": 851,
+  "model_svgs": 768,
+  "acting_svgs": 80,
+  "source_export_comparisons": 760,
+  "render_smoke_checks": 70,
+  "issues": []
+}
