@@ -1,5 +1,15 @@
 # Changelog
 
+## v1.1.0-production-pack
+
+- Owner-authorized expansion: full known-flawed film + self-contained editable source/audio case study, isolated from generic library modules.
+- 27 Bangladesh stage variants / 15 families, separate vector layers, named objects/anchor manifests, cast-scale previews.
+- 33 standalone prop SVGs with origin/bounds and rebuildable source.
+- Configurable speaker-only mouth/emotion runtime and Bengali camera-aware bubbles; no story data required, approximate word heuristic disabled by default.
+- New-story JSON starter and independent still/video renderer; production rules, AI entrypoint, read order, QA limits and machine-readable catalog/manifest.
+- Existing V4 locked character artwork/hashes preserved. Technical checks are not final artistic approval.
+
+
 ## v1.0.0-baseline
 
 - Establish an independent reusable asset/style library, separate from film production.

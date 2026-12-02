@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "checks": 902,
+  "stageVariants": 27,
+  "propSvgs": 33,
+  "newStorySamples": 5,
+  "isolatedRawSourceRenderPassed": true,
+  "filmSha256Matched": true,
+  "baselineChanged": false,
+  "technicalOnly": true,
+  "artisticReviewComplete": false,
+  "issues": []
+}

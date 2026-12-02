@@ -15,10 +15,10 @@ The standalone full reel is rendered from the new library; it has no dependency 
 ## Open limits
 
 - Most acting staging is frontal; head views can switch but bodies are not smoothly turning 3D rigs.
-- Keyed facial drawings change discretely; no phoneme lip-sync.
+- Baseline keyed faces change discretely. The added dialogue runtime supports explicit visemes; its opt-in letter/energy heuristic is not exact phoneme lip-sync.
 - No general cloth simulation or production-ready seated sari rig.
 - Natural support/foot planting and hand-prop contact require shot-specific visual review.
 - Legacy height/role manifest values are design notes, not authoritative story specifications.
-- Future environment/prop folders are empty extension slots.
+- The added environment/prop pack is film-used reference with incomplete research/continuity certification.
 
-Review all new actions at speed and frame-by-frame before film production. Keep final film material in its own repository.
+Review all new actions at speed and frame-by-frame before film production. New productions belong in their own repositories by default. The owner explicitly authorized the historical film/raw case study added in v1.1. Read docs/KNOWN_ISSUES.md; its upload selection is not artistic approval.

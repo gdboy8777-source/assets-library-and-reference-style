@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "library_version": "1.0.0-baseline",
+  "library_version": "1.1.0-production-pack",
   "assets": [
     {
       "id": "mitu",
@@ -219,6 +219,68 @@
         "assets/characters/baseline-v4/acting-poses/manifest.json"
       ],
       "pose_count": 80
+    },
+    {
+      "id": "bangladesh-stages-v3",
+      "type": "stage-pack",
+      "variant_count": 27,
+      "family_count": 15,
+      "status": "film-used-reference; research-incomplete",
+      "paths": [
+        "assets/backgrounds/bangladesh-v3/manifest.json",
+        "src/environments.py",
+        "reference/stages/Stage_Atlas_With_Cast.jpg"
+      ]
+    },
+    {
+      "id": "bangladesh-props-v1",
+      "type": "prop-pack",
+      "count": 33,
+      "status": "extracted-reference; shot-specific contact review needed",
+      "paths": [
+        "assets/props/bangladesh-v1/manifest.json",
+        "src/story_props.py",
+        "reference/stages/Prop_Atlas.jpg"
+      ]
+    },
+    {
+      "id": "dialogue-bubble-runtime-v1",
+      "type": "animation-runtime",
+      "status": "reusable; manual alignment required; heuristic opt-in",
+      "paths": [
+        "src/dialogue_runtime.py",
+        "src/performance_core.py",
+        "docs/REUSABLE_RUNTIME.md"
+      ]
+    },
+    {
+      "id": "new-story-starter-v1",
+      "type": "production-template",
+      "status": "synthetic-demo-not-audio-aligned",
+      "paths": [
+        "examples/new-story-template/scene-plan.json",
+        "scripts/render_story.py"
+      ]
+    },
+    {
+      "id": "film-maa-chair-case-study",
+      "type": "film-reference-and-raw-source",
+      "status": "owner-selected-upload-despite-many-mistakes; not-golden-master",
+      "paths": [
+        "examples/film-maa-chair/README.md",
+        "examples/film-maa-chair/source_snapshot.json",
+        "reference/films/maa-chair/Maa_er_Pashe_Arekta_Chair_Full_Review_1080p.mp4"
+      ]
+    },
+    {
+      "id": "synthetic-dialogue-runtime-demo-v1",
+      "type": "silent-mechanics-demo",
+      "status": "synthetic timing; not real audio alignment",
+      "paths": [
+        "reference/showreels/new-story-runtime/Synthetic_Dialogue_Bubble_Runtime_8s.mp4",
+        "docs/ACTION_RECIPES.md"
+      ],
+      "duration_seconds": 8
     }
   ],
   "extension_slots": {

@@ -1,0 +1,940 @@
+{
+  "version": 1,
+  "stages": [
+    {
+      "id": "E01",
+      "type": "background",
+      "path": "assets/backgrounds/bangladesh-v3/E01-kitchen.svg",
+      "layers": "assets/backgrounds/bangladesh-v3/layers/E01",
+      "preview": "reference/stages/E01-kitchen.jpg",
+      "namedObjects": [
+        "P01-cracked-memory-cup",
+        "aluminium-hari",
+        "service-kettle",
+        "shitalpati-floor-mat",
+        "ventilation-jaali",
+        "window"
+      ],
+      "anchors": {
+        "canvas": [
+          1920,
+          1080
+        ],
+        "suggestedStandingGroundY": 1000,
+        "note": "Screen-space starting guides only, not solved perspective or physical contacts. Inspect per shot."
+      },
+      "sha256": "6217fb18455b20c3a229a62c78a297c51b6d8afea1f13b53bf712ecd9c76f21d",
+      "status": "film-used design reference; research and continuity not fully certified"
+    },
+    {
+      "id": "E02",
+      "type": "background",
+      "path": "assets/backgrounds/bangladesh-v3/E02-kitchen.svg",
+      "layers": "assets/backgrounds/bangladesh-v3/layers/E02",
+      "preview": "reference/stages/E02-kitchen.jpg",
+      "namedObjects": [
+        "P01-cracked-memory-cup",
+        "aluminium-hari",
+        "service-kettle",
+        "shitalpati-floor-mat",
+        "ventilation-jaali",
+        "window"
+      ],
+      "anchors": {
+        "canvas": [
+          1920,
+          1080
+        ],
+        "suggestedStandingGroundY": 1000,
+        "note": "Screen-space starting guides only, not solved perspective or physical contacts. Inspect per shot."
+      },
+      "sha256": "64e5bcf034bf9785c5c5d725824e906797951812103400cadcc4562b69a61ae0",
+      "status": "film-used design reference; research and continuity not fully certified"
+    },
+    {
+      "id": "E03",
+      "type": "background",
+      "path": "assets/backgrounds/bangladesh-v3/E03-homestead.svg",
+      "layers": "assets/backgrounds/bangladesh-v3/layers/E03",
+      "preview": "reference/stages/E03-homestead.jpg",
+      "namedObjects": [
+        "bamboo-fence",
+        "banana-clump",
+        "door",
+        "hand-tubewell",
+        "kantha-blanket",
+        "mango-tree",
+        "terracotta-pot",
+        "water-kolshi",
+        "window",
+        "wooden-chair"
+      ],
+      "anchors": {
+        "canvas": [
+          1920,
+          1080
+        ],
+        "suggestedStandingGroundY": 1000,
+        "note": "Screen-space starting guides only, not solved perspective or physical contacts. Inspect per shot."
+      },
+      "sha256": "9b046e39a2dc3f9e314ad660d5ccb1c17798af7a6eaa215062aa9f4bba7fa977",
+      "status": "film-used design reference; research and continuity not fully certified"
+    },
+    {
+      "id": "E04",
+      "type": "background",
+      "path": "assets/backgrounds/bangladesh-v3/E04-veranda.svg",
+      "layers": "assets/backgrounds/bangladesh-v3/layers/E04",
+      "preview": "reference/stages/E04-veranda.jpg",
+      "namedObjects": [
+        "P01-cracked-memory-cup",
+        "P03-anwar-portrait",
+        "alna-clothes-stand",
+        "door",
+        "hero-prop-shelf",
+        "hurricane-lantern",
+        "kantha-blanket",
+        "service-cup",
+        "shitalpati-floor-mat",
+        "steel-storage-trunk",
+        "switch-and-surface-wire",
+        "tea-table",
+        "undated-calendar",
+        "ventilation-jaali",
+        "window",
+        "wooden-chair"
+      ],
+      "anchors": {
+        "canvas": [
+          1920,
+          1080
+        ],
+        "suggestedStandingGroundY": 1000,
+        "note": "Screen-space starting guides only, not solved perspective or physical contacts. Inspect per shot.",
+        "portraitBox": [
+          1118,
+          288,
+          176,
+          222
+        ],
+        "heroShelf": [
+          1088,
+          571
+        ],
+        "chairSeatCenter": [
+          1255,
+          879
+        ],
+        "suggestedPortraitFaceExclusion": [
+          1138,
+          310,
+          1275,
+          442
+        ]
+      },
+      "sha256": "9e827c81b62f5419ccd5fa46c051d72623533748ee82652c3a66d681f81f75e6",
+      "status": "film-used design reference; research and continuity not fully certified"
+    },
+    {
+      "id": "E05",
+      "type": "background",
+      "path": "assets/backgrounds/bangladesh-v3/E05-childhood-room.svg",
+      "layers": "assets/backgrounds/bangladesh-v3/layers/E05",
+      "preview": "reference/stages/E05-childhood-room.jpg",
+      "namedObjects": [
+        "alna-clothes-stand",
+        "aluminium-hari",
+        "door",
+        "hurricane-lantern",
+        "kantha-blanket",
+        "shitalpati-floor-mat",
+        "steel-storage-trunk",
+        "undated-calendar",
+        "ventilation-jaali",
+        "window"
+      ],
+      "anchors": {
+        "canvas": [
+          1920,
+          1080
+        ],
+        "suggestedStandingGroundY": 1000,
+        "note": "Screen-space starting guides only, not solved perspective or physical contacts. Inspect per shot."
+      },
+      "sha256": "739326ef909cc55a26252346b54e6a413606a6b6dbf19dbf630f24d537cf3618",
+      "status": "film-used design reference; research and continuity not fully certified"
+    },
+    {
+      "id": "E06",
+      "type": "background",
+      "path": "assets/backgrounds/bangladesh-v3/E06-grocery.svg",
+      "layers": "assets/backgrounds/bangladesh-v3/layers/E06",
+      "preview": "reference/stages/E06-grocery.jpg",
+      "namedObjects": [
+        "balance-scale",
+        "grain-sack"
+      ],
+      "anchors": {
+        "canvas": [
+          1920,
+          1080
+        ],
+        "suggestedStandingGroundY": 1000,
+        "note": "Screen-space starting guides only, not solved perspective or physical contacts. Inspect per shot."
+      },
+      "sha256": "7294c0da25bc5e20f91f0e94338a6d4508a5fecd9670ba79df100b3f86bd8a12",
+      "status": "film-used design reference; research and continuity not fully certified"
+    },
+    {
+      "id": "E07",
+      "type": "background",
+      "path": "assets/backgrounds/bangladesh-v3/E07-grocery.svg",
+      "layers": "assets/backgrounds/bangladesh-v3/layers/E07",
+      "preview": "reference/stages/E07-grocery.jpg",
+      "namedObjects": [],
+      "anchors": {
+        "canvas": [
+          1920,
+          1080
+        ],
+        "suggestedStandingGroundY": 1000,
+        "note": "Screen-space starting guides only, not solved perspective or physical contacts. Inspect per shot."
+      },
+      "sha256": "d51ad8b90093e6ddceffd3777f9cc29b7da466291f1cc1a99c7ea29ed0e2103f",
+      "status": "film-used design reference; research and continuity not fully certified"
+    },
+    {
+      "id": "E08",
+      "type": "background",
+      "path": "assets/backgrounds/bangladesh-v3/E08-gate.svg",
+      "layers": "assets/backgrounds/bangladesh-v3/layers/E08",
+      "preview": "reference/stages/E08-gate.jpg",
+      "namedObjects": [
+        "bamboo-fence",
+        "banana-clump",
+        "cycle-rickshaw-painted-canopy",
+        "door",
+        "hand-tubewell",
+        "kantha-blanket",
+        "mango-tree",
+        "terracotta-pot",
+        "water-kolshi",
+        "window",
+        "wooden-chair"
+      ],
+      "anchors": {
+        "canvas": [
+          1920,
+          1080
+        ],
+        "suggestedStandingGroundY": 1000,
+        "note": "Screen-space starting guides only, not solved perspective or physical contacts. Inspect per shot."
+      },
+      "sha256": "0ea714c284a511eea63e8dfbbe02ef493ca856118bdfd67d29c4a3cac1e9dc61",
+      "status": "film-used design reference; research and continuity not fully certified"
+    },
+    {
+      "id": "E09",
+      "type": "background",
+      "path": "assets/backgrounds/bangladesh-v3/E09-hospital.svg",
+      "layers": "assets/backgrounds/bangladesh-v3/layers/E09",
+      "preview": "reference/stages/E09-hospital.jpg",
+      "namedObjects": [
+        "ventilation-jaali",
+        "wall-fan",
+        "window"
+      ],
+      "anchors": {
+        "canvas": [
+          1920,
+          1080
+        ],
+        "suggestedStandingGroundY": 1000,
+        "note": "Screen-space starting guides only, not solved perspective or physical contacts. Inspect per shot."
+      },
+      "sha256": "6f838b99022bd9daf90c6d4a791e557a7e73e109a7a19829e63f7d6c1f9372e6",
+      "status": "film-used design reference; research and continuity not fully certified"
+    },
+    {
+      "id": "E10",
+      "type": "background",
+      "path": "assets/backgrounds/bangladesh-v3/E10-living.svg",
+      "layers": "assets/backgrounds/bangladesh-v3/layers/E10",
+      "preview": "reference/stages/E10-living.jpg",
+      "namedObjects": [
+        "ceiling-fan",
+        "door",
+        "service-cup",
+        "shitalpati-floor-mat",
+        "switch-and-surface-wire",
+        "terracotta-pot",
+        "undated-calendar",
+        "window"
+      ],
+      "anchors": {
+        "canvas": [
+          1920,
+          1080
+        ],
+        "suggestedStandingGroundY": 1000,
+        "note": "Screen-space starting guides only, not solved perspective or physical contacts. Inspect per shot."
+      },
+      "sha256": "51f939f8e104170afd45eec13133ffdc9b24229c946f3071c6fdfe69e4393736",
+      "status": "film-used design reference; research and continuity not fully certified"
+    },
+    {
+      "id": "E11",
+      "type": "background",
+      "path": "assets/backgrounds/bangladesh-v3/E11-living.svg",
+      "layers": "assets/backgrounds/bangladesh-v3/layers/E11",
+      "preview": "reference/stages/E11-living.jpg",
+      "namedObjects": [
+        "ceiling-fan",
+        "door",
+        "service-cup",
+        "shitalpati-floor-mat",
+        "switch-and-surface-wire",
+        "terracotta-pot",
+        "undated-calendar",
+        "window"
+      ],
+      "anchors": {
+        "canvas": [
+          1920,
+          1080
+        ],
+        "suggestedStandingGroundY": 1000,
+        "note": "Screen-space starting guides only, not solved perspective or physical contacts. Inspect per shot."
+      },
+      "sha256": "90cf071ffa1d9d48a46dda14a11c76ff5b470c15ac911997af555f94f616b0ce",
+      "status": "film-used design reference; research and continuity not fully certified"
+    },
+    {
+      "id": "E12",
+      "type": "background",
+      "path": "assets/backgrounds/bangladesh-v3/E12-dhaka-room.svg",
+      "layers": "assets/backgrounds/bangladesh-v3/layers/E12",
+      "preview": "reference/stages/E12-dhaka-room.jpg",
+      "namedObjects": [
+        "alna-clothes-stand",
+        "aluminium-hari",
+        "kantha-blanket",
+        "shitalpati-floor-mat",
+        "steel-storage-trunk",
+        "switch-and-surface-wire",
+        "undated-calendar",
+        "ventilation-jaali",
+        "wall-fan",
+        "window"
+      ],
+      "anchors": {
+        "canvas": [
+          1920,
+          1080
+        ],
+        "suggestedStandingGroundY": 1000,
+        "note": "Screen-space starting guides only, not solved perspective or physical contacts. Inspect per shot."
+      },
+      "sha256": "1ea9ebeaefda4dab0aa3ca89ba3edb74780da199afc8a7f2d9c67fd97ed14a8f",
+      "status": "film-used design reference; research and continuity not fully certified"
+    },
+    {
+      "id": "E13",
+      "type": "background",
+      "path": "assets/backgrounds/bangladesh-v3/E13-homestead.svg",
+      "layers": "assets/backgrounds/bangladesh-v3/layers/E13",
+      "preview": "reference/stages/E13-homestead.jpg",
+      "namedObjects": [
+        "bamboo-fence",
+        "banana-clump",
+        "door",
+        "hand-tubewell",
+        "kantha-blanket",
+        "mango-tree",
+        "terracotta-pot",
+        "water-kolshi",
+        "window",
+        "wooden-chair"
+      ],
+      "anchors": {
+        "canvas": [
+          1920,
+          1080
+        ],
+        "suggestedStandingGroundY": 1000,
+        "note": "Screen-space starting guides only, not solved perspective or physical contacts. Inspect per shot."
+      },
+      "sha256": "be4771afbc28c5863268e59d94e2ae97580795f99427f784d637f8e3010c1cd2",
+      "status": "film-used design reference; research and continuity not fully certified"
+    },
+    {
+      "id": "E14",
+      "type": "background",
+      "path": "assets/backgrounds/bangladesh-v3/E14-veranda.svg",
+      "layers": "assets/backgrounds/bangladesh-v3/layers/E14",
+      "preview": "reference/stages/E14-veranda.jpg",
+      "namedObjects": [
+        "P01-cracked-memory-cup",
+        "P03-anwar-portrait",
+        "alna-clothes-stand",
+        "door",
+        "hero-prop-shelf",
+        "hurricane-lantern",
+        "kantha-blanket",
+        "service-cup",
+        "shitalpati-floor-mat",
+        "steel-storage-trunk",
+        "switch-and-surface-wire",
+        "tea-table",
+        "undated-calendar",
+        "ventilation-jaali",
+        "window",
+        "wooden-chair"
+      ],
+      "anchors": {
+        "canvas": [
+          1920,
+          1080
+        ],
+        "suggestedStandingGroundY": 1000,
+        "note": "Screen-space starting guides only, not solved perspective or physical contacts. Inspect per shot.",
+        "portraitBox": [
+          1118,
+          288,
+          176,
+          222
+        ],
+        "heroShelf": [
+          1088,
+          571
+        ],
+        "chairSeatCenter": [
+          1255,
+          879
+        ],
+        "suggestedPortraitFaceExclusion": [
+          1138,
+          310,
+          1275,
+          442
+        ]
+      },
+      "sha256": "8ec72171b64b3b57d8c0d20c0b41233c1093355d74e03e23d1276af79083e5d3",
+      "status": "film-used design reference; research and continuity not fully certified"
+    },
+    {
+      "id": "E15",
+      "type": "background",
+      "path": "assets/backgrounds/bangladesh-v3/E15-village-lane.svg",
+      "layers": "assets/backgrounds/bangladesh-v3/layers/E15",
+      "preview": "reference/stages/E15-village-lane.jpg",
+      "namedObjects": [
+        "bamboo-fence",
+        "banana-clump",
+        "hand-tubewell",
+        "mango-tree",
+        "terracotta-pot"
+      ],
+      "anchors": {
+        "canvas": [
+          1920,
+          1080
+        ],
+        "suggestedStandingGroundY": 1000,
+        "note": "Screen-space starting guides only, not solved perspective or physical contacts. Inspect per shot."
+      },
+      "sha256": "ac4d53a46b1671a8ad23cfc4b8811fd066962597cd9eb6de9483c0d024cab4cf",
+      "status": "film-used design reference; research and continuity not fully certified"
+    },
+    {
+      "id": "E16",
+      "type": "background",
+      "path": "assets/backgrounds/bangladesh-v3/E16-sewing-room.svg",
+      "layers": "assets/backgrounds/bangladesh-v3/layers/E16",
+      "preview": "reference/stages/E16-sewing-room.jpg",
+      "namedObjects": [
+        "alna-clothes-stand",
+        "door",
+        "kantha-blanket",
+        "shitalpati-floor-mat",
+        "steel-storage-trunk",
+        "switch-and-surface-wire",
+        "undated-calendar",
+        "ventilation-jaali",
+        "window"
+      ],
+      "anchors": {
+        "canvas": [
+          1920,
+          1080
+        ],
+        "suggestedStandingGroundY": 1000,
+        "note": "Screen-space starting guides only, not solved perspective or physical contacts. Inspect per shot."
+      },
+      "sha256": "11a81dd03bcfb88c2657810287e184a131dc26fc8b0f487164ccb121d00660f0",
+      "status": "film-used design reference; research and continuity not fully certified"
+    },
+    {
+      "id": "E17",
+      "type": "background",
+      "path": "assets/backgrounds/bangladesh-v3/E17-veranda.svg",
+      "layers": "assets/backgrounds/bangladesh-v3/layers/E17",
+      "preview": "reference/stages/E17-veranda.jpg",
+      "namedObjects": [
+        "P01-cracked-memory-cup",
+        "P03-anwar-portrait",
+        "alna-clothes-stand",
+        "door",
+        "hero-prop-shelf",
+        "hurricane-lantern",
+        "kantha-blanket",
+        "shitalpati-floor-mat",
+        "steel-storage-trunk",
+        "switch-and-surface-wire",
+        "undated-calendar",
+        "ventilation-jaali",
+        "window",
+        "wooden-chair"
+      ],
+      "anchors": {
+        "canvas": [
+          1920,
+          1080
+        ],
+        "suggestedStandingGroundY": 1000,
+        "note": "Screen-space starting guides only, not solved perspective or physical contacts. Inspect per shot.",
+        "portraitBox": [
+          1118,
+          288,
+          176,
+          222
+        ],
+        "heroShelf": [
+          1088,
+          571
+        ],
+        "chairSeatCenter": [
+          1255,
+          879
+        ],
+        "suggestedPortraitFaceExclusion": [
+          1138,
+          310,
+          1275,
+          442
+        ]
+      },
+      "sha256": "4e832ca1dfe689b7d9637e09950b9a22a4f1b6d807de465c56fb07d07be8397c",
+      "status": "film-used design reference; research and continuity not fully certified"
+    },
+    {
+      "id": "E18",
+      "type": "background",
+      "path": "assets/backgrounds/bangladesh-v3/E18-living.svg",
+      "layers": "assets/backgrounds/bangladesh-v3/layers/E18",
+      "preview": "reference/stages/E18-living.jpg",
+      "namedObjects": [
+        "Mitu-separate-family-photo",
+        "ceiling-fan",
+        "door",
+        "service-cup",
+        "shitalpati-floor-mat",
+        "switch-and-surface-wire",
+        "terracotta-pot",
+        "undated-calendar",
+        "window"
+      ],
+      "anchors": {
+        "canvas": [
+          1920,
+          1080
+        ],
+        "suggestedStandingGroundY": 1000,
+        "note": "Screen-space starting guides only, not solved perspective or physical contacts. Inspect per shot."
+      },
+      "sha256": "517e8ff4fee22f37746ee1deb1c0572618c8bd203b75fbd5868e9384c038325d",
+      "status": "film-used design reference; research and continuity not fully certified"
+    },
+    {
+      "id": "E19",
+      "type": "background",
+      "path": "assets/backgrounds/bangladesh-v3/E19-photo-room.svg",
+      "layers": "assets/backgrounds/bangladesh-v3/layers/E19",
+      "preview": "reference/stages/E19-photo-room.jpg",
+      "namedObjects": [
+        "P01-cracked-memory-cup",
+        "P03-anwar-portrait",
+        "P05-new-blue-cup",
+        "alna-clothes-stand",
+        "door",
+        "hero-prop-shelf",
+        "hurricane-lantern",
+        "kantha-blanket",
+        "shitalpati-floor-mat",
+        "steel-storage-trunk",
+        "switch-and-surface-wire",
+        "ventilation-jaali",
+        "window",
+        "wooden-chair"
+      ],
+      "anchors": {
+        "canvas": [
+          1920,
+          1080
+        ],
+        "suggestedStandingGroundY": 1000,
+        "note": "Screen-space starting guides only, not solved perspective or physical contacts. Inspect per shot.",
+        "portraitBox": [
+          1185,
+          313,
+          206,
+          265
+        ],
+        "heroShelf": [
+          1118,
+          641
+        ],
+        "chairSeatCenter": [
+          966,
+          861.3
+        ],
+        "suggestedPortraitFaceExclusion": [
+          1205,
+          333,
+          1371,
+          558
+        ]
+      },
+      "sha256": "24931d0f88242f0108667cd7dca9d002f156c4e730cff40370b2654becf7b55f",
+      "status": "film-used design reference; research and continuity not fully certified"
+    },
+    {
+      "id": "E20",
+      "type": "background",
+      "path": "assets/backgrounds/bangladesh-v3/E20-photo-room.svg",
+      "layers": "assets/backgrounds/bangladesh-v3/layers/E20",
+      "preview": "reference/stages/E20-photo-room.jpg",
+      "namedObjects": [
+        "P01-cracked-memory-cup",
+        "P03-anwar-portrait",
+        "P05-new-blue-cup",
+        "alna-clothes-stand",
+        "door",
+        "hero-prop-shelf",
+        "hurricane-lantern",
+        "kantha-blanket",
+        "shitalpati-floor-mat",
+        "steel-storage-trunk",
+        "switch-and-surface-wire",
+        "ventilation-jaali",
+        "window",
+        "wooden-chair"
+      ],
+      "anchors": {
+        "canvas": [
+          1920,
+          1080
+        ],
+        "suggestedStandingGroundY": 1000,
+        "note": "Screen-space starting guides only, not solved perspective or physical contacts. Inspect per shot.",
+        "portraitBox": [
+          1185,
+          313,
+          206,
+          265
+        ],
+        "heroShelf": [
+          1118,
+          641
+        ],
+        "chairSeatCenter": [
+          966,
+          861.3
+        ],
+        "suggestedPortraitFaceExclusion": [
+          1205,
+          333,
+          1371,
+          558
+        ]
+      },
+      "sha256": "34a77010c7e143e2ce9c4d9c8151ca62900bd28379dc9fbad7c8f7cbafa6d9b3",
+      "status": "film-used design reference; research and continuity not fully certified"
+    },
+    {
+      "id": "E21",
+      "type": "background",
+      "path": "assets/backgrounds/bangladesh-v3/E21-bazaar.svg",
+      "layers": "assets/backgrounds/bangladesh-v3/layers/E21",
+      "preview": "reference/stages/E21-bazaar.jpg",
+      "namedObjects": [
+        "grain-sack"
+      ],
+      "anchors": {
+        "canvas": [
+          1920,
+          1080
+        ],
+        "suggestedStandingGroundY": 1000,
+        "note": "Screen-space starting guides only, not solved perspective or physical contacts. Inspect per shot."
+      },
+      "sha256": "a9aa64263a0da8283ecd71964e132d96c1842556b420207d23e733062617433a",
+      "status": "film-used design reference; research and continuity not fully certified"
+    },
+    {
+      "id": "E22",
+      "type": "background",
+      "path": "assets/backgrounds/bangladesh-v3/E22-frame-shop.svg",
+      "layers": "assets/backgrounds/bangladesh-v3/layers/E22",
+      "preview": "reference/stages/E22-frame-shop.jpg",
+      "namedObjects": [
+        "door",
+        "new-frame-sample-portrait",
+        "shitalpati-floor-mat",
+        "steel-storage-trunk",
+        "undated-calendar",
+        "wall-fan"
+      ],
+      "anchors": {
+        "canvas": [
+          1920,
+          1080
+        ],
+        "suggestedStandingGroundY": 1000,
+        "note": "Screen-space starting guides only, not solved perspective or physical contacts. Inspect per shot."
+      },
+      "sha256": "a2d65bf1613b340581a6c24f114f660da4ec55db4adfa132983c3748074ee90e",
+      "status": "film-used design reference; research and continuity not fully certified"
+    },
+    {
+      "id": "E23",
+      "type": "background",
+      "path": "assets/backgrounds/bangladesh-v3/E23-veranda.svg",
+      "layers": "assets/backgrounds/bangladesh-v3/layers/E23",
+      "preview": "reference/stages/E23-veranda.jpg",
+      "namedObjects": [
+        "P01-cracked-memory-cup",
+        "P03-anwar-portrait",
+        "P05-new-blue-cup",
+        "alna-clothes-stand",
+        "aluminium-hari",
+        "door",
+        "hero-prop-shelf",
+        "hurricane-lantern",
+        "kantha-blanket",
+        "service-cup",
+        "shitalpati-floor-mat",
+        "steel-storage-trunk",
+        "switch-and-surface-wire",
+        "tea-table",
+        "undated-calendar",
+        "ventilation-jaali",
+        "window",
+        "wooden-chair"
+      ],
+      "anchors": {
+        "canvas": [
+          1920,
+          1080
+        ],
+        "suggestedStandingGroundY": 1000,
+        "note": "Screen-space starting guides only, not solved perspective or physical contacts. Inspect per shot.",
+        "portraitBox": [
+          1118,
+          288,
+          176,
+          222
+        ],
+        "heroShelf": [
+          1088,
+          571
+        ],
+        "chairSeatCenter": [
+          1255,
+          879
+        ],
+        "suggestedPortraitFaceExclusion": [
+          1138,
+          310,
+          1275,
+          442
+        ]
+      },
+      "sha256": "eb25feafac25ce06214aeebd14ef562c0d85e7b387a421a3258ad1a9c5b43621",
+      "status": "film-used design reference; research and continuity not fully certified"
+    },
+    {
+      "id": "E24",
+      "type": "background",
+      "path": "assets/backgrounds/bangladesh-v3/E24-photo-room.svg",
+      "layers": "assets/backgrounds/bangladesh-v3/layers/E24",
+      "preview": "reference/stages/E24-photo-room.jpg",
+      "namedObjects": [
+        "P01-cracked-memory-cup",
+        "P03-anwar-portrait",
+        "P05-new-blue-cup",
+        "alna-clothes-stand",
+        "door",
+        "final-tea-table",
+        "hero-prop-shelf",
+        "hurricane-lantern",
+        "kantha-blanket",
+        "shitalpati-floor-mat",
+        "steel-storage-trunk",
+        "switch-and-surface-wire",
+        "ventilation-jaali",
+        "window",
+        "wooden-chair"
+      ],
+      "anchors": {
+        "canvas": [
+          1920,
+          1080
+        ],
+        "suggestedStandingGroundY": 1000,
+        "note": "Screen-space starting guides only, not solved perspective or physical contacts. Inspect per shot.",
+        "portraitBox": [
+          1185,
+          313,
+          206,
+          265
+        ],
+        "heroShelf": [
+          1118,
+          641
+        ],
+        "chairSeatCenter": [
+          966,
+          861.3
+        ],
+        "suggestedPortraitFaceExclusion": [
+          1205,
+          333,
+          1371,
+          558
+        ]
+      },
+      "sha256": "ec8be074e59b808756ec6d0ab3c868f4cd3d5c7691fb4c16998585f33788102d",
+      "status": "film-used design reference; research and continuity not fully certified"
+    },
+    {
+      "id": "E25",
+      "type": "background",
+      "path": "assets/backgrounds/bangladesh-v3/E25-homestead.svg",
+      "layers": "assets/backgrounds/bangladesh-v3/layers/E25",
+      "preview": "reference/stages/E25-homestead.jpg",
+      "namedObjects": [
+        "bamboo-fence",
+        "banana-clump",
+        "door",
+        "hand-tubewell",
+        "kantha-blanket",
+        "mango-tree",
+        "terracotta-pot",
+        "water-kolshi",
+        "window",
+        "wooden-chair"
+      ],
+      "anchors": {
+        "canvas": [
+          1920,
+          1080
+        ],
+        "suggestedStandingGroundY": 1000,
+        "note": "Screen-space starting guides only, not solved perspective or physical contacts. Inspect per shot."
+      },
+      "sha256": "df4013d06bfd2fe862d51352435cf75cdc6d9f2b96ddd86830192750dd9265ba",
+      "status": "film-used design reference; research and continuity not fully certified"
+    },
+    {
+      "id": "E26",
+      "type": "background",
+      "path": "assets/backgrounds/bangladesh-v3/E26-mitu-sleeping-area.svg",
+      "layers": "assets/backgrounds/bangladesh-v3/layers/E26",
+      "preview": "reference/stages/E26-mitu-sleeping-area.jpg",
+      "namedObjects": [
+        "alna-clothes-stand",
+        "ceiling-fan",
+        "door",
+        "kantha-blanket",
+        "shitalpati-floor-mat",
+        "steel-storage-trunk",
+        "switch-and-surface-wire",
+        "undated-calendar",
+        "window"
+      ],
+      "anchors": {
+        "canvas": [
+          1920,
+          1080
+        ],
+        "suggestedStandingGroundY": 1000,
+        "note": "Screen-space starting guides only, not solved perspective or physical contacts. Inspect per shot.",
+        "containsFixedSleepingChild": true
+      },
+      "sha256": "0ac57465d8e44af0fa2fb278b006a6079c186202c9d7d683533b8b7589b57abb",
+      "status": "film-used design reference; research and continuity not fully certified"
+    },
+    {
+      "id": "E27",
+      "type": "background",
+      "path": "assets/backgrounds/bangladesh-v3/E27-veranda.svg",
+      "layers": "assets/backgrounds/bangladesh-v3/layers/E27",
+      "preview": "reference/stages/E27-veranda.jpg",
+      "namedObjects": [
+        "P01-cracked-memory-cup",
+        "P03-anwar-portrait",
+        "P05-new-blue-cup",
+        "alna-clothes-stand",
+        "aluminium-hari",
+        "door",
+        "hero-prop-shelf",
+        "hurricane-lantern",
+        "kantha-blanket",
+        "service-cup",
+        "shitalpati-floor-mat",
+        "steel-storage-trunk",
+        "switch-and-surface-wire",
+        "tea-table",
+        "undated-calendar",
+        "ventilation-jaali",
+        "window",
+        "wooden-chair"
+      ],
+      "anchors": {
+        "canvas": [
+          1920,
+          1080
+        ],
+        "suggestedStandingGroundY": 1000,
+        "note": "Screen-space starting guides only, not solved perspective or physical contacts. Inspect per shot.",
+        "portraitBox": [
+          1118,
+          288,
+          176,
+          222
+        ],
+        "heroShelf": [
+          1088,
+          571
+        ],
+        "chairSeatCenter": [
+          1255,
+          879
+        ],
+        "suggestedPortraitFaceExclusion": [
+          1138,
+          310,
+          1275,
+          442
+        ]
+      },
+      "sha256": "16970bf4d48513b5b7d10a3425fa28684699dfe88b68de9e7bef3ce0c3adafb0",
+      "status": "film-used design reference; research and continuity not fully certified"
+    }
+  ],
+  "rebuildSource": "src/environments.py",
+  "originalArt": "Code/SVG only; no reference photos embedded",
+  "familyCount": 15,
+  "environmentResearchQuotaComplete": false
+}

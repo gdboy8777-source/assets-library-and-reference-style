@@ -1,0 +1,442 @@
+{
+  "sourceRepository": "https://github.com/gdboy8777-source/maa-er-pashe-arekta-chair-20261201",
+  "sourceCommit": "a1425e97d8422eeb1db60354d2518049ec28fc1c",
+  "pinnedLibraryCommit": "55c97f82fd83e3b0c06d363da41139a610aa74c9",
+  "portabilityChanges": [
+    "Removed obsolete absolute workspace dependency fallback from build_narration_test_v1.py. No character/staging/timing geometry changed."
+  ],
+  "sourceFiles": [
+    {
+      "path": "scripts/build_narration_test_v1.py",
+      "originSha256": "ea5ae3d28d2770d5e5b5b24d3f9d42c5f2b3552c77d8f0d971c4a993ca965a02",
+      "packagedSha256": "2138413a8fa184f5a0ec46236273055d75de78f0591a92339dbbf5b444ac7215",
+      "bytes": 19574
+    },
+    {
+      "path": "scripts/build_environment_review_v1.py",
+      "originSha256": "93ac2b66843f885d17a0370797d1ebcb4b6a9553081b21d45713341a457dade9",
+      "packagedSha256": "93ac2b66843f885d17a0370797d1ebcb4b6a9553081b21d45713341a457dade9",
+      "bytes": 47663
+    },
+    {
+      "path": "scripts/build_environment_redesign_v3.py",
+      "originSha256": "ba832a4714c3afb558a7a7c65545bb6ac868725be0bfa453b905398d08ccc285",
+      "packagedSha256": "ba832a4714c3afb558a7a7c65545bb6ac868725be0bfa453b905398d08ccc285",
+      "bytes": 59966
+    },
+    {
+      "path": "scripts/film_dialogue_runtime.py",
+      "originSha256": "254eda0b950bd130129cc774515ad7305e1290e8b6077bb7509f10d4e19a64b6",
+      "packagedSha256": "254eda0b950bd130129cc774515ad7305e1290e8b6077bb7509f10d4e19a64b6",
+      "bytes": 9405
+    },
+    {
+      "path": "scripts/film_sequence_io.py",
+      "originSha256": "332ed1b9c70880e8a0b0215eedaf9d32c99d27fdfd2709117705a64245736000",
+      "packagedSha256": "332ed1b9c70880e8a0b0215eedaf9d32c99d27fdfd2709117705a64245736000",
+      "bytes": 3339
+    },
+    {
+      "path": "scripts/film_late_stage.py",
+      "originSha256": "8915fd988d8c61f7fc232091474b4268a181f32ce102e2e34431573026707370",
+      "packagedSha256": "8915fd988d8c61f7fc232091474b4268a181f32ce102e2e34431573026707370",
+      "bytes": 4399
+    },
+    {
+      "path": "scripts/verify_film_sequence.py",
+      "originSha256": "b16e6b21cf1c1de9bffecae8f7a07402d44367a006b22677a1ece99c58d787b6",
+      "packagedSha256": "b16e6b21cf1c1de9bffecae8f7a07402d44367a006b22677a1ece99c58d787b6",
+      "bytes": 3362
+    },
+    {
+      "path": "scripts/preflight_late_sequences.py",
+      "originSha256": "afa16e3537ce45da9a1fdb002fc2e9afc705ed416ab6258c1089da447add2091",
+      "packagedSha256": "afa16e3537ce45da9a1fdb002fc2e9afc705ed416ab6258c1089da447add2091",
+      "bytes": 1471
+    },
+    {
+      "path": "scripts/prepare_remotion_assembly.py",
+      "originSha256": "bbb3ddcf7fb339fd338a867b0996ebe75705b17b04ac1fa52888e42363f8e8a8",
+      "packagedSha256": "bbb3ddcf7fb339fd338a867b0996ebe75705b17b04ac1fa52888e42363f8e8a8",
+      "bytes": 1961
+    },
+    {
+      "path": "scripts/assemble_film_review.py",
+      "originSha256": "c8d3429daf2b52e50e77d243a6fa8d69d083e9f5656a78e9e6dce838e7fcc2a0",
+      "packagedSha256": "c8d3429daf2b52e50e77d243a6fa8d69d083e9f5656a78e9e6dce838e7fcc2a0",
+      "bytes": 5877
+    },
+    {
+      "path": "scripts/build_film_sequence_01.py",
+      "originSha256": "6ba880eaa642dcb9bec21cc7f3619301d321ea379548802b518cca78690ba5ef",
+      "packagedSha256": "6ba880eaa642dcb9bec21cc7f3619301d321ea379548802b518cca78690ba5ef",
+      "bytes": 2674
+    },
+    {
+      "path": "scripts/build_film_sequence_02.py",
+      "originSha256": "9986a54ad8cd7182713547be42549ff421cef99d9303ddc0240df601d3cb6eab",
+      "packagedSha256": "9986a54ad8cd7182713547be42549ff421cef99d9303ddc0240df601d3cb6eab",
+      "bytes": 13033
+    },
+    {
+      "path": "scripts/build_film_sequence_03.py",
+      "originSha256": "066bdb4c22432b709bfaac354c72c57ab4cfb49594a06d5fbf1bb10e343ef234",
+      "packagedSha256": "066bdb4c22432b709bfaac354c72c57ab4cfb49594a06d5fbf1bb10e343ef234",
+      "bytes": 10298
+    },
+    {
+      "path": "scripts/build_film_sequence_04.py",
+      "originSha256": "96c5370b3ffdbe4b5f4344357bcf5e7f812a46b8fd14b0ca3581c08543ec0526",
+      "packagedSha256": "96c5370b3ffdbe4b5f4344357bcf5e7f812a46b8fd14b0ca3581c08543ec0526",
+      "bytes": 7067
+    },
+    {
+      "path": "scripts/build_film_sequence_05.py",
+      "originSha256": "320f4e35357a8511afa3907cedde6ac7c38cb6c3b3ba4d7b3ad46434e7bd693b",
+      "packagedSha256": "320f4e35357a8511afa3907cedde6ac7c38cb6c3b3ba4d7b3ad46434e7bd693b",
+      "bytes": 5202
+    },
+    {
+      "path": "scripts/build_film_sequence_06.py",
+      "originSha256": "726920300acc448e262c188c73f158b35fb3b82336922bb045da8fedf2533302",
+      "packagedSha256": "726920300acc448e262c188c73f158b35fb3b82336922bb045da8fedf2533302",
+      "bytes": 5047
+    },
+    {
+      "path": "scripts/build_film_sequence_07.py",
+      "originSha256": "98107c8d728f963d14f86744a6d48e65244f5972464f57ebeb520cc64aad3d35",
+      "packagedSha256": "98107c8d728f963d14f86744a6d48e65244f5972464f57ebeb520cc64aad3d35",
+      "bytes": 5882
+    },
+    {
+      "path": "inputs/Maa_Arekti_Chair_Storyboard_Bengal_Lived_in_Motion.md",
+      "originSha256": "0bca318390424359cf87fd4b3eb865e9565c76b3b4f6aaa62554ef21d7fb0fac",
+      "packagedSha256": "0bca318390424359cf87fd4b3eb865e9565c76b3b4f6aaa62554ef21d7fb0fac",
+      "bytes": 122033
+    },
+    {
+      "path": "inputs/SKILL_FINAL_GITHUB_AUTOMATION (1).md",
+      "originSha256": "44b76f1864d17d49abbf141241f106a40225535747cd3fef465a525128fb5a94",
+      "packagedSha256": "44b76f1864d17d49abbf141241f106a40225535747cd3fef465a525128fb5a94",
+      "bytes": 46716
+    },
+    {
+      "path": "inputs/narration.wav",
+      "originSha256": "a2821ef20e225145960c4e93931233b16fd57b6e89d8982a28a37fab4d74efce",
+      "packagedSha256": "a2821ef20e225145960c4e93931233b16fd57b6e89d8982a28a37fab4d74efce",
+      "bytes": 45495884
+    },
+    {
+      "path": "inputs/script.txt",
+      "originSha256": "7d8f47022ec2ad6d533a2fbf4f61c0c1f1fdf2b4b62ee77087f0403b0bba88a3",
+      "packagedSha256": "7d8f47022ec2ad6d533a2fbf4f61c0c1f1fdf2b4b62ee77087f0403b0bba88a3",
+      "bytes": 27358
+    },
+    {
+      "path": "inputs/Bengal_Lived_in_Motion_Storybook_Style_Bible.md",
+      "originSha256": "94c3954fabae9b7f3c539f3aec4f6fde018212d78459372cef13a58053d0c5ce",
+      "packagedSha256": "94c3954fabae9b7f3c539f3aec4f6fde018212d78459372cef13a58053d0c5ce",
+      "bytes": 68812
+    },
+    {
+      "path": "package.json",
+      "originSha256": "45c1d87ac4aea0ab26f0f3b68e46661e32016f6907b6ed9169c684108e2e1556",
+      "packagedSha256": "45c1d87ac4aea0ab26f0f3b68e46661e32016f6907b6ed9169c684108e2e1556",
+      "bytes": 527
+    },
+    {
+      "path": "package-lock.json",
+      "originSha256": "d77ed2782f2f00c4726b18ec23659e677dfdad5b1032d14cf82b8ff14b3b6bd2",
+      "packagedSha256": "d77ed2782f2f00c4726b18ec23659e677dfdad5b1032d14cf82b8ff14b3b6bd2",
+      "bytes": 94637
+    },
+    {
+      "path": "tsconfig.json",
+      "originSha256": "315865459adf9d030ef77981f9254c2cdf0afbe6cc90ae376c99b1288c570553",
+      "packagedSha256": "315865459adf9d030ef77981f9254c2cdf0afbe6cc90ae376c99b1288c570553",
+      "bytes": 255
+    },
+    {
+      "path": "requirements-environments.txt",
+      "originSha256": "fdff7d197be3c5fa7c0e2de2bd78349e50681850ebf61745a903190ad1f6cdf0",
+      "packagedSha256": "fdff7d197be3c5fa7c0e2de2bd78349e50681850ebf61745a903190ad1f6cdf0",
+      "bytes": 85
+    },
+    {
+      "path": "requirements-film.txt",
+      "originSha256": "485f498914a00b1306ef92759041af926ce9c93ba2a0e9a45e2ffc268c322409",
+      "packagedSha256": "485f498914a00b1306ef92759041af926ce9c93ba2a0e9a45e2ffc268c322409",
+      "bytes": 52
+    },
+    {
+      "path": "src/film.tsx",
+      "originSha256": "8fc97f8e22c31629471c0f80c422c21f5584d7d5531e6009c53ec98e78c56d0d",
+      "packagedSha256": "8fc97f8e22c31629471c0f80c422c21f5584d7d5531e6009c53ec98e78c56d0d",
+      "bytes": 1961
+    },
+    {
+      "path": "src/index.ts",
+      "originSha256": "877378afaa46f98e3cd417ea7a7fa5515597a2c8773feb8c62563463c06d8647",
+      "packagedSha256": "877378afaa46f98e3cd417ea7a7fa5515597a2c8773feb8c62563463c06d8647",
+      "bytes": 89
+    },
+    {
+      "path": "src/root.tsx",
+      "originSha256": "cf438bfebb1724470b71614e94479e38330ca9703549a8f5c730548b66dbcaab",
+      "packagedSha256": "cf438bfebb1724470b71614e94479e38330ca9703549a8f5c730548b66dbcaab",
+      "bytes": 756
+    },
+    {
+      "path": "approvals/environment_redesign_v3/backgrounds/E04-veranda.svg",
+      "originSha256": "9e827c81b62f5419ccd5fa46c051d72623533748ee82652c3a66d681f81f75e6",
+      "packagedSha256": "9e827c81b62f5419ccd5fa46c051d72623533748ee82652c3a66d681f81f75e6",
+      "bytes": 64158
+    },
+    {
+      "path": "approvals/environment_redesign_v3/backgrounds/E14-veranda.svg",
+      "originSha256": "8ec72171b64b3b57d8c0d20c0b41233c1093355d74e03e23d1276af79083e5d3",
+      "packagedSha256": "8ec72171b64b3b57d8c0d20c0b41233c1093355d74e03e23d1276af79083e5d3",
+      "bytes": 64928
+    },
+    {
+      "path": "approvals/environment_redesign_v3/backgrounds/E05-childhood-room.svg",
+      "originSha256": "739326ef909cc55a26252346b54e6a413606a6b6dbf19dbf630f24d537cf3618",
+      "packagedSha256": "739326ef909cc55a26252346b54e6a413606a6b6dbf19dbf630f24d537cf3618",
+      "bytes": 53041
+    },
+    {
+      "path": "approvals/environment_redesign_v3/backgrounds/E12-dhaka-room.svg",
+      "originSha256": "1ea9ebeaefda4dab0aa3ca89ba3edb74780da199afc8a7f2d9c67fd97ed14a8f",
+      "packagedSha256": "1ea9ebeaefda4dab0aa3ca89ba3edb74780da199afc8a7f2d9c67fd97ed14a8f",
+      "bytes": 49422
+    },
+    {
+      "path": "approvals/environment_redesign_v3/backgrounds/E20-photo-room.svg",
+      "originSha256": "34a77010c7e143e2ce9c4d9c8151ca62900bd28379dc9fbad7c8f7cbafa6d9b3",
+      "packagedSha256": "34a77010c7e143e2ce9c4d9c8151ca62900bd28379dc9fbad7c8f7cbafa6d9b3",
+      "bytes": 40478
+    },
+    {
+      "path": "approvals/environment_redesign_v3/backgrounds/E06-grocery.svg",
+      "originSha256": "7294c0da25bc5e20f91f0e94338a6d4508a5fecd9670ba79df100b3f86bd8a12",
+      "packagedSha256": "7294c0da25bc5e20f91f0e94338a6d4508a5fecd9670ba79df100b3f86bd8a12",
+      "bytes": 61304
+    },
+    {
+      "path": "approvals/environment_redesign_v3/backgrounds/E09-hospital.svg",
+      "originSha256": "6f838b99022bd9daf90c6d4a791e557a7e73e109a7a19829e63f7d6c1f9372e6",
+      "packagedSha256": "6f838b99022bd9daf90c6d4a791e557a7e73e109a7a19829e63f7d6c1f9372e6",
+      "bytes": 41576
+    },
+    {
+      "path": "approvals/environment_redesign_v3/backgrounds/E13-homestead.svg",
+      "originSha256": "be4771afbc28c5863268e59d94e2ae97580795f99427f784d637f8e3010c1cd2",
+      "packagedSha256": "be4771afbc28c5863268e59d94e2ae97580795f99427f784d637f8e3010c1cd2",
+      "bytes": 45338
+    },
+    {
+      "path": "approvals/environment_redesign_v3/backgrounds/E26-mitu-sleeping-area.svg",
+      "originSha256": "0ac57465d8e44af0fa2fb278b006a6079c186202c9d7d683533b8b7589b57abb",
+      "packagedSha256": "0ac57465d8e44af0fa2fb278b006a6079c186202c9d7d683533b8b7589b57abb",
+      "bytes": 46475
+    },
+    {
+      "path": "approvals/environment_redesign_v3/backgrounds/E18-living.svg",
+      "originSha256": "517e8ff4fee22f37746ee1deb1c0572618c8bd203b75fbd5868e9384c038325d",
+      "packagedSha256": "517e8ff4fee22f37746ee1deb1c0572618c8bd203b75fbd5868e9384c038325d",
+      "bytes": 56157
+    },
+    {
+      "path": "approvals/environment_redesign_v3/backgrounds/E02-kitchen.svg",
+      "originSha256": "64e5bcf034bf9785c5c5d725824e906797951812103400cadcc4562b69a61ae0",
+      "packagedSha256": "64e5bcf034bf9785c5c5d725824e906797951812103400cadcc4562b69a61ae0",
+      "bytes": 39151
+    },
+    {
+      "path": "approvals/environment_redesign_v3/backgrounds/E23-veranda.svg",
+      "originSha256": "eb25feafac25ce06214aeebd14ef562c0d85e7b387a421a3258ad1a9c5b43621",
+      "packagedSha256": "eb25feafac25ce06214aeebd14ef562c0d85e7b387a421a3258ad1a9c5b43621",
+      "bytes": 66710
+    },
+    {
+      "path": "approvals/environment_redesign_v3/backgrounds/E08-gate.svg",
+      "originSha256": "0ea714c284a511eea63e8dfbbe02ef493ca856118bdfd67d29c4a3cac1e9dc61",
+      "packagedSha256": "0ea714c284a511eea63e8dfbbe02ef493ca856118bdfd67d29c4a3cac1e9dc61",
+      "bytes": 54016
+    },
+    {
+      "path": "approvals/environment_redesign_v3/backgrounds/E15-village-lane.svg",
+      "originSha256": "ac4d53a46b1671a8ad23cfc4b8811fd066962597cd9eb6de9483c0d024cab4cf",
+      "packagedSha256": "ac4d53a46b1671a8ad23cfc4b8811fd066962597cd9eb6de9483c0d024cab4cf",
+      "bytes": 30521
+    },
+    {
+      "path": "approvals/environment_redesign_v3/backgrounds/E22-frame-shop.svg",
+      "originSha256": "a2d65bf1613b340581a6c24f114f660da4ec55db4adfa132983c3748074ee90e",
+      "packagedSha256": "a2d65bf1613b340581a6c24f114f660da4ec55db4adfa132983c3748074ee90e",
+      "bytes": 48499
+    },
+    {
+      "path": "approvals/environment_redesign_v3/backgrounds/E11-living.svg",
+      "originSha256": "90cf071ffa1d9d48a46dda14a11c76ff5b470c15ac911997af555f94f616b0ce",
+      "packagedSha256": "90cf071ffa1d9d48a46dda14a11c76ff5b470c15ac911997af555f94f616b0ce",
+      "bytes": 52249
+    },
+    {
+      "path": "approvals/environment_redesign_v3/backgrounds/E16-sewing-room.svg",
+      "originSha256": "11a81dd03bcfb88c2657810287e184a131dc26fc8b0f487164ccb121d00660f0",
+      "packagedSha256": "11a81dd03bcfb88c2657810287e184a131dc26fc8b0f487164ccb121d00660f0",
+      "bytes": 57575
+    },
+    {
+      "path": "approvals/environment_redesign_v3/backgrounds/E24-photo-room.svg",
+      "originSha256": "ec8be074e59b808756ec6d0ab3c868f4cd3d5c7691fb4c16998585f33788102d",
+      "packagedSha256": "ec8be074e59b808756ec6d0ab3c868f4cd3d5c7691fb4c16998585f33788102d",
+      "bytes": 38580
+    },
+    {
+      "path": "approvals/environment_redesign_v3/backgrounds/E19-photo-room.svg",
+      "originSha256": "24931d0f88242f0108667cd7dca9d002f156c4e730cff40370b2654becf7b55f",
+      "packagedSha256": "24931d0f88242f0108667cd7dca9d002f156c4e730cff40370b2654becf7b55f",
+      "bytes": 37543
+    },
+    {
+      "path": "approvals/environment_redesign_v3/backgrounds/E21-bazaar.svg",
+      "originSha256": "a9aa64263a0da8283ecd71964e132d96c1842556b420207d23e733062617433a",
+      "packagedSha256": "a9aa64263a0da8283ecd71964e132d96c1842556b420207d23e733062617433a",
+      "bytes": 49218
+    },
+    {
+      "path": "approvals/environment_redesign_v3/backgrounds/E07-grocery.svg",
+      "originSha256": "d51ad8b90093e6ddceffd3777f9cc29b7da466291f1cc1a99c7ea29ed0e2103f",
+      "packagedSha256": "d51ad8b90093e6ddceffd3777f9cc29b7da466291f1cc1a99c7ea29ed0e2103f",
+      "bytes": 33259
+    },
+    {
+      "path": "approvals/environment_redesign_v3/backgrounds/E17-veranda.svg",
+      "originSha256": "4e832ca1dfe689b7d9637e09950b9a22a4f1b6d807de465c56fb07d07be8397c",
+      "packagedSha256": "4e832ca1dfe689b7d9637e09950b9a22a4f1b6d807de465c56fb07d07be8397c",
+      "bytes": 95020
+    },
+    {
+      "path": "approvals/environment_redesign_v3/backgrounds/E03-homestead.svg",
+      "originSha256": "9b046e39a2dc3f9e314ad660d5ccb1c17798af7a6eaa215062aa9f4bba7fa977",
+      "packagedSha256": "9b046e39a2dc3f9e314ad660d5ccb1c17798af7a6eaa215062aa9f4bba7fa977",
+      "bytes": 42739
+    },
+    {
+      "path": "approvals/environment_redesign_v3/backgrounds/E01-kitchen.svg",
+      "originSha256": "6217fb18455b20c3a229a62c78a297c51b6d8afea1f13b53bf712ecd9c76f21d",
+      "packagedSha256": "6217fb18455b20c3a229a62c78a297c51b6d8afea1f13b53bf712ecd9c76f21d",
+      "bytes": 38537
+    },
+    {
+      "path": "approvals/environment_redesign_v3/backgrounds/E10-living.svg",
+      "originSha256": "51f939f8e104170afd45eec13133ffdc9b24229c946f3071c6fdfe69e4393736",
+      "packagedSha256": "51f939f8e104170afd45eec13133ffdc9b24229c946f3071c6fdfe69e4393736",
+      "bytes": 52249
+    },
+    {
+      "path": "approvals/environment_redesign_v3/backgrounds/E25-homestead.svg",
+      "originSha256": "df4013d06bfd2fe862d51352435cf75cdc6d9f2b96ddd86830192750dd9265ba",
+      "packagedSha256": "df4013d06bfd2fe862d51352435cf75cdc6d9f2b96ddd86830192750dd9265ba",
+      "bytes": 42739
+    },
+    {
+      "path": "approvals/environment_redesign_v3/backgrounds/E27-veranda.svg",
+      "originSha256": "16970bf4d48513b5b7d10a3425fa28684699dfe88b68de9e7bef3ce0c3adafb0",
+      "packagedSha256": "16970bf4d48513b5b7d10a3425fa28684699dfe88b68de9e7bef3ce0c3adafb0",
+      "bytes": 65940
+    },
+    {
+      "path": "production/full_film_v1/full_dialogue_direction_v1.json",
+      "originSha256": "8a6c1d5dedda6380170acd4b678455598d4604cbb7bf88b19b48861d1612e3e7",
+      "packagedSha256": "8a6c1d5dedda6380170acd4b678455598d4604cbb7bf88b19b48861d1612e3e7",
+      "bytes": 100299
+    },
+    {
+      "path": "production/full_film_v1/dialogue_word_evidence_v2.json",
+      "originSha256": "596afaec79da348e2cfe99d3c9470caa0e64eae49b3ee0ff0b34ec1f5ca65159",
+      "packagedSha256": "596afaec79da348e2cfe99d3c9470caa0e64eae49b3ee0ff0b34ec1f5ca65159",
+      "bytes": 678688
+    },
+    {
+      "path": "production/full_film_v1/user_approvals.json",
+      "originSha256": "35121171c5fda40b394e607cdcf34f443c81c83794d821bf777d1ca156594b15",
+      "packagedSha256": "35121171c5fda40b394e607cdcf34f443c81c83794d821bf777d1ca156594b15",
+      "bytes": 523
+    },
+    {
+      "path": "vendor/reference-assets/src/audited_face_v4.py",
+      "originSha256": "a533c916a48b587dab113e8111389f07a83963a78a6f354ab7e3588f96d11f05",
+      "packagedSha256": "a533c916a48b587dab113e8111389f07a83963a78a6f354ab7e3588f96d11f05",
+      "bytes": 7519
+    },
+    {
+      "path": "vendor/reference-assets/src/models.py",
+      "originSha256": "ecacaeaad25c44ce0ebe86940f75503dd9212505921974a8bb2e18e247521c54",
+      "packagedSha256": "ecacaeaad25c44ce0ebe86940f75503dd9212505921974a8bb2e18e247521c54",
+      "bytes": 21016
+    },
+    {
+      "path": "vendor/reference-assets/src/hair_construction_v4.py",
+      "originSha256": "46ccf721a9460c9450d015dbbd1975b41643b643b72c62c341249c9163952668",
+      "packagedSha256": "46ccf721a9460c9450d015dbbd1975b41643b643b72c62c341249c9163952668",
+      "bytes": 4273
+    },
+    {
+      "path": "vendor/reference-assets/src/animation.py",
+      "originSha256": "a360c6a7f48af1b5fa7322157d81fb54ca9d288c5b2ebc15c3b22d42f23aa4cc",
+      "packagedSha256": "a360c6a7f48af1b5fa7322157d81fb54ca9d288c5b2ebc15c3b22d42f23aa4cc",
+      "bytes": 15749
+    },
+    {
+      "path": "vendor/reference-assets/src/presentation.py",
+      "originSha256": "64660d0e43aaeec9931afbf9af146d16d4ce99d44c61fafd7286664f8c7c1258",
+      "packagedSha256": "64660d0e43aaeec9931afbf9af146d16d4ce99d44c61fafd7286664f8c7c1258",
+      "bytes": 1702
+    },
+    {
+      "path": "vendor/reference-assets/assets/fonts/DejaVuSans.ttf",
+      "originSha256": "57f73e11f51999432bf7ab22ce55b6f945d5eca1bf824404cfa9ec2e3718c84e",
+      "packagedSha256": "57f73e11f51999432bf7ab22ce55b6f945d5eca1bf824404cfa9ec2e3718c84e",
+      "bytes": 759720
+    },
+    {
+      "path": "vendor/reference-assets/assets/fonts/NotoSansBengali.ttf",
+      "originSha256": "dcd42978094e584a849c84a51450eeac40c8826057d566ea6d4b9627a403a05a",
+      "packagedSha256": "dcd42978094e584a849c84a51450eeac40c8826057d566ea6d4b9627a403a05a",
+      "bytes": 463668
+    },
+    {
+      "path": "vendor/reference-assets/assets/fonts/DejaVuSans-LICENSE.txt",
+      "originSha256": "63d3ba759d12804c5b31a9d5940d855c1820d1f5999e6b0872eb1c7ff045fbc9",
+      "packagedSha256": "63d3ba759d12804c5b31a9d5940d855c1820d1f5999e6b0872eb1c7ff045fbc9",
+      "bytes": 3859
+    },
+    {
+      "path": "vendor/reference-assets/assets/fonts/NotoSansBengali-OFL.txt",
+      "originSha256": "754f0e221aa7d5a915489f3bf1f20fe53ddc35ab2834a4d91656d78f9622de70",
+      "packagedSha256": "754f0e221aa7d5a915489f3bf1f20fe53ddc35ab2834a4d91656d78f9622de70",
+      "bytes": 4383
+    },
+    {
+      "path": "vendor/reference-assets/requirements-lock.txt",
+      "originSha256": "d97cad283074765645537e5af0c80c264ef33a573dd184ab12a09fe568d9cee1",
+      "packagedSha256": "d97cad283074765645537e5af0c80c264ef33a573dd184ab12a09fe568d9cee1",
+      "bytes": 227
+    },
+    {
+      "path": "vendor/reference-assets/assets/characters/baseline-v4/cast_manifest.json",
+      "originSha256": "9ceb38c6495471a414718ae5c08b6699525f8285bca576f50fef65c20578b4df",
+      "packagedSha256": "9ceb38c6495471a414718ae5c08b6699525f8285bca576f50fef65c20578b4df",
+      "bytes": 5148
+    }
+  ],
+  "film": {
+    "path": "reference/films/maa-chair/Maa_er_Pashe_Arekta_Chair_Full_Review_1080p.mp4",
+    "sha256": "cf23b6366ab5d59228f3a91539766347551a753736b95c82a3804830d07914c6",
+    "bytes": 63185493,
+    "status": "owner-selected-for-upload; known-flawed production review; NOT a golden quality master"
+  }
+}

@@ -10,3 +10,7 @@ Bundled fonts retain their own licenses:
 - DejaVu Sans: Bitstream/DejaVu notices, see `assets/fonts/DejaVuSans-LICENSE.txt`.
 
 Python packages and the ffmpeg binary are installed dependencies, not vendored project assets; their own licenses apply. No credentials belong in this repository.
+
+## Owner-authorized historical production example
+
+The owner explicitly authorized addition of the Maa-er Pashe Arekta Chair film, original narration/story/production inputs and editable source as a historical working example. This authorization expands the old library-only content policy for that named case study; it is not a blanket third-party license or permission to publish unrelated future private inputs. Film publication selection does not certify artistic quality. No downloaded research photographs or copied protected cartoon characters are embedded in the new original SVG asset pack. Historical research/continuity limitations are documented separately.

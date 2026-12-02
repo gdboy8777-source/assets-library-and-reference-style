@@ -12,8 +12,8 @@
 
 `assets/characters/baseline-v4/` is a reference lock. Do not edit it for a new shot or casually update its checksum file. Fixes must be deliberate, documented and reviewed; keep V4 available, add V5/new variant, and publish a new tag. `baseline.lock.json` records file hashes, not a legal license or artistic approval.
 
-## Keep out
+## Keep out / authorized case-study exception
 
-No film scripts, storyboards, narration, voice files, episode shot timelines, finished film exports, customer credentials, access tokens, `.env`, private references or rejected explorations. The included generic acting-demo timings and score are reference examples only.
+Never include credentials, access tokens, .env, private references or unrelated personal data. New production stories/audio remain in their own production repo by default. The owner has explicitly authorized THIS historical film + narration/source as `examples/film-maa-chair/` and `reference/films/maa-chair/`; that is the limited exception to the old library-only policy.
 
-Backgrounds and props are currently extension slots. Do not label them complete or production-tested until actual assets and review evidence are added.
+Backgrounds/props now include the documented 27-stage and 33-prop production pack. They are film-used references, not a guarantee of completed research or universally correct physical interaction. See AGENTS.md and KNOWN_ISSUES.md.

@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "libraryVersion": "1.1.0-production-pack",
+  "purpose": "Preserve original Bangladesh flat-SVG cartoon style across new stories; improve the known flaws of the first film.",
+  "agentEntrypoint": "AGENTS.md",
+  "humanEntrypoint": "START_HERE.md",
+  "readOrder": [
+    "AGENTS.md",
+    "START_HERE.md",
+    "docs/STYLE_GUIDE.md",
+    "docs/PRODUCTION_RULES.md",
+    "docs/KNOWN_ISSUES.md",
+    "docs/REUSABLE_RUNTIME.md"
+  ],
+  "baselineImmutable": true,
+  "baselineTag": "v1.0.0-baseline",
+  "characters": 10,
+  "modelSvgs": 768,
+  "actingPoseSvgs": 80,
+  "stageVariants": 27,
+  "locationFamilies": 15,
+  "propSvgs": 33,
+  "catalog": "catalog.json",
+  "newStoryStarter": "examples/new-story-template/scene-plan.json",
+  "fullFilmCaseStudy": "examples/film-maa-chair/README.md",
+  "filmStatus": "owner-selected-upload-despite-many-mistakes; not a golden quality master",
+  "filmRawSource": "examples/film-maa-chair/source",
+  "credentialsIncluded": false,
+  "environmentResearchQuotaComplete": false,
+  "archivedFilmArtisticReviewComplete": false
+}

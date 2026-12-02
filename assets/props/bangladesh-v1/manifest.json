@@ -1,0 +1,625 @@
+{
+  "version": 1,
+  "props": [
+    {
+      "id": "prop-cup-service",
+      "type": "prop",
+      "path": "assets/props/bangladesh-v1/cup-service.svg",
+      "source": "src/stage_primitives.py",
+      "function": "cup",
+      "kwargs": {},
+      "nativeOrigin": [
+        0,
+        0
+      ],
+      "viewBox": [
+        -41,
+        -65,
+        106,
+        80
+      ],
+      "status": "extracted-reference; shot contact must be reviewed"
+    },
+    {
+      "id": "prop-cup-cracked-memory",
+      "type": "prop",
+      "path": "assets/props/bangladesh-v1/cup-cracked-memory.svg",
+      "source": "src/stage_primitives.py",
+      "function": "cup",
+      "kwargs": {
+        "crack": true
+      },
+      "nativeOrigin": [
+        0,
+        0
+      ],
+      "viewBox": [
+        -41,
+        -65,
+        106,
+        80
+      ],
+      "status": "extracted-reference; shot contact must be reviewed"
+    },
+    {
+      "id": "prop-cup-blue",
+      "type": "prop",
+      "path": "assets/props/bangladesh-v1/cup-blue.svg",
+      "source": "src/stage_primitives.py",
+      "function": "cup",
+      "kwargs": {
+        "blue": true
+      },
+      "nativeOrigin": [
+        0,
+        0
+      ],
+      "viewBox": [
+        -41,
+        -65,
+        106,
+        80
+      ],
+      "status": "extracted-reference; shot contact must be reviewed"
+    },
+    {
+      "id": "prop-kettle",
+      "type": "prop",
+      "path": "assets/props/bangladesh-v1/kettle.svg",
+      "source": "src/stage_primitives.py",
+      "function": "kettle",
+      "kwargs": {},
+      "nativeOrigin": [
+        0,
+        0
+      ],
+      "viewBox": [
+        -66,
+        -79,
+        154,
+        105
+      ],
+      "status": "extracted-reference; shot contact must be reviewed"
+    },
+    {
+      "id": "prop-wooden-chair",
+      "type": "prop",
+      "path": "assets/props/bangladesh-v1/wooden-chair.svg",
+      "source": "src/environments.py",
+      "function": "chair",
+      "kwargs": {},
+      "nativeOrigin": [
+        0,
+        0
+      ],
+      "viewBox": [
+        -94,
+        -292,
+        188,
+        309
+      ],
+      "status": "extracted-reference; shot contact must be reviewed"
+    },
+    {
+      "id": "prop-cane-chair",
+      "type": "prop",
+      "path": "assets/props/bangladesh-v1/cane-chair.svg",
+      "source": "src/environments.py",
+      "function": "cane_seat",
+      "kwargs": {},
+      "nativeOrigin": [
+        0,
+        0
+      ],
+      "viewBox": [
+        -97,
+        -294,
+        216,
+        311
+      ],
+      "status": "extracted-reference; shot contact must be reviewed"
+    },
+    {
+      "id": "prop-stool",
+      "type": "prop",
+      "path": "assets/props/bangladesh-v1/stool.svg",
+      "source": "src/stage_primitives.py",
+      "function": "stool",
+      "kwargs": {},
+      "nativeOrigin": [
+        0,
+        0
+      ],
+      "viewBox": [
+        -82,
+        -123,
+        164,
+        140
+      ],
+      "status": "extracted-reference; shot contact must be reviewed"
+    },
+    {
+      "id": "prop-terracotta-pot",
+      "type": "prop",
+      "path": "assets/props/bangladesh-v1/terracotta-pot.svg",
+      "source": "src/environments.py",
+      "function": "pot",
+      "kwargs": {},
+      "nativeOrigin": [
+        0,
+        0
+      ],
+      "viewBox": [
+        -103,
+        -247,
+        210,
+        277
+      ],
+      "status": "extracted-reference; shot contact must be reviewed"
+    },
+    {
+      "id": "prop-water-kolshi",
+      "type": "prop",
+      "path": "assets/props/bangladesh-v1/water-kolshi.svg",
+      "source": "src/environments.py",
+      "function": "pitcher",
+      "kwargs": {},
+      "nativeOrigin": [
+        0,
+        0
+      ],
+      "viewBox": [
+        -62,
+        -110,
+        124,
+        148
+      ],
+      "status": "extracted-reference; shot contact must be reviewed"
+    },
+    {
+      "id": "prop-bucket",
+      "type": "prop",
+      "path": "assets/props/bangladesh-v1/bucket.svg",
+      "source": "src/environments.py",
+      "function": "bucket",
+      "kwargs": {},
+      "nativeOrigin": [
+        0,
+        0
+      ],
+      "viewBox": [
+        -54,
+        -114,
+        108,
+        140
+      ],
+      "status": "extracted-reference; shot contact must be reviewed"
+    },
+    {
+      "id": "prop-hand-tubewell",
+      "type": "prop",
+      "path": "assets/props/bangladesh-v1/hand-tubewell.svg",
+      "source": "src/environments.py",
+      "function": "pump",
+      "kwargs": {},
+      "nativeOrigin": [
+        0,
+        0
+      ],
+      "viewBox": [
+        -164,
+        -327,
+        338,
+        411
+      ],
+      "status": "extracted-reference; shot contact must be reviewed"
+    },
+    {
+      "id": "prop-hurricane-lantern",
+      "type": "prop",
+      "path": "assets/props/bangladesh-v1/hurricane-lantern.svg",
+      "source": "src/environments.py",
+      "function": "hurricane",
+      "kwargs": {},
+      "nativeOrigin": [
+        0,
+        0
+      ],
+      "viewBox": [
+        -60,
+        -141,
+        120,
+        164
+      ],
+      "status": "extracted-reference; shot contact must be reviewed"
+    },
+    {
+      "id": "prop-alna-clothes-stand",
+      "type": "prop",
+      "path": "assets/props/bangladesh-v1/alna-clothes-stand.svg",
+      "source": "src/environments.py",
+      "function": "alna",
+      "kwargs": {},
+      "nativeOrigin": [
+        0,
+        0
+      ],
+      "viewBox": [
+        -135,
+        -357,
+        271,
+        374
+      ],
+      "status": "extracted-reference; shot contact must be reviewed"
+    },
+    {
+      "id": "prop-balance-scale",
+      "type": "prop",
+      "path": "assets/props/bangladesh-v1/balance-scale.svg",
+      "source": "src/environments.py",
+      "function": "taka_scale",
+      "kwargs": {},
+      "nativeOrigin": [
+        0,
+        0
+      ],
+      "viewBox": [
+        -125,
+        -140,
+        250,
+        165
+      ],
+      "status": "extracted-reference; shot contact must be reviewed"
+    },
+    {
+      "id": "prop-grain-sack",
+      "type": "prop",
+      "path": "assets/props/bangladesh-v1/grain-sack.svg",
+      "source": "src/environments.py",
+      "function": "sack",
+      "kwargs": {},
+      "nativeOrigin": [
+        0,
+        0
+      ],
+      "viewBox": [
+        -76,
+        -163,
+        155,
+        201
+      ],
+      "status": "extracted-reference; shot contact must be reviewed"
+    },
+    {
+      "id": "prop-stock-jar",
+      "type": "prop",
+      "path": "assets/props/bangladesh-v1/stock-jar.svg",
+      "source": "src/environments.py",
+      "function": "jar",
+      "kwargs": {},
+      "nativeOrigin": [
+        0,
+        0
+      ],
+      "viewBox": [
+        -44,
+        -98,
+        88,
+        112
+      ],
+      "status": "extracted-reference; shot contact must be reviewed"
+    },
+    {
+      "id": "prop-bowl",
+      "type": "prop",
+      "path": "assets/props/bangladesh-v1/bowl.svg",
+      "source": "src/environments.py",
+      "function": "bowl",
+      "kwargs": {},
+      "nativeOrigin": [
+        0,
+        0
+      ],
+      "viewBox": [
+        -59,
+        -41,
+        118,
+        77
+      ],
+      "status": "extracted-reference; shot contact must be reviewed"
+    },
+    {
+      "id": "prop-aluminium-hari",
+      "type": "prop",
+      "path": "assets/props/bangladesh-v1/aluminium-hari.svg",
+      "source": "src/environments.py",
+      "function": "steelpot",
+      "kwargs": {},
+      "nativeOrigin": [
+        0,
+        0
+      ],
+      "viewBox": [
+        -81,
+        -88,
+        162,
+        108
+      ],
+      "status": "extracted-reference; shot contact must be reviewed"
+    },
+    {
+      "id": "prop-mango-tree",
+      "type": "prop",
+      "path": "assets/props/bangladesh-v1/mango-tree.svg",
+      "source": "src/environments.py",
+      "function": "tree",
+      "kwargs": {},
+      "nativeOrigin": [
+        0,
+        0
+      ],
+      "viewBox": [
+        -252,
+        -601,
+        541,
+        615
+      ],
+      "status": "extracted-reference; shot contact must be reviewed"
+    },
+    {
+      "id": "prop-banana-clump",
+      "type": "prop",
+      "path": "assets/props/bangladesh-v1/banana-clump.svg",
+      "source": "src/environments.py",
+      "function": "banana",
+      "kwargs": {},
+      "nativeOrigin": [
+        0,
+        0
+      ],
+      "viewBox": [
+        -194,
+        -423,
+        388,
+        437
+      ],
+      "status": "extracted-reference; shot contact must be reviewed"
+    },
+    {
+      "id": "prop-palm-tree",
+      "type": "prop",
+      "path": "assets/props/bangladesh-v1/palm-tree.svg",
+      "source": "src/environments.py",
+      "function": "palm",
+      "kwargs": {},
+      "nativeOrigin": [
+        0,
+        0
+      ],
+      "viewBox": [
+        -189,
+        -647,
+        392,
+        661
+      ],
+      "status": "extracted-reference; shot contact must be reviewed"
+    },
+    {
+      "id": "prop-rickshaw",
+      "type": "prop",
+      "path": "assets/props/bangladesh-v1/rickshaw.svg",
+      "source": "src/environments.py",
+      "function": "rickshaw",
+      "kwargs": {},
+      "nativeOrigin": [
+        0,
+        0
+      ],
+      "viewBox": [
+        -216,
+        -466,
+        618,
+        552
+      ],
+      "status": "extracted-reference; shot contact must be reviewed"
+    },
+    {
+      "id": "prop-doll",
+      "type": "prop",
+      "path": "assets/props/bangladesh-v1/doll.svg",
+      "source": "src/story_props.py",
+      "function": "doll",
+      "kwargs": {},
+      "nativeOrigin": [
+        0,
+        0
+      ],
+      "viewBox": [
+        -49,
+        -72,
+        98,
+        120
+      ],
+      "status": "extracted-reference; shot contact must be reviewed"
+    },
+    {
+      "id": "prop-food-tray",
+      "type": "prop",
+      "path": "assets/props/bangladesh-v1/food-tray.svg",
+      "source": "src/story_props.py",
+      "function": "food",
+      "kwargs": {},
+      "nativeOrigin": [
+        0,
+        0
+      ],
+      "viewBox": [
+        -99,
+        -55,
+        188,
+        79
+      ],
+      "status": "extracted-reference; shot contact must be reviewed"
+    },
+    {
+      "id": "prop-shopping-bag",
+      "type": "prop",
+      "path": "assets/props/bangladesh-v1/shopping-bag.svg",
+      "source": "src/story_props.py",
+      "function": "bag",
+      "kwargs": {},
+      "nativeOrigin": [
+        0,
+        0
+      ],
+      "viewBox": [
+        -69,
+        -105,
+        138,
+        162
+      ],
+      "status": "extracted-reference; shot contact must be reviewed"
+    },
+    {
+      "id": "prop-glasses",
+      "type": "prop",
+      "path": "assets/props/bangladesh-v1/glasses.svg",
+      "source": "src/story_props.py",
+      "function": "glasses",
+      "kwargs": {},
+      "nativeOrigin": [
+        0,
+        0
+      ],
+      "viewBox": [
+        -69,
+        -36,
+        138,
+        64
+      ],
+      "status": "extracted-reference; shot contact must be reviewed"
+    },
+    {
+      "id": "prop-chocolate",
+      "type": "prop",
+      "path": "assets/props/bangladesh-v1/chocolate.svg",
+      "source": "src/story_props.py",
+      "function": "chocolate",
+      "kwargs": {},
+      "nativeOrigin": [
+        0,
+        0
+      ],
+      "viewBox": [
+        -33,
+        -24,
+        66,
+        48
+      ],
+      "status": "extracted-reference; shot contact must be reviewed"
+    },
+    {
+      "id": "prop-table",
+      "type": "prop",
+      "path": "assets/props/bangladesh-v1/table.svg",
+      "nativeOrigin": [
+        0,
+        0
+      ],
+      "viewBox": [
+        -230,
+        -240,
+        460,
+        260
+      ],
+      "source": "src/stage_primitives.py",
+      "status": "extracted-reference; contact review required"
+    },
+    {
+      "id": "prop-portrait-anwar-old",
+      "type": "prop",
+      "path": "assets/props/bangladesh-v1/portrait-anwar-old.svg",
+      "nativeOrigin": [
+        0,
+        0
+      ],
+      "viewBox": [
+        -10,
+        -10,
+        200,
+        255
+      ],
+      "source": "src/stage_primitives.py",
+      "status": "story-specific portrait"
+    },
+    {
+      "id": "prop-portrait-anwar-new",
+      "type": "prop",
+      "path": "assets/props/bangladesh-v1/portrait-anwar-new.svg",
+      "nativeOrigin": [
+        0,
+        0
+      ],
+      "viewBox": [
+        -10,
+        -10,
+        200,
+        255
+      ],
+      "source": "src/stage_primitives.py",
+      "status": "story-specific portrait"
+    },
+    {
+      "id": "prop-portrait-anwar-memorial",
+      "type": "prop",
+      "path": "assets/props/bangladesh-v1/portrait-anwar-memorial.svg",
+      "nativeOrigin": [
+        0,
+        0
+      ],
+      "viewBox": [
+        -10,
+        -10,
+        200,
+        255
+      ],
+      "source": "src/stage_primitives.py",
+      "status": "story-specific portrait"
+    },
+    {
+      "id": "prop-empty-shelf",
+      "type": "prop",
+      "path": "assets/props/bangladesh-v1/empty-shelf.svg",
+      "nativeOrigin": [
+        0,
+        0
+      ],
+      "viewBox": [
+        -20,
+        -20,
+        340,
+        95
+      ],
+      "source": "src/environments.py",
+      "status": "extracted-reference; contact review required"
+    },
+    {
+      "id": "prop-sewing-workstation",
+      "type": "prop",
+      "path": "assets/props/bangladesh-v1/sewing-workstation.svg",
+      "nativeOrigin": [
+        0,
+        0
+      ],
+      "viewBox": [
+        -380,
+        -475,
+        760,
+        520
+      ],
+      "source": "src/story_props.py",
+      "status": "extracted-reference; contact review required"
+    }
+  ],
+  "warning": "Anwar portraits are story-specific. Replace portrait identity for another story. Cracked/blue cups are separate objects, never a recolour tween."
+}

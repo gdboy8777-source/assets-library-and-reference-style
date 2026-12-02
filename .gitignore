@@ -10,3 +10,11 @@ reference/showreels/*.log
 reference/showreels/*.wav
 local/
 .DS_Store
+
+# Production-example reproducible intermediates (retain source audio and final reference film).
+examples/film-maa-chair/source/production/full_film_v1/sequence_*/stills/
+examples/film-maa-chair/source/production/full_film_v1/sequence_*/source_frames/
+examples/film-maa-chair/source/production/full_film_v1/sequence_*/*.mp4
+examples/film-maa-chair/source/production/full_film_v1/sequence_*/*.log
+examples/film-maa-chair/source/approvals/narration_test_v1/cache/
+reference/showreels/new-story-runtime/*.log

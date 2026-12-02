@@ -1,0 +1,14 @@
+{
+  "file": "Synthetic_Dialogue_Bubble_Runtime_8s.mp4",
+  "frames": 192,
+  "fps": 24,
+  "sourceAudio": null,
+  "silentSyntheticDemo": true,
+  "sourcePlanSha256": "f9d187d7086a95f49720cd914f805e20e6050b05480b293b86f4f37f616d36bb",
+  "listeningReviewed": false,
+  "artisticReviewComplete": false,
+  "finalDeliveryReady": false,
+  "fullVideoDecodePassed": true,
+  "decodedFrames": 192,
+  "sha256": "29b42e26d0972d40d4a2065afcc6698c43ae3daef5045e7bb072bf5d656d8d4d"
+}

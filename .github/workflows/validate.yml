@@ -1,16 +1,23 @@
-name: Validate asset baseline
+name: Validate character baseline and reusable production pack
 on: [push, pull_request]
 permissions:
   contents: read
 jobs:
   validate:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
-          python-version: '3.11'
+          python-version: '3.13'
           cache: pip
-      - run: sudo apt-get update && sudo apt-get install -y libcairo2
-      - run: python -m pip install -r requirements-lock.txt
-      - run: python scripts/validate_library.py
+          cache-dependency-path: |
+            requirements-lock.txt
+            requirements-production.txt
+      - run: sudo apt-get update -qq && sudo apt-get install -y libcairo2
+      - run: python -m pip install -r requirements-production.txt
+      - name: Preserve immutable V4 artwork and regenerate sample models
+        run: python scripts/validate_library.py
+      - name: Rebuild stages, validate props, exercise new-story runtime and isolated raw source
+        run: python scripts/validate_production_pack.py

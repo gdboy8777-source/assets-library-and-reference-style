@@ -1,0 +1,5 @@
+# Historical raw/source byte hashes must survive checkout; preserve original CRLF and intentional Markdown spacing.
+examples/film-maa-chair/source/** -text whitespace=-blank-at-eol,-blank-at-eof,cr-at-eol
+*.mp4 -text
+*.wav -text
+*.ttf -text
